@@ -38,7 +38,9 @@ The only list of what's open. One subject at a time, in this order. A subject cl
   - Baseline alignment.
   - Square or circle for numbers.
   - Tabular numerals, shown clearly.
-- **Status:** redo Work 115 as one page for the whole family.
+- **Picked (14:55, Work 115 redone):** N1 Square, radius xs (2) for all three; number text 14; markers 20 tall in 16 px text, 16 tall in 14 px text.
+- **Still open:** digits in Geist with tabular figures, or mono (Work 115, "Digits").
+- **Status:** waiting for the digits answer, then build.
 
 ## 2. Code Block
 - **Asked:**
