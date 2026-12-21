@@ -101,7 +101,7 @@ The only list of what's open. One subject at a time, in this order. A subject cl
 
 ## Next, after 1–6
 - Text components.
-- AI components (roadmap rows).
+- AI components (roadmap rows). Asked 04:39: research them in Work, starting from the Sanofi page (AI [Sanofi]) plus other sources. **Not started.**
 
 ## Waiting, not active
 - Work 096, 097, 020, 023, Button Group vs Segmented Control.

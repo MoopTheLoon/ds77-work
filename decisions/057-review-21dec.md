@@ -32,6 +32,8 @@
   - Focused: up to 3 lines, then scrolls (F2).
   - Menu: Select all, separator, options, separator, Clear all + Done (D1).
 - **Footnotes:** no ↩ back link. Citation looks the same in the text and in the list.
+- **Markdown task lists (review 04:33):** checkboxes use Checkbox Group spacing, not loose prose spacing.
+- **Code font:** GT Flexa Mono (already 006; Figma shows Geist Mono until the font is installed).
 - **Button:** State Loading (same width, spinner, aria-disabled, never disabled).
 
 ## Open (see `claude/open-subjects.md`)
@@ -41,3 +43,6 @@
 - Menu separators: inset or full width (121).
 - Past days you can pick: which grey (120).
 - Rich Text Editor toolbar T1, Comment Box CB1 / CB2 (119): build.
+
+## Parked
+- **Calendar / Date Picker (review 04:37):** a way to jump to a year or month; use the native picker on phones.

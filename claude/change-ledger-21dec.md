@@ -22,6 +22,9 @@ Every change since the night session, checked in every place it lives. Checked 2
 | 11 | Timestamp formats, Citation Source title = link | ✅ | ✅ | ✅ | 057 | — | — |
 | 12 | Rich Text Editor + Comment Box | ✅ (old layout) | ✅ | ✅ (old layout) | 057 | update pending (subject 5) | ✅ 111 · ⏳ 119 |
 | 13 | Combobox: menu D1, one line at rest, F2, chevron on line 1 | description + chevron (PR #82 on hold) | ✅ | ✅ (chips back to Figma's 32) | 057 | update pending (subject 3) | ⏳ 117 · ⏳ 121 |
+| 14a | ⌘K keys 10 px from the edge (Top Bar search) | — | — | ✅ | — | — | — |
+| 14b | Test page: Moop Studio / Apps tabs hidden (kept) | — | — | ✅ | — | — | — |
+| 14c | List reorder handle sat low (it picked up the Bottom Sheet handle's padding). Fixed 14:40. Figma List has no drag handle yet | — | — | ✅ | — | — | — |
 | 14 | Bottom Bar animation | — (code only) | — | ✅ | — | — | — |
 | 15 | Footnotes: same Citation, no ↩ | ✅ (Figma never had ↩) | ✅ | ✅ | 057 | — | ⏳ 115 (subject 1) |
 | 16 | AI components on the roadmap (14 rows) | — | — | — | — | To do | — |
@@ -32,6 +35,9 @@ Every change since the night session, checked in every place it lives. Checked 2
 - **Test page ahead of Figma:** Combobox chips were 24 on the page, 32 in Figma (24 isn't decided). Page put back to Figma.
 - **Roadmap:** Citation, Comment Box, Date Picker, Menu and Rich Text Editor moved to "Done, update pending" where a subject is open.
 - **ds77-work:** the sync PR #3 (055, 056) was never merged. Merged with 057, the open-subjects list and this ledger.
+
+## Second pass (14:40): Augustin's night messages one by one
+Every message from 02:48 to 11:54 was checked against the docs. Four were missing and are now written: task-list spacing and code font (057), year / month jump + native picker (057 Parked, backlog), AI components research from the Sanofi page (open subjects, Next). Test-page-only fixes (⌘K, hidden tabs) added above.
 
 ## Not Claude's to fix
 - **Branch `morning-review-21dec`:** stale, safe to delete (Claude can't delete branches here).
