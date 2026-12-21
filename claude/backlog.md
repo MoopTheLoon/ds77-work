@@ -1,6 +1,6 @@
 # DS:77 — backlog (21 Dec 2026)
 
-**Everything kept for later:** to-dos, open decisions, decided-to-apply, review notes, real-screen gaps, inspirations. Order of work: `roadmap.md`. Where each part stands: `components-status.md`. Where we are now: `status.md`.
+**Everything kept for later:** to-dos, open decisions, decided-to-apply, review notes, real-screen gaps, inspirations. Order of work: `roadmap.md`. Where each part stands: `components-status.md`. Where we are now: `status.md`. **Open right now, one at a time: `open-subjects.md`.** What changed on 21 Dec and where: `change-ledger-21dec.md`.
 
 ## To do (Augustin)
 | Point | Notes |
