@@ -27,6 +27,7 @@ Every change since the night session, checked in every place it lives. Checked 2
 | 14c | List reorder handle sat low (it picked up the Bottom Sheet handle's padding). Fixed 14:40. Figma List has no drag handle yet | — | — | ✅ | — | — | — |
 | 14 | Bottom Bar animation | — (code only) | — | ✅ | — | — | — |
 | 15 | Footnotes: same Citation, no ↩ | ✅ (Figma never had ↩) | ✅ | ✅ | 057 | — | ⏳ 115 (subject 1) |
+| 17 | Small markers (058): Inline Code + Citation sizes L / M / S, Citation Style Source, states | ✅ | ✅ | ✅ | 058 | update pending until checked | ✅ 115 |
 | 16 | AI components on the roadmap (14 rows) | — | — | — | — | To do | — |
 
 ## Found during the rewind (fixed)
