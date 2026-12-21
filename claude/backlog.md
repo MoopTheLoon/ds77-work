@@ -131,6 +131,7 @@ Parked on purpose. Options in Work before any change.
 ## Come back later
 | Point | Notes |
 |---|---|
+| **Year / month jump in Calendar + native picker on phones** (Augustin, 21 Dec 04:37) | parked; decision 057. |
 | **Segmented Control vs Button Group** (20 Dec) | keep both for now (Augustin); decide later. |
 | **Panel Header Back padding** (035 Known) | keep as is; change when a case needs it. |
 | **Coloured `on-solid-subtle` and text** | e.g. a secondary button on a Bold Danger banner: white on danger 50 ≈ 4.47:1, just under AA. Fix when a case needs it. |
