@@ -16,31 +16,10 @@ The only list of what's open. One subject at a time, in this order. A subject cl
 ## 0. Built, waiting for your look
 - **List Item "Level 2"** (the indent, 11:54): a boolean on List Item in Components › List. Indent = Start box width, so a child lines up with its parent's label (approved in 107). Test page: List › "5 · Reorder, expand (level 2)".
 
-## 1. Small text markers: Inline Code, Citation number, Citation link chip
-- **Asked:**
-  - 03:06: "inline code is a bit squished with the adjacent text".
-  - 03:47: Citation "based on the code inline layout: rounded corners, same padding… beware of the round 1 and 2 that aren't round/circle".
-  - 11:08: "citations should be square/round if just 1 number, or use numeral".
-  - 11:35: "inline code should be aligned to baseline", "a 3rd component of the same kind, like citation with text inside? treat them all at the same time", "I can't see what I told you about citation: square, numeral".
-  - 11:54: "thinking a source chip".
-- **Lives in:**
-  - Work 115 (padding, next to Citation, shapes).
-  - Work › AI [Sanofi] › "Sources / Citation" (Style Number / Link).
-  - Components: Inline Code, Citation, Citation Source.
-  - Test page: Code, Citation, Rich Text.
-- **Decided:**
-  - Citation looks the same in the text and in the list (test page done).
-  - No footnote ↩ back link (test page done; Figma never had it).
-  - The third member is the source chip: Sanofi "Sources / Citation" Style Link (globe icon + name, e.g. "SOP-102").
-- **Open:**
-  - One shape rule for the three markers.
-  - Padding.
-  - Baseline alignment.
-  - Square or circle for numbers.
-  - Tabular numerals, shown clearly.
-- **Picked (14:55, Work 115 redone):** N1 Square, radius xs (2) for all three; number text 14; markers 20 tall in 16 px text, 16 tall in 14 px text.
-- **Still open:** digits in Geist with tabular figures, or mono (Work 115, "Digits").
-- **Status:** waiting for the digits answer, then build.
+## 1. Small text markers — built, waiting for your check
+- **Decided (058):** N1 Square, radius xs; box = line height − 4 (Large 24 / Medium 20 / Small 16); marker text one step smaller, never under 14 (A); Geist tabular figures; Source chip = Citation Style Source; no footnote ↩.
+- **Done:** Figma (Inline Code + Citation sets, Citation Source uses Small), contracts (0 differences), CHANGELOG, PR #83, test page (Citation block: Large / Medium / Small + sources list; Rich Text footnotes), Work ✅ 115.
+- **To close:** Augustin checks Figma Components › Code + Citation, the test page, and merges PR #83.
 
 ## 2. Code Block
 - **Asked:**
@@ -95,7 +74,7 @@ The only list of what's open. One subject at a time, in this order. A subject cl
 - **Status:** build.
 
 ## 6. Repo and files
-- **PR #82** (chevron on line 1): hold until subject 3 decides.
+- **PR #82** (chevron on line 1): closed 21 Dec (one open PR at a time); branch kept, comes back with subject 3.
 - **Branch `combobox-line1`:** PR #82's branch.
 - **Branch `archive/design-system-ops-helpers`:** keep forever (never merge, never delete).
 - **Branch `morning-review-21dec`:** stale, safe to delete; Claude can't delete branches here.
