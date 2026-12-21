@@ -90,7 +90,7 @@ Test: three real products rebuilt on the coded test pages (https://claude.ai/art
 - **Progress Ring with a value inside**, with sizes that keep text ≥ 12.
 - **Completion control** (check button that turns brand when done), or a rule to use Checkbox Large.
 - **Overdue / late** text rule.
-- From the app ideas: swipe to mark done (see the swipe-to-act inspiration in status), widgets.
+- From the app ideas: swipe to mark done (see the swipe-to-act inspiration in `backlog.md`), widgets.
 
 ---
 

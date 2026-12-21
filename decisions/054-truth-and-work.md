@@ -2,6 +2,7 @@
 
 **Approved:** 21 Dec 2026 by Augustin ("ok for /spec", "all decisions don't need to be on github", "ok i'm down").
 **Changes:** 026 D2 (decisions are no longer copied into the repo at each release).
+**Amended:** 21 Dec 2026 by Augustin ("for ds77-work can you do the pr merges yourself") — Claude opens **and merges** its own `ds77-work` PRs. `ds77` PRs stay Augustin's to merge.
 
 ## What
 
@@ -28,8 +29,8 @@ A docs site is built from the repo later (tool open; Storybook comes with the co
 - `research/sources.md`: one list of every article and inspiration, what we took, and which decision it fed. It shows how DS:77 was built, point by point.
 
 ### `ds77-work`
-- Holds every Project doc, same paths. **Claude pushes the docs it changed at the end of each session** (one commit per session). The Project has no version history: this is it.
-- Augustin's Mac pulls `ds77` and `ds77-work` every day into `Desktop/En cours/Claude/DS77` (steps in `claude/backlog.md`).
+- Holds every Project doc, same paths. **Claude pushes the docs it changed at the end of each session** (one PR per session, merged by Claude). The Project has no version history: this is it.
+- Augustin's Mac pulls `ds77` and `ds77-work` every day into `Desktop/En cours/Apps/DS77` (steps in `claude/backlog.md`).
 
 ## Why
 - Agents and code need the truth next to the code, short and current. Reasoning is long and grows: it would bury the rules (026 D9: short files, reasons kept).

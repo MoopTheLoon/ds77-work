@@ -1,14 +1,19 @@
 # DS:77 — status (20 Dec 2026, 14:20)
 
 **All decisions and rules: `decisions/README.md` (index, updated 20 Dec 14:15). Read it before changing anything.**
-**Everything kept for later (parked items, open decisions, review notes, inspirations, what's next, in tiers Essential / Next / Parked (V2)): `claude/components-roadmap.md` (updated 20 Dec 14:15).** This file only says where we are now and what we learned.
+**What's next, in tiers Essential / Next / Parked (V2): `claude/roadmap.md`. Status of every component and foundation: `claude/components-status.md`. Everything kept for later (to-dos, open decisions, review notes, real-screen gaps, inspirations): `claude/backlog.md`. Every source and what we took: `research/sources.md`.** (These four replace `components-roadmap.md`, 21 Dec.) This file only says where we are now and what we learned.
+
+## ▶ Project tidy run (21 Dec, 03:30) — done
+- **Every Project doc copied to `ds77-work`** (84 docs, same paths): ds77-work PR #1 (untouched copy, merged), then PR #2 (this tidy run).
+- **Roadmap split:** `components-roadmap.md` → `roadmap.md` (tiers, order) · `components-status.md` (tables) · `backlog.md` (everything else). Stale items fixed: Popover is built (053), accordion hover decided (Work ✅ 098, PR #74), backup paths now `Desktop/En cours/Apps/DS77`.
+- **`research/sources.md` started:** every source → what we took → which decision. New rule: a source that feeds a decision gets a line there in the same session.
+- **New rule (Augustin, 21 Dec):** Claude opens **and merges** its own `ds77-work` PRs (054 amended). `ds77` stays Augustin's to merge.
 
 ## ▶ Files and org (21 Dec, 02:30) — decision 054
 - **Where things live:** Project = why (decisions, drafts, research, sources, roadmap) · `ds77-work` (private GitHub) = history + backup of every Project doc · `ds77` = truth (`spec/`, contracts, tokens) + code · Figma = design (Work = tests).
 - **Repo PR #77** (branch `spec-folder`): `docs/foundations` → `spec/foundations` (updated to 052), `spec/components.md`, `spec/figma.md`, `spec/README.md`, `spec/recipes.md`. Check green.
-- **New rules:** a decision updates its `spec/` file or contract in the same session. **At the end of each session that changes Project docs, push them to `ds77-work`** (`add_repo MoopTheLoon/ds77-work push`, same paths, one commit).
-- **Still to do (one dedicated run):** first full copy of every Project doc to `ds77-work` (only 001–003 + 054 so far), roadmap split (`roadmap.md` / `backlog.md` / `components-status.md`), `research/sources.md`. See roadmap "To do (Augustin)".
-- The Mac pulls both repos daily (steps in the roadmap).
+- **New rules:** a decision updates its `spec/` file or contract in the same session. **At the end of each session that changes Project docs, push them to `ds77-work`** (`add_repo MoopTheLoon/ds77-work push`, same paths, one branch + PR, Claude merges it: `gh api -X PUT repos/MoopTheLoon/ds77-work/pulls/<n>/merge`).
+- The Mac pulls both repos daily (steps in `backlog.md`).
 
 ## ▶ Note for the Files / Org conversation (21 Dec, 02:10)
 - **`.claude/` removed from `ds77` main (PR #76, merged).** It held 10 helper skills + 14 notes copied from `murphytrueman/design-system-ops` (MIT, with its licence). Nothing used them. Don't add them back.
@@ -50,10 +55,10 @@
 ## Code and docs
 - **Merged into `main`:** PR #26 → #65 (#39 closed). Open: none.
 - **Tokens build:** `tokens/scripts/build.mjs`; `tokens/src/figma-export.json` compact; add variables by hand when they match Figma; `npm --prefix tokens run build`. Contrast check 910 pairs, 0 fail.
-- Local copies of project docs kept for rewrites: `/home/claude/ds77-docs/dec/README.md` (decisions index), `/home/claude/ds77-docs/roadmap.md`, `/home/claude/ds77-docs/status.md`.
+- Local copies of project docs for rewrites: clone `ds77-work` (every doc, same paths) and upload with `project_write` + `local_path`.
 
 ## Learned
-- **Claude can't publish Figma libraries; Claude doesn't merge PRs.** The test-page artifact is "updated", never "published".
+- **Claude can't publish Figma libraries; Claude doesn't merge `ds77` PRs** (it does merge its own `ds77-work` PRs, 21 Dec). The test-page artifact is "updated", never "published".
 - Claude's Figma connection can't load local fonts (GT Flexa, Open Sauce One), rename files, or copy layers between files. Only move Work pages that need moving.
 - Image fills don't travel between files. A blocked Figma image download: screenshot a temporary rectangle filled with it.
 - Never find or delete Work pages by number prefix only; pick the next free number from the page list.
