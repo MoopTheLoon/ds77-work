@@ -1,6 +1,6 @@
 # 006 — Typography
 
-**Amended 22 Dec 2026 (064):** body is no longer 16 everywhere: 14 in apps, 16 on websites with little text, 18 in blog articles, with one heading ladder. `caption` removed (same as `body/xs`).
+**Amended 22 Dec 2026 (064):** body is no longer 16 everywhere: 14 in apps, 16 on websites with little text, 18 in blog articles; headings stay the same everywhere. `caption` removed (same as `body/xs`).
 
 **Decided:** 6 Dec 2026, Augustin. From draft 007. Page: "DS:77 typography".
 **Changes 003:** headings no longer change with the screen; only display (and numeral) do.

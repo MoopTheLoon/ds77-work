@@ -98,7 +98,7 @@ Numbers = decisions (`decisions/NNN-*.md`). D1–D9 = parts of 026. R = palette 
 | `murphytrueman/design-system-ops` (MIT) | Helper skills copied, unused, removed 21 Dec; kept on branch `archive/design-system-ops-helpers` | status (21 Dec) |
 | `flag-icons` (MIT) | Flags in code | 017 |
 | Material Symbols (Apache 2.0) · Geist (OFL) · GT Flexa / GT Flexa Mono (licensed) | Icon font; text font; display and mono | 006, 011, 012 |
-| Tailwind Typography (prose sizes) · Carbon type sets · Atlassian applying typography | Text size by place: 14 / 16 / 18; page title one step above a dialog title | 064 |
+| Tailwind Typography (prose sizes) · Carbon type sets · Atlassian applying typography | Text size by place: 14 / 16 / 18; one heading scale apart from the body | 064 |
 
 ## Read, not used
 - Material letter spacing (too loose for Geist / GT Flexa) — 006.

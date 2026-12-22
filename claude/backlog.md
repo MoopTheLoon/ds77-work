@@ -33,6 +33,9 @@ To edit: `crontab -e`, `i`, paste, `Esc`, `:wq`. Cron needs Full Disk Access (Sy
 - Popover on phones: Bottom Sheet? (with Date Picker, 053).
 - Accordion: content indent with the chevron at the start is a raw number (042).
 
+- **Tables 14 / 16 (064, 23 Dec):** one size, 14, for now. A 16 option = a Size on the table that sets every part.
+- **Top Bar title and Stat value (23 Dec):** sizes typed by hand, not tied to the scale.
+
 ## Decided, to apply when building
 - **Context Menu on touch:** long press → Bottom Sheet (X3, later).
 - **Nav Item / Side Navigation (Work ✅ 091, 20 Dec):** N1 — selected = tint (radius = pane xl − 8 = md) + selected text + bold label + filled icon; 2 apart; height = control default (40 / 32); section headings; groups one level (chevron at the end, children at the label edge).
@@ -129,7 +132,7 @@ Parked on purpose. Options in Work before any change.
 ## Come back later
 | Point | Notes |
 |---|---|
-| **Link 7 titles to their text style by hand** | Page Header 1, Rich Text View 6: GT Flexa can't be loaded by the plugin (064). Same look, no rush. |
+| **Link 10 titles to their text style by hand** | Page Header 1, Rich Text View 9: GT Flexa can't be loaded by the plugin (064). Same look, no rush. |
 | **Components release note** | one note, stops at 19 Dec: add 20–22 Dec before the first publish. |
 | **AI components** (Augustin, 21 Dec 04:39) | **next.** Research in Work from the Sanofi page (AI [Sanofi]) + other sources; rows in the roadmap sheet. **Prompt Input** = CB2 (063). Not started. |
 | **GT Flexa Mono on the web** | licence + font files. |
