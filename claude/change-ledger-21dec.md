@@ -28,6 +28,7 @@ Every change since the night session, checked in every place it lives. Checked 2
 | 14 | Bottom Bar animation | — (code only) | — | ✅ | — | — | — |
 | 15 | Footnotes: same Citation, no ↩ | ✅ (Figma never had ↩) | ✅ | ✅ | 057 | — | ⏳ 115 (subject 1) |
 | 17 | Small markers (22 Dec, 059 replaces 058): Inline Code same size as the text, Citation Number 12/16, Source 14/20 or 12/16 | ✅ (font to switch by hand) | ✅ | ✅ | 059 | update pending until checked | ✅ 115 |
+| 18 | Code Block (22 Dec, 060): one block, Copy always visible, 4 around, radius lg | ✅ (font to switch by hand) | ✅ | ✅ | 060 | update pending until checked | ✅ 114 |
 | 16 | AI components on the roadmap (14 rows) | — | — | — | — | To do | — |
 
 ## Found during the rewind (fixed)

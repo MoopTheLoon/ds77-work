@@ -16,24 +16,14 @@ The only list of what's open. One subject at a time, in this order. A subject cl
 ## 0. Built, waiting for your look
 - **List Item "Level 2"** (the indent, 11:54): a boolean on List Item in Components › List. Indent = Start box width, so a child lines up with its parent's label (approved in 107). Test page: List › "5 · Reorder, expand (level 2)".
 
-## 1. Small text markers — built (059), last steps
-- **Decided and built (22 Dec):** decision 059. Figma, contracts (0 differences), CHANGELOG, PR #83, test page (Code, Citation, Rich Text), Work ✅ 115.
-- **To close (Augustin):**
-  - Figma, Components › Code: set the font of the code layers to `type/family/mono` (7 Inline Code variants, 2 Code Block variants).
-  - Check Code and Citation in Figma, then merge PR #83.
-- **Later:** web licence + font files for GT Flexa Mono.
+## 1. Small text markers — done (059, PR #83 merged)
 
-## 2. Code Block
-- **Asked:**
-  - 04:33: 2 px around Copy + nested radius; one variant (no language, no separator, 2 columns); no outline, no line count, colours.
-  - 11:08: Copy always visible, top right, any length; one line = centred; "didn't we say we'd remove the title?".
-  - 11:35: explain B and C, or add a one-line version.
-- **Lives in:** Work 114 (Copy position A / B / C, S1 colours, v2 one block); Components Code Block; test page Code + Rich Text.
-- **Decided:** one variant, no header, no outline, no line numbers, S1 colours, Copy always visible in its own column.
-- **Open:**
-  - Copy position: explain B / C with a one-line case.
-  - Softer accent step for syntax colours (foundation, needs approval).
-- **Status:** explain + one-line drawing, then build.
+## 2. Code Block — built (060), last steps
+- **Built (22 Dec):** Figma, contract (0 differences), CHANGELOG, PR #84, test page (Code, Rich Text), Work ✅ 114.
+- **To close (Augustin):**
+  - Figma, Components › Code: set the font of the code layers to `type/family/mono` (7 Inline Code variants + Code Block).
+  - Check Code Block in Figma, then merge PR #84.
+- **Later:** web licence + font files for GT Flexa Mono.
 
 ## 3. Combobox (+ chip size, + menu separators)
 - **Asked:**
