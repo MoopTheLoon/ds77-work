@@ -29,24 +29,23 @@ The only list of what's open. One subject at a time, in this order. A subject cl
 - Foundations published, PR #86 merged. Code Block uses `text/accent/*/subtle` in Figma and contract.
 - Blockquote text 16 → 14 (same size as the text around it), task lists = Checkbox Medium. Augustin, 19:06: "both checkboxes and their text + the quote a little big".
 
-## 4. Calendar past days — built (062, option B, 22 Dec), waiting for Augustin's look
-- Figma, contracts, CHANGELOG, PR, test page, Work ✅ 120. **Left:** merge the PR, publish Components.
+## 4. Calendar past days — done (062, PR #90 merged, 22 Dec)
 - Later (test page only): arrow keys between days in the Period picker.
 
-## 5. Rich Text Editor + Comment Box
-- **Asked:**
-  - 11:06: toolbar radius; Comment Box padding.
-  - 11:13: no "Sent:" line; layout like the Sanofi Prompt Bar.
-  - 11:35: "T1 / CB1 and CB2 depending on the use".
-- **Lives in:** Work 119; Components Rich Text Editor, Comment Box; test page.
-- **Decided:** editor toolbar T1; Comment Box CB1 for comments, CB2 for prompts (the future AI Prompt Input); layout from 119; "Sent:" line removed.
-- **Status:** build.
+## 5. Rich Text Editor + Comment Box — built (063, 22 Dec), waiting for Augustin's look
+- T1 + CB1 in Figma, contracts, CHANGELOG, PR, test page, Work ✅ 119. **Left:** merge the PR, publish Components.
+- CB2 = Prompt Input, its own component, with the AI components.
 
 ## 6. Repo and files
 - **Branch `combobox-line1`** (PR #82, closed): stale, safe to delete.
 - **Branch `archive/design-system-ops-helpers`:** keep forever (never merge, never delete).
 - **Branch `morning-review-21dec`:** stale, safe to delete; Claude can't delete branches here.
 - **title/md:** key unchanged in Foundations; import into Work failed twice: a library glitch, not an edit.
+
+## Clean-up, when 0–6 are closed (Augustin, 22 Dec 19:26)
+- Move what is still open to `claude/backlog.md`, then delete `open-subjects`, `change-ledger-21dec`, `audit-21dec` from the project (kept in ds77-work history). Keep `057-review-21dec` (decisions).
+- Test page: remove the "Icon Button icons" switch (Work 100).
+- Figma Work: keep ✅ pages.
 
 ## Next, after 1–6
 - Text components.
