@@ -18,10 +18,8 @@ The only list of what's open. One subject at a time, in this order. A subject cl
 
 ## 1. Small text markers — done (059, PR #83 merged)
 
-## 2. Code Block — built (060), last steps
+## 2. Code Block — done (060, PR #84 merged)
 - **Built (22 Dec):** Figma, contract (0 differences), CHANGELOG, PR #84, test page (Code, Rich Text), Work ✅ 114. Code font bound to `type/family/mono` in Figma (22 Dec).
-- **To close (Augustin):**
-  - Check Code Block in Figma, then merge PR #84.
 - **Later:** web licence + font files for GT Flexa Mono.
 
 ## 3. Combobox (+ chip size, + menu separators)
