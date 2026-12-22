@@ -29,13 +29,9 @@ The only list of what's open. One subject at a time, in this order. A subject cl
 - Foundations published, PR #86 merged. Code Block uses `text/accent/*/subtle` in Figma and contract.
 - Blockquote text 16 → 14 (same size as the text around it), task lists = Checkbox Medium. Augustin, 19:06: "both checkboxes and their text + the quote a little big".
 
-## 4. Calendar past days
-- **Asked:**
-  - 11:10: "how could we show past days better?".
-  - 11:35: "I meant the past days that aren't selected; do we have a text disabled token?".
-- **Lives in:** Work 120; Components Calendar Day (Past, Disabled); test page dates.
-- **Open:** pickable past days in text/disabled or text/subtlest. text/disabled reads as "can't pick" and is exempt from contrast only when the day really can't be picked.
-- **Status (22 Dec):** three options on the test page, Inputs › Compare: past days. A = today · B = text/subtlest, other-month days hidden (recommended) · C = text/disabled, other-month days hidden (3.2:1, under AA). Waiting for his pick.
+## 4. Calendar past days — built (062, option B, 22 Dec), waiting for Augustin's look
+- Figma, contracts, CHANGELOG, PR, test page, Work ✅ 120. **Left:** merge the PR, publish Components.
+- Later (test page only): arrow keys between days in the Period picker.
 
 ## 5. Rich Text Editor + Comment Box
 - **Asked:**
