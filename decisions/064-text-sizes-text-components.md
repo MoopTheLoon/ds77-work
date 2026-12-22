@@ -46,7 +46,7 @@ Same values as `body/xs` (12/16), which came a day later. One name is enough. HT
 
 ## Open (23 Dec)
 - **Tables:** text 14 for now, one size. A 16 option for all cells is to be decided: each size would set every part (text, Tag, Avatar, Link…), since a Tag is one step smaller than the text.
-- **Rich Text View table:** first column starts 16 further in than the paragraphs. Line it up?
 
 ## Added 23 Dec (Augustin)
+- **Tables in Rich Text View** line up with the paragraphs: no space before the first column or after the last. Not a variant of Data Table, which keeps its 16.
 - **Every title is tied to the scale:** Top Bar title = `title/md`; Stat Large value = `numeral/sm` in GT Flexa (40 on phones, 48 on wider screens).

@@ -134,6 +134,8 @@ Parked on purpose. Options in Work before any change.
 | **Link 13 titles to their text style by hand** | Page Header 1, Rich Text View 9, Stat 3: GT Flexa can't be loaded by the plugin (064). Same look, no rush. |
 | **Components release note** | one note, stops at 19 Dec: add 20–22 Dec before the first publish. |
 | **AI components** (Augustin, 21 Dec 04:39) | **next.** Research in Work from the Sanofi page (AI [Sanofi]) + other sources; rows in the roadmap sheet. **Prompt Input** = CB2 (063). Not started. |
+| **Rich Text View in code** | designed, not coded yet: takes Markdown, shows it with our components. Useful for AI messages. |
+| **Markdown file reader** (Augustin, 23 Dec) | opens a `.md` file: header (name, Copy, Download), Outline on the side, Rich Text View inside. To design; Outline comes with Layouts. |
 | **GT Flexa Mono on the web** | licence + font files. |
 | **Italic** | Geist has none; parked. |
 | **Period picker on the test page** | arrow keys between days don't work yet (062). |
