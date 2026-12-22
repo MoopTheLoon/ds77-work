@@ -1,40 +1,31 @@
-# DS:77 — status (20 Dec 2026, 14:20)
+# DS:77 — status (22 Dec 2026, 20:05)
 
-**All decisions and rules: `decisions/README.md` (index, updated 20 Dec 14:15). Read it before changing anything.**
-**What's next, in tiers Essential / Next / Parked (V2): `claude/roadmap.md`. Status of every component and foundation: `claude/components-status.md`. Everything kept for later (to-dos, open decisions, review notes, real-screen gaps, inspirations): `claude/backlog.md`. Every source and what we took: `research/sources.md`.** (These four replace `components-roadmap.md`, 21 Dec.) This file only says where we are now and what we learned.
+**Rules and decisions: `decisions/README.md` (001–064). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
-## ▶ Project tidy run (21 Dec, 03:30) — done
-- **Every Project doc copied to `ds77-work`** (84 docs, same paths): ds77-work PR #1 (untouched copy, merged), then PR #2 (this tidy run).
-- **Roadmap split:** `components-roadmap.md` → `roadmap.md` (tiers, order) · `components-status.md` (tables) · `backlog.md` (everything else). Stale items fixed: Popover is built (053), accordion hover decided (Work ✅ 098, PR #74), backup paths now `Desktop/En cours/Apps/DS77`.
-- **`research/sources.md` started:** every source → what we took → which decision. New rule: a source that feeds a decision gets a line there in the same session.
-- **New rule (Augustin, 21 Dec):** Claude opens **and merges** its own `ds77-work` PRs (054 amended). `ds77` stays Augustin's to merge.
+## ▶ Now
+- **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, heading ladder, `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
+- **Open: `ds77` PR #92** (`text-components-064`). Augustin merges.
+- **To publish in Figma (Augustin):** Foundations v0.4 first, then Components.
+- **Next: AI components.** Start from the Sanofi page (AI [Sanofi], in Work) + other sources, rows "AI · …" in the roadmap sheet. Prompt Input = CB2 (063): 12 on every side, radius 16. Research first, then options on the test page.
 
-## ▶ Files and org (21 Dec, 02:30) — decision 054
-- **Where things live:** Project = why (decisions, drafts, research, sources, roadmap) · `ds77-work` (private GitHub) = history + backup of every Project doc · `ds77` = truth (`spec/`, contracts, tokens) + code · Figma = design (Work = tests).
-- **Repo PR #77** (branch `spec-folder`): `docs/foundations` → `spec/foundations` (updated to 052), `spec/components.md`, `spec/figma.md`, `spec/README.md`, `spec/recipes.md`. Check green.
-- **New rules:** a decision updates its `spec/` file or contract in the same session. **At the end of each session that changes Project docs, push them to `ds77-work`** (`add_repo MoopTheLoon/ds77-work push`, same paths, one branch + PR, Claude merges it: `gh api -X PUT repos/MoopTheLoon/ds77-work/pulls/<n>/merge`).
-- The Mac pulls both repos daily (steps in `backlog.md`).
+## How we work
+- **One conversation for components** (Augustin, 22 Dec), one subject at a time, simple words.
+- **Loop:** options on the coded test page → Augustin picks → build on both (Figma and test page) → contract, CHANGELOG, `spec/` → `ds77` PR → decision file, index, roadmap sheet, this file → `ds77-work` PR.
+- **Ask first:** no fix or foundation change without his yes.
+- One open `ds77` PR at a time, new branch from `main`; check the PR state first. He merges `ds77`; Claude opens and merges `ds77-work`. Never merge or delete the two `archive/` branches.
+- `save_file_version` before and after big Figma changes. Figma libraries: he publishes.
+- Artifacts are "updated", never "published".
 
-## ▶ Note for the Files / Org conversation (21 Dec, 02:10)
-- **`.claude/` removed from `ds77` main (PR #76, merged).** It held 10 helper skills + 14 notes copied from `murphytrueman/design-system-ops` (MIT, with its licence). Nothing used them. Don't add them back.
-- **Branch `archive/design-system-ops-helpers` in `ds77` is an archive, not a leftover:** keep it when tidying branches (or move it into `ds77-work` if all archives go there). Augustin also has a zip of the 38 files.
-
-## ▶ Now (20 Dec, 14:20)
-- **#66, #67 merged. Open PR #68** (branch `fields-field-label`): every field on Field Label. Old branches `small-batch`, `small-batch-2` can be deleted.
-- **Next (roadmap, Essential):** Layouts core (app frame, Overlay, Side Navigation). Popover waits for Date Picker.
-- **Done 20 Dec:** **Status Dot (046)** + Avatar `Show Presence` · **Segmented Control (047)** · **Tabs overflow (048)** · **Field Label + Input Group (049)** · **Context Menu (050, code only)** · **Slider (051)** · **Tracks D (052)** on `.Bar`, `.Segment`, Spinner, Progress Circle. Contracts written / re-extracted (0 differences, lint 0), decisions 046–052 + amendments to 005, 017, 018, 027, 032, 036, 044; test page updated; Figma version "Small batch (Status Dot … Slider, tracks)".
+## Figma files
+- **Foundations** `QdODH7YcuqpaMDzEDl7W7c` · **Components** `ty3Fwi2hB6jFyPx0oZDhOK` · **Work** `Owp6O1xEygX6h6znxjHyvX` (✅ pages before separator `110:27019`, ⏳ after) · Material 3 kit (reference) `j2f4Z1QuFdlI4ITavjjTjr`.
+- **Release notes:** Components `2:126` (one note, stops at 19 Dec), Foundations `3:1601` (v0.4 `195:2`).
+- **Ids (22 Dec):** Rich Text View set `541:23374` · Blockquote `528:880` · Page Header `469:2899` · Code page `473:7` (Inline Code `509:16`, Code Block `473:2921`) · Citation `509:89` · Rich Text Editor `498:568`, Comment Box `498:694` · Chip `316:422` · Combobox `475:3603` · Menu Footer `528:3985` · Calendar Day `476:2981`, Calendar `476:2982`, Date Picker `477:3161`.
 - **Components ids (20 Dec):** Status Dot page `441:2`, set `441:14` · Avatar `270:15558` (`Show Presence#442:0`) · Segmented Control page `442:3680` (Item `442:3849`, Control `442:3880`) · Tab set `354:239` (`Show Chevron#442:774`) · Field Label `443:319` (Shared `96:2`) · Input Group page `443:523` (`.Add-on` `443:860`, Input Group `443:1287`) · Slider page `444:2`, set `444:328` · `.Bar` `369:45` · Spinner `167:59` · Progress Circle `369:278`.
-- **Done 20 Dec (afternoon):** every field + Checkbox / Radio Group legend on Field Label (exposed); Field Label `State` Default / Disabled (`450:2`, `450:9`); Large field labels 16; Figma version "Fields on Field Label".
-- **Work:** ✅ up to 090 except ⏳ 020, 023, 026; 080 Popover ✅ P2 (built with Date Picker). **⏳ Layouts options drawn 20 Dec, waiting for picks:** 091 Nav Item `402:2` (rec N1) · 092 Rail `403:2` (rec R3 = sidebar collapsed) · 093 Bottom Bar `404:2` (rec B1) · 094 Header `405:2` (rec H2 + H3) · 095 Docked panel `406:2` (rec D2 + D3) · 096 Dark on the frame `407:2` (rec K1, try K2) · 097 Overlay edge `408:2` (rec E2).
-- **Done 19 Dec (late morning):** **Accordion (042)**, **Pagination (043)**, **Stepper (044)**, **Toolbar (045)** in Components + contracts + decisions + test page; On Solid backdrops back on 4 sets (aligned to the set layout); phone dialog examples centred (328); Foundations checked = repo tokens (9 collections identical); Work 079 / 081 / 082 / 083 ✅.
-- **Done 18–19 Dec:** Empty State (037), Toast (038), Banner (039 + G0 / T2), grey + brand accents (024), Icon Button On Solid (013), Badge anchor rule (075), Side Panel (040), Bottom Sheet (041) + Floating, Avatar Group tooltips, Tooltip placement / never cut / touch, Progress Circle help without icon, Components file clean-up.
 - **Components ids (19 Dec):** Accordion page `414:2` (Accordion Item `414:483`, 72 variants; Accordion `414:541`; Examples `414:542` / `414:600`) · Pagination page `414:738`, set `414:803` · Stepper page `415:2` (Step `415:91`, Stepper `415:177`) · Toolbar page `415:324`, set `415:410` · Backdrops (named `Backdrop`, bottom layer) `409:2` (Icon Button Subtle), `409:3` (Link), `409:4` (Spinner), `409:5` (Keyboard Key) · Side Panel page `396:146`, set `396:148` · Bottom Sheet page `396:147`, set `396:191` · Banner set `378:64` · Badge page `317:2` · Avatar page `270:2` · Tooltip `325:20133`, Rich Tooltip `325:20140` · Panel Header set `362:8` · Dialog set `362:67` · Progress Bar `369:62` (Small Top variant `369:46`) · Toggle Button Subtle `75:7395` · Icon Toggle Button Subtle `75:4823` · Icon Button Outline `52:5426` · Divider `354:288` · Menu `172:2245`.
-- **Work:** ✅ up to 083 (except 080); ⏳ 020, 023, 026, 080 (Popover, parked until Date Picker), ✅ 084 Status Dot `369:2`, ✅ 085 Segmented Control `370:2`, **086 Tabs overflow `371:2`, 087 Field Label + Input Group `372:2`, 088 Context Menu `373:2`, 089 Slider `374:2`** (drawn 19–20 Dec, reworked 20 Dec, waiting for picks); ✅ 090 Tracks `385:2` = D (brand tint, 4 gap, round ends).
 - **Segmented Bar (19 Dec):** `.Segment` `421:707`, `.Segmented Bar` `421:708` (Progress Bar page); used by Stepper Compact and `.Strength Meter` `93:66` (Tone mode per level).
-- **Release notes:** Components `2:126` (one note "Unreleased · v0.1"), Foundations `3:1601` (v0.3 `180:2`). Foundations text styles use GT Flexa: load only the entry's fonts.
 
 ## Coded test pages
-- https://claude.ai/artifact/C6ordhnf1eGj2chXyiu5db (version 1797773812-50c3) — Workspace, Sign up, All components, Foundations; Theme / Density / Shape switches. Local copy: `/home/claude/testpages/` (`index.html`, `ds77.css`, `avatar-photo.jpg`); screenshot helpers `/tmp/shot9.py` (`page()` helper, importable) … `/tmp/shot30.py`.
+- https://claude.ai/artifact/C6ordhnf1eGj2chXyiu5db — Workspace, Sign up, All components, Foundations; Theme / Density / Shape switches. Local copy: `/home/claude/testpages/` (`index.html`, `ds77.css`, `avatar-photo.jpg`); checks: page errors 0, every block filled, before each update.
 - **Augustin also edits the page through the agent inside the artifact.** Before each publish: `list_files` (or read) the live version, work from it, keep his edits. Refused as "would undo recent changes" but intended → `base_version` + "!".
 - **Everything learned there is in `claude/test-pages-findings.md`.** Test pages feed the build.
 - **The page script is one block `{ … }`:** `$`, `$$`, `I` live inside it. New code goes before the block's closing `}` (after `route();radii();…`), never after it ("$ is not defined", 19 Dec).
@@ -42,22 +33,15 @@
 - Classes: `.card2`, `.scard`, `dialog.dlg` (+ `.spnl`, `.bsht`, `.float`, `.full`, `.hdl`), `.pb`, `.prg`, `.pring`, `.es`, `.toast(s)`, `.bnr`, `.tab`, `.lt`, `.gtip`, `.tip` / `.rtip` + `.fx`, **`.acc` (`.div` / `.bx` / `.con`, `.lg`, `.st`), `.pg` / `.pgc`, `.stp` / `.stv` / `.mk`, `.tbar` (`.fl`) — block `#navdemo`**; **20 Dec: `.sdot`, `.pres`, `.sgc`, `.tabs.scroll`, `.tabsar`, `.fdl`, `.igr`, `.ao`, `.sld`, `.cmrow`, `.menu.ctx`, `.pcs`; Spinner and Progress Circle are drawn as SVG arcs by a script (`.spin` gets an `<svg>`, `.pring` is replaced) — blocks `#sddemo` … `#cmdemo`. The global `$` takes one argument (no root): use `el.querySelector`. CSS added near the top loses to later rules of the same weight: double the class (`.spin.spin`).** **Arcs: draw each one as its own SVG path (`A` command), never with `stroke-dashoffset` (Safari drew part of the track missing, 20 Dec).**
 - `AV()` makes a `<button>` by default; `TAG(label,{href})` = clickable tag; `MI({val:0})` writes no `data-val`.
 
-## Agent-ready DS (decision 026)
-- Contract = `components/<name>/contract.json` + `<name>.md`; `tools/contracts/extract-figma.js` + `build_contract.py` (`write` / `check` / `lint`); `packages/react` with Text, Heading, Section + 13 tests. Last run 19 Dec: 0 differences, lint 0.
-- **Rule:** a Figma change to a component = re-extract its contract in the same session; new rules get a level.
-
-## Figma files (DS:77 folder)
-- **Foundations** https://www.figma.com/design/QdODH7YcuqpaMDzEDl7W7c — published 18 Dec; **checked 19 Dec: identical to `tokens/src/figma-export.json`** (hash per collection, order aside).
-- **Components** https://www.figma.com/design/ty3Fwi2hB6jFyPx0oZDhOK — not published. Last versions: "Before On Solid backdrops", "Before Accordion, Pagination, Stepper, Toolbar", "Accordion, Pagination, Stepper, Toolbar".
-- **DS:77 Work** https://www.figma.com/design/Owp6O1xEygX6h6znxjHyvX — ✅ 012 → ✅ 083 (not 080), `---` `110:27019`, ⏳ 020, 023, 026, 080, `---` `110:26424`, 🗄. **Work has no library linked: mockups are drawn frames** (Progress Bar can't be imported there until published).
-- **Material 3 Design Kit** (reference): https://www.figma.com/design/j2f4Z1QuFdlI4ITavjjTjr.
-
-## Code and docs
-- **Merged into `main`:** PR #26 → #65 (#39 closed). Open: none.
-- **Tokens build:** `tokens/scripts/build.mjs`; `tokens/src/figma-export.json` compact; add variables by hand when they match Figma; `npm --prefix tokens run build`. Contrast check 910 pairs, 0 fail.
-- Local copies of project docs for rewrites: clone `ds77-work` (every doc, same paths) and upload with `project_write` + `local_path`.
+## Code
+- `ds77`: `npm run check` = contract lint, token types, contrast, React tests. `packages/react`: 9 text components, 27 tests.
+- Contracts: `components/<name>/contract.json` + `tools/contracts/`. A Figma change = contract updated in the same session.
+- Tokens: edit `tokens/src/figma-export.json` to match Figma, then `npm --prefix tokens run build`.
 
 ## Learned
+- **GT Flexa (22 Dec):** the plugin can't load it, so a style in GT Flexa can't be applied. Same look: set Geist Medium, write the text, then bind `fontSize`, `lineHeight`, `letterSpacing`, `fontFamily` with `setRangeBoundVariable` (family last). Text can't be edited after that.
+- **Combining as variants** changes property keys; a component already used elsewhere keeps its instances. A bound paint can show black or grey: give it the colour from `resolveForConsumer`.
+- **Before removing a style or variable:** move every use first, in Work too, then delete.
 - **Claude can't publish Figma libraries; Claude doesn't merge `ds77` PRs** (it does merge its own `ds77-work` PRs, 21 Dec). The test-page artifact is "updated", never "published".
 - Claude's Figma connection can't load local fonts (GT Flexa, Open Sauce One), rename files, or copy layers between files. Only move Work pages that need moving.
 - Image fills don't travel between files. A blocked Figma image download: screenshot a temporary rectangle filled with it.

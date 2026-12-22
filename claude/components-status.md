@@ -90,6 +90,6 @@ Every ✅ component has a contract in the repo (`components/<name>/`, decision 0
 
 ## Shared parts, code-only, recipes, utilities
 - Shared: `.Help Text`, `.Inset Icon Button` (⏸ logic), `.Field Start` / `.Field End` (→ `.Input Start` / `.Input End` with the rename), `.Keyboard Key`, `Flag` (⏸ library), `Requirement`, `.Strength Meter` (✅ on `.Segmented Bar`, 19 Dec), `.Bar`, `Field Label`.
-- Code-only: Text · Heading · Section ✅ (`packages/react`, 13 tests); with Layouts: Stack, Grid, Container, App Shell, Form Layout, Scrollable Area, Aspect Ratio, Overlay; with content: Code, Kbd, Blockquote, List, Visually Hidden; Relative Time; Tag Group · Chip Group contracts; Pressable · Anchor · Skip Link · Live Region · Focus Scope · Theme · Portal · Presence · Format Number / Date ⬜.
+- Code-only: Text · Heading · Section · Text List · Visually Hidden ✅ (`packages/react`, with Link, Inline Code, Keyboard Key, Blockquote; 27 tests, 064); with Layouts: Stack, Grid, Container, App Shell, Form Layout, Scrollable Area, Aspect Ratio, Overlay; with content: Code, Kbd, Blockquote, List, Visually Hidden; Relative Time; Tag Group · Chip Group contracts; Pressable · Anchor · Skip Link · Live Region · Focus Scope · Theme · Portal · Presence · Format Number / Date ⬜.
 - Recipes: Buttons ✅ (`build-buttons.js`), Fields ✅ (no build script yet).
 - Figma utilities: Cover ✅ · Release notes ✅ (19 Dec: one grouped note per file so far).
