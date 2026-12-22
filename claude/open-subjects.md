@@ -22,34 +22,14 @@ The only list of what's open. One subject at a time, in this order. A subject cl
 - **Built (22 Dec):** Figma, contract (0 differences), CHANGELOG, PR #84, test page (Code, Rich Text), Work ✅ 114. Code font bound to `type/family/mono` in Figma (22 Dec).
 - **Later:** web licence + font files for GT Flexa Mono.
 
-## 3. Combobox (+ chip size, + menu separators)
-- **Asked:**
-  - 04:36: one line at rest, limit lines when focused, menu Select all / options / buttons with separators.
-  - 11:09: chevron not aligned.
-  - 11:10: separators full width, bottom one hidden, buttons stuck to the bottom.
-  - 11:35: "3 lines max ok, bottom padding still not = top", "maybe add a chip size?", "chevron: middle when expanded? in the screenshot it was offset on a one-line box".
-- **Lives in:**
-  - Work 117 (focus, chips C1 / C2, D1 menu).
-  - Work 121 (separators).
-  - Components: Combobox, Chip, Menu Section.
-  - Test page: Combobox.
-  - PR #82.
-- **Decided:** F2 (3 lines max), D1 menu, full-width separators look better (121).
-- **Picked (22 Dec, 18:42 and 18:54), live on the test page:**
-  - Chip Extra Small 24: 8, label 12 strong, × button 24 (full height, icon 16), nothing after it. Reuses `.Inset Icon Button` Small, no new size.
-  - Chips in the box: 24, 8 around (box 40), 4 apart. Up to 3 lines, then scrolls. Bottom space = top.
-  - Arrow in the middle of the box.
-  - Menu lines full width; items stay 2 apart.
-  - Typing (proposed): at least 64 wide; if it doesn't fit after the last chip it goes to a new line; the box scrolls to it.
-- **Next, after Augustin tries it:** Figma (Chip Extra Small; Combobox; Menu side padding moves to Menu Section; footer part for Clear all / Done), contracts, CHANGELOG, PR, Work 117 + 121 ✅.
-- **PR #82:** closed, not needed any more (arrow in the middle).
+## 3. Combobox (+ chip size, + menu separators) — built (061, 22 Dec), waiting for Augustin's look
+- Figma: Chip Extra Small, Combobox Multiple, Menu Section, Menu Footer, example on the Combobox page. Contracts (0 differences), CHANGELOG, test page, Work ✅ 117 and ✅ 121.
+- **Left:** Augustin merges the PR, publishes Components, confirms Small and Large (chips 24 and 32).
+- Blockquote: Size Medium 14 / Large 16.
 
 ## 2b. Code colours — done (22 Dec)
 - Foundations published, PR #86 merged. Code Block uses `text/accent/*/subtle` in Figma and contract.
 - Blockquote text 16 → 14 (same size as the text around it), task lists = Checkbox Medium. Augustin, 19:06: "both checkboxes and their text + the quote a little big".
-
-## 3b. Chip 24, space before the × — open (22 Dec)
-- Augustin: "the x button touches the text, normal ? lets agree on this before building combobox". Options 0 / 2 / 4 on the test page (Inputs › Compare: chip sizes, with the three existing sizes above). Recommended: 4, same as chip 32. Combobox build waits for this.
 
 ## 4. Calendar past days
 - **Asked:**
@@ -69,8 +49,7 @@ The only list of what's open. One subject at a time, in this order. A subject cl
 - **Status:** build.
 
 ## 6. Repo and files
-- **PR #82** (chevron on line 1): closed 21 Dec (one open PR at a time); branch kept, comes back with subject 3.
-- **Branch `combobox-line1`:** PR #82's branch.
+- **Branch `combobox-line1`** (PR #82, closed): stale, safe to delete.
 - **Branch `archive/design-system-ops-helpers`:** keep forever (never merge, never delete).
 - **Branch `morning-review-21dec`:** stale, safe to delete; Claude can't delete branches here.
 - **title/md:** key unchanged in Foundations; import into Work failed twice: a library glitch, not an edit.
