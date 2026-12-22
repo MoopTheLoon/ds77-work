@@ -39,5 +39,5 @@
 ## Known, accepted
 - Headings with code on two lines in a row: the boxes can touch or overlap by a few pixels.
 - 14/20 text: the source box fills the line, so it can touch a box right above or below.
-- Figma can't show tabular figures. Claude can't load GT Flexa Mono there: the code layers are Geist Mono until Augustin sets them to `type/family/mono`.
+- Figma can't show tabular figures. Code layers are bound to `type/family/mono` (done 22 Dec).
 - Devices without GT Flexa Mono show their own mono font until the web font (licence) is added.
