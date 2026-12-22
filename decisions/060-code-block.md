@@ -20,4 +20,4 @@
 ## Known
 - 10 above and below is 4 + 6. The 6 isn't a spacing token: it centres a 20 line on the 32 button.
 - In light mode the syntax colours are close to the text colour (about 15:1). Accepted.
-- Figma: Geist Mono until Augustin switches the font to `type/family/mono`.
+- Figma: code text is bound to `type/family/mono`. Claude can bind it (range by range) but can't load the font: do text edits first, bind last.
