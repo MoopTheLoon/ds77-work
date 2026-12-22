@@ -35,15 +35,16 @@ The only list of what's open. One subject at a time, in this order. A subject cl
   - Test page: Combobox.
   - PR #82.
 - **Decided:** F2 (3 lines max), D1 menu, full-width separators look better (121).
+- **Answered (22 Dec, 18:42):** Chip gets a new size, 24 (padding to confirm); menu lines full width.
 - **Open:**
-  - Chevron: middle or line 1 when the box grows.
-  - New Chip size 24.
-  - Bottom padding in 117.
-  - Separator: clip + radius bug in the 121 drawing.
-- **Status:**
-  - PR #82 waits for the chevron answer.
-  - Test page fixed: one-line offset, "+N more" bug, menu footer.
-  - Chips back to Figma's 32 until the size is decided.
+  - Chip Extra Small 24, proposed: 8, label 12, 2, × button 20 (icon 16), 2. Needs `.Inset Icon Button` Extra Small 20. Hit area 24.
+  - Arrow: first line (suggested, Fluent) or middle (MUI, Ant Design, React Select, Calcite). Ours only grows on focus, so in the middle it moves under the pointer.
+  - Full-width lines in Figma: Menu's side padding (4) moves from Menu to Menu Section (heading and items), so the Divider reaches the edges. Changes every Menu. The Combobox footer (Clear all / Done) needs a part.
+- **Fixed in the drawing, to port:** bottom space equal to the top (the scroll area is inside the padding; the arrow is outside it).
+- **PR #82:** closed; chevron comes back with this subject.
+
+## 2b. Code colours — reopened as a question (22 Dec, 18:42)
+- Softer step for syntax colours: new tokens `text/accent/*/default` on the existing palette, light 70 (about 8.2:1) and dark 20 (about 9:1), both AAA. Preview: test page, Content › Compare: code colours. Foundation change: waits for Augustin.
 
 ## 4. Calendar past days
 - **Asked:**
