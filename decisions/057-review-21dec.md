@@ -36,13 +36,8 @@
 - **Code font:** GT Flexa Mono (already 006; Figma shows Geist Mono until the font is installed).
 - **Button:** State Loading (same width, spinner, aria-disabled, never disabled).
 
-## Open (see `claude/open-subjects.md`)
-- Small markers, one family: Inline Code, Citation number, Citation link chip (like Sanofi "Sources / Citation" Style Link).
-- Code Block Copy position; softer accent step for syntax colours (foundation).
-- Combobox: chevron place when the box grows, a 24 Chip size, bottom padding.
-- Menu separators: inset or full width (121).
-- Past days you can pick: which grey (120).
-- Rich Text Editor toolbar T1, Comment Box CB1 / CB2 (119): build.
+## Open on 21 Dec, all closed on 22 Dec
+- Small markers → 059. Code Block and code colours → 060, 024. Combobox, chip 24, menu separators → 061. Past days → 062. Editor toolbar, Comment Box → 063.
 
 ## Parked
 - **Calendar / Date Picker (review 04:37):** a way to jump to a year or month; use the native picker on phones.
