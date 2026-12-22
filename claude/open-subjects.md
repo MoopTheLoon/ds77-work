@@ -35,16 +35,18 @@ The only list of what's open. One subject at a time, in this order. A subject cl
   - Test page: Combobox.
   - PR #82.
 - **Decided:** F2 (3 lines max), D1 menu, full-width separators look better (121).
-- **Answered (22 Dec, 18:42):** Chip gets a new size, 24 (padding to confirm); menu lines full width.
-- **Open:**
-  - Chip Extra Small 24, proposed: 8, label 12, 2, × button 20 (icon 16), 2. Needs `.Inset Icon Button` Extra Small 20. Hit area 24.
-  - Arrow: first line (suggested, Fluent) or middle (MUI, Ant Design, React Select, Calcite). Ours only grows on focus, so in the middle it moves under the pointer.
-  - Full-width lines in Figma: Menu's side padding (4) moves from Menu to Menu Section (heading and items), so the Divider reaches the edges. Changes every Menu. The Combobox footer (Clear all / Done) needs a part.
-- **Fixed in the drawing, to port:** bottom space equal to the top (the scroll area is inside the padding; the arrow is outside it).
-- **PR #82:** closed; chevron comes back with this subject.
+- **Picked (22 Dec, 18:42 and 18:54), live on the test page:**
+  - Chip Extra Small 24: 8, label 12 strong, × button 24 (full height, icon 16), nothing after it. Reuses `.Inset Icon Button` Small, no new size.
+  - Chips in the box: 24, 8 around (box 40), 4 apart. Up to 3 lines, then scrolls. Bottom space = top.
+  - Arrow in the middle of the box.
+  - Menu lines full width; items stay 2 apart.
+  - Typing (proposed): at least 64 wide; if it doesn't fit after the last chip it goes to a new line; the box scrolls to it.
+- **Next, after Augustin tries it:** Figma (Chip Extra Small; Combobox; Menu side padding moves to Menu Section; footer part for Clear all / Done), contracts, CHANGELOG, PR, Work 117 + 121 ✅.
+- **PR #82:** closed, not needed any more (arrow in the middle).
 
-## 2b. Code colours — reopened as a question (22 Dec, 18:42)
-- Softer step for syntax colours: new tokens `text/accent/*/default` on the existing palette, light 70 (about 8.2:1) and dark 20 (about 9:1), both AAA. Preview: test page, Content › Compare: code colours. Foundation change: waits for Augustin.
+## 2b. Code colours — open (22 Dec)
+- Finding: accents only have `text/accent/*/strong` (90 / 10). Every other colour (brand, danger, info…) has strong 90 / 10, default 70 / 20, subtle 60 / 30 (005, 012), and `icon/accent/*/default` already uses 70 / 20.
+- Proposed: add `text/accent/*/default` (70 / 20, AAA) and use it for S1. Preview with the three steps: test page, Content › Compare: code colours. Foundation change: waits for Augustin.
 
 ## 4. Calendar past days
 - **Asked:**
