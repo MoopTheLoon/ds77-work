@@ -11,7 +11,7 @@
 - At rest: one line, as many chips as fit, then "+N more".
 - Focused: every chip, up to 3 lines, then it scrolls.
 - Same space above, below and at the start: 4 in Small, 8 in Medium and Large. 4 between chips. One line is as tall as any input (32 / 40 / 48).
-- Chips are 24 in Small and Medium, 32 in Large (Claude's choice for Large and Small, to confirm).
+- Chips are 24 in Small and Medium, 32 in Large.
 - The arrow stays in the middle.
 - Room to type: at least 64, on a new line if needed.
 
