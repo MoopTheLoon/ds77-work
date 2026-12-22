@@ -44,12 +44,12 @@ The only list of what's open. One subject at a time, in this order. A subject cl
 - **Next, after Augustin tries it:** Figma (Chip Extra Small; Combobox; Menu side padding moves to Menu Section; footer part for Clear all / Done), contracts, CHANGELOG, PR, Work 117 + 121 ✅.
 - **PR #82:** closed, not needed any more (arrow in the middle).
 
-## 2b. Code colours — decided (22 Dec), one step left
-- `text/accent/*/default` + `subtle` created in Foundations (28 tokens), repo PR #86. Code uses `subtle` (test page done).
-- **Left:** Augustin publishes Foundations → bind Code Block to `subtle` in Components, contract, CHANGELOG.
+## 2b. Code colours — done (22 Dec)
+- Foundations published, PR #86 merged. Code Block uses `text/accent/*/subtle` in Figma and contract.
+- Blockquote text 16 → 14 (same size as the text around it), task lists = Checkbox Medium. Augustin, 19:06: "both checkboxes and their text + the quote a little big".
 
 ## 3b. Chip 24, space before the × — open (22 Dec)
-- Augustin: "the x button touches the text, normal ? lets agree on this before building combobox". Options 0 / 2 / 4 on the test page (Inputs › Compare: chip 24). Recommended: 4, same as chip 32. Combobox build waits for this.
+- Augustin: "the x button touches the text, normal ? lets agree on this before building combobox". Options 0 / 2 / 4 on the test page (Inputs › Compare: chip sizes, with the three existing sizes above). Recommended: 4, same as chip 32. Combobox build waits for this.
 
 ## 4. Calendar past days
 - **Asked:**
