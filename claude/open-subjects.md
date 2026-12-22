@@ -22,10 +22,8 @@ The only list of what's open. One subject at a time, in this order. A subject cl
 - **Built (22 Dec):** Figma, contract (0 differences), CHANGELOG, PR #84, test page (Code, Rich Text), Work ✅ 114. Code font bound to `type/family/mono` in Figma (22 Dec).
 - **Later:** web licence + font files for GT Flexa Mono.
 
-## 3. Combobox (+ chip size, + menu separators) — built (061, 22 Dec), waiting for Augustin's look
-- Figma: Chip Extra Small, Combobox Multiple, Menu Section, Menu Footer, example on the Combobox page. Contracts (0 differences), CHANGELOG, test page, Work ✅ 117 and ✅ 121.
-- **Left:** Augustin merges the PR, publishes Components, confirms Small and Large (chips 24 and 32).
-- Blockquote: Size Medium 14 / Large 16.
+## 3. Combobox — done (061, PR #89 merged, 22 Dec)
+- Augustin 19:18: "ok good" (Small and Large sizes included). Blockquote: Size Medium 14 / Large 16.
 
 ## 2b. Code colours — done (22 Dec)
 - Foundations published, PR #86 merged. Code Block uses `text/accent/*/subtle` in Figma and contract.
@@ -37,7 +35,7 @@ The only list of what's open. One subject at a time, in this order. A subject cl
   - 11:35: "I meant the past days that aren't selected; do we have a text disabled token?".
 - **Lives in:** Work 120; Components Calendar Day (Past, Disabled); test page dates.
 - **Open:** pickable past days in text/disabled or text/subtlest. text/disabled reads as "can't pick" and is exempt from contrast only when the day really can't be picked.
-- **Status:** answer the question, redraw only that part.
+- **Status (22 Dec):** three options on the test page, Inputs › Compare: past days. A = today · B = text/subtlest, other-month days hidden (recommended) · C = text/disabled, other-month days hidden (3.2:1, under AA). Waiting for his pick.
 
 ## 5. Rich Text Editor + Comment Box
 - **Asked:**
