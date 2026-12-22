@@ -1,11 +1,12 @@
-# DS:77 — status (22 Dec 2026, 20:05)
+# DS:77 — status (23 Dec 2026, 00:50)
 
 **Rules and decisions: `decisions/README.md` (001–064). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
 ## ▶ Now
-- **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, heading ladder, `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
+- **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, one heading scale everywhere (32 to 14, corrected 23 Dec), `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
 - **Open: `ds77` PR #92** (`text-components-064`). Augustin merges.
 - **To publish in Figma (Augustin):** Foundations v0.4 first, then Components.
+- **Waiting for Augustin (064, Open):** tables 14 / 16, table alignment in Rich Text View, Top Bar and Stat titles.
 - **Next: AI components.** Start from the Sanofi page (AI [Sanofi], in Work) + other sources, rows "AI · …" in the roadmap sheet. Prompt Input = CB2 (063): 12 on every side, radius 16. Research first, then options on the test page.
 
 ## How we work

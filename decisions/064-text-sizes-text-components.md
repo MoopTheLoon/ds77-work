@@ -1,20 +1,27 @@
-# 064 — Text sizes, heading ladder, text components
+# 064 — Text sizes, one heading scale, text components
 
-**22 Dec 2026, approved by Augustin.** Amends 006 (body 16 everywhere) and 026 (Heading defaults). Built the same day: Figma Foundations + Components, code, test page (PR #92).
+**22 Dec 2026, approved by Augustin.** Amends 006 (body 16 everywhere) (026 Heading defaults stay). Built the same day (PR #92).
+**Corrected 23 Dec, Augustin, before release:** headings no longer change with the text size; H4, H5 and H6 each have their own size.
 
 ## 1. Text size follows where it is read
-| Where | Size name | Text | H1 | H2 | H3 | H4 |
-|---|---|---|---|---|---|---|
-| Apps | Medium | 14 | 24 | 20 | 16 | 14 |
-| Websites with little text | Large | 16 | 28 | 24 | 20 | 16 |
-| Blog articles | Extra Large | 18 | 32 | 28 | 24 | 20 |
+| Where | Size name | Body text |
+|---|---|---|
+| Apps | Medium | 14 |
+| Websites with little text | Large | 16 |
+| Blog articles | Extra Large | 18 |
 
-- One ladder of six existing styles: title sm / md / lg (14 / 16 / 20), heading sm / md / lg (24 / 28 / 32). One step per level; bigger text starts one step higher. H5 and H6 look like H4.
-- In apps: page title 24, dialog and side panel title 20, card and small panel title 16. **Page Header title 20 → 24.**
+Code: `<Section textSize="md | lg | xl">`, set once; `lg` when nothing is set.
+
+**Headings: one scale everywhere, one style per level**
+| H1 | H2 | H3 | H4 | H5 | H6 |
+|---|---|---|---|---|---|
+| heading/lg 32 | heading/md 28 | heading/sm 24 | title/lg 20 | title/md 16 | title/sm 14 |
+
+- In blog articles, stop at H4: H5 and H6 are smaller than the text.
+- A component picks the style that fits its space, whatever the level: app page title 24 (**Page Header 20 → 24**), dialog and side panel 20, card and small panel 16.
 - Display (40 and up) = hero titles only.
-- Code: `<Section textSize="md | lg | xl">`, set once; `lg` when nothing is set.
 
-**Why:** "16 everywhere" was wrong for dense apps and small for long reading (Augustin). Tailwind Typography has the same three sizes, Carbon splits product (14) and editorial (16), Atlassian uses its largest body for blogs and one heading size for app page titles, a smaller one for dialogs.
+**Why:** "body 16 everywhere" was wrong for dense apps and small for long reading. Tailwind Typography has the same three text sizes, Carbon splits product (14) and editorial (16). Atlassian's headings are one scale apart from the body, with the same six sizes, and its app page titles are 24.
 
 ## 2. `caption` removed
 Same values as `body/xs` (12/16), which came a day later. One name is enough. HTML `<caption>` and `<figcaption>` are elements, not styles.
@@ -31,7 +38,13 @@ Same values as `body/xs` (12/16), which came a day later. One name is enough. HT
 - Keyboard Key: the prop is `look` in code (`style` is an HTML attribute); a symbol gets a spoken `name` (⌘ = Command).
 
 ## Known
-- The Figma plugin can't load GT Flexa: 7 titles (Page Header 1, Rich Text View 6) are bound to the heading variables, not linked to the text style. Same look. Link them by hand when convenient.
+- The Figma plugin can't load GT Flexa: 10 titles (Page Header 1, Rich Text View 9) are bound to the heading variables, not linked to the text style. Same look. Link them by hand when convenient.
 
 ## Rejected
-- Body 16 everywhere; heading sizes picked one by one; a seventh size.
+- Body 16 everywhere.
+- Headings that grow with the text (22 Dec version): three scales to remember, and H4 to H6 looked the same.
+
+## Open (23 Dec)
+- **Tables:** text 14 for now, one size. A 16 option for all cells is to be decided: each size would set every part (text, Tag, Avatar, Link…), since a Tag is one step smaller than the text.
+- **Rich Text View table:** first column starts 16 further in than the paragraphs. Line it up?
+- **Two titles not tied to the scale:** Top Bar title (typed 16) and Stat value (typed 40, Geist instead of the display font).
