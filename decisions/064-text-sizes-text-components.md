@@ -38,7 +38,7 @@ Same values as `body/xs` (12/16), which came a day later. One name is enough. HT
 - Keyboard Key: the prop is `look` in code (`style` is an HTML attribute); a symbol gets a spoken `name` (⌘ = Command).
 
 ## Known
-- The Figma plugin can't load GT Flexa: 10 titles (Page Header 1, Rich Text View 9) are bound to the heading variables, not linked to the text style. Same look. Link them by hand when convenient.
+- The Figma plugin can't load GT Flexa: 13 titles (Page Header 1, Rich Text View 9, Stat 3) are bound to the heading variables, not linked to the text style. Same look. Link them by hand when convenient.
 
 ## Rejected
 - Body 16 everywhere.
@@ -47,4 +47,6 @@ Same values as `body/xs` (12/16), which came a day later. One name is enough. HT
 ## Open (23 Dec)
 - **Tables:** text 14 for now, one size. A 16 option for all cells is to be decided: each size would set every part (text, Tag, Avatar, Link…), since a Tag is one step smaller than the text.
 - **Rich Text View table:** first column starts 16 further in than the paragraphs. Line it up?
-- **Two titles not tied to the scale:** Top Bar title (typed 16) and Stat value (typed 40, Geist instead of the display font).
+
+## Added 23 Dec (Augustin)
+- **Every title is tied to the scale:** Top Bar title = `title/md`; Stat Large value = `numeral/sm` in GT Flexa (40 on phones, 48 on wider screens).

@@ -6,7 +6,7 @@
 - **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, one heading scale everywhere (32 to 14, corrected 23 Dec), `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
 - **Open: `ds77` PR #92** (`text-components-064`). Augustin merges.
 - **To publish in Figma (Augustin):** Foundations v0.4 first, then Components.
-- **Waiting for Augustin (064, Open):** tables 14 / 16, table alignment in Rich Text View, Top Bar and Stat titles.
+- **Waiting for Augustin (064, Open):** table alignment in Rich Text View. Tables stay at 14; a 16 size waits for a real case.
 - **Next: AI components.** Start from the Sanofi page (AI [Sanofi], in Work) + other sources, rows "AI · …" in the roadmap sheet. Prompt Input = CB2 (063): 12 on every side, radius 16. Research first, then options on the test page.
 
 ## How we work
