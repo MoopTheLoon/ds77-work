@@ -6,9 +6,9 @@
 | Point | Notes |
 |---|---|
 | **GitHub `ds77`** | Only `main` and the two `archive/` branches are left (22 Dec). They point to history that is also in `main`; keep them as bookmarks. |
-| **Publish Components library** | After each batch, when you want the changes in other files. |
+| **Publish Foundations, then Components** | Foundations v0.4 (064: `caption` removed); Components after each batch. |
 | **Work ⏳ 020, 023, 026, 096, 097, 100** | Open or parked: see Open decisions. |
-| **Real screens R1–R15** | Pick, after options in Work (below). |
+| **Real screens R1–R15** | Pick, after options in Work (below). R1, R2 done (064). |
 
 `ds77-work` PRs: Claude opens and merges them itself (Augustin, 21 Dec).
 
@@ -61,8 +61,8 @@ Test: moop.studio, Flick (Inbox, Flick view), Ritual (Habits, One habit) rebuilt
 ### New, to decide (options in Work first)
 | # | Item | Tier | Notes |
 |---|---|---|---|
-| R1 | **Eyebrow / overline style** | Essential 7 (foundation, type) | moop.studio uses mono all caps; 006 forbids all caps. Options: `label/sm` + colour, or mono `code` style, sentence case. |
-| R2 | **Emphasis in a headline** | Essential 7 (type rule) | One word in brand colour (moop.studio "move faster."). Rule or not. |
+| R1 | **Eyebrow / overline style** | ✅ 064 | `label/sm`, `text/subtle`, sentence case. |
+| R2 | **Emphasis in a headline** | ✅ 064 | One word or short phrase, `text/brand/default`. |
 | R3 | **Tinted section surface** | Essential 7 (foundation, Augustin) | Full-width band lighter than `background/brand/default` (10): the site's lavender is ~5 (`brand/subtle`?). |
 | R4 | **Progress Ring with a value inside** | Next (036 amendment) | The test page wrote "1/4" in 10 px: **breaks the 12 px minimum (006)**. Bigger ring at Small, or value outside. |
 | R5 | **Completion control** | Next | Habit done / not done: round check that turns brand. Or a rule: use Checkbox Large / Icon Toggle Button (014 is Neutral only). |
@@ -92,7 +92,7 @@ Test: moop.studio, Flick (Inbox, Flick view), Ritual (Habits, One habit) rebuilt
 | **Field Label** | ✅ built 20 Dec (049), on every field (PR #68) | shared part: label, "• Optional" / "• Required", info icon → Rich Tooltip, description, State Disabled. Becomes Input Label with the rename. |
 | **Input Group** | ✅ built 20 Dec (049, G4) | add-ons joined 2 apart; inside vs joined rule. Model to settle (Work ⏳ 101). |
 | **Hover Card** | 🟡 Next | preview on hover / focus of a person or link; no buttons inside. |
-| **Heading + text components** | 🟡 V1, code-only | add Code, Kbd, Blockquote, List, Visually Hidden to Text / Heading / Section. |
+| **Heading + text components** | ✅ built (064) | |
 | **Item** | 🟡 with List | generic row (start / content / end) shared by Menu, List, Nav, Metadata rows. |
 | **Layout** (primitives) | 🟡 V1, Layouts | Stack, Grid, Container, App Shell, Section, Form Layout. |
 | **Lightbox** | 🟡 V1, Next | full-screen media viewer (Overlay + Image + previous / next). |
@@ -129,8 +129,9 @@ Parked on purpose. Options in Work before any change.
 ## Come back later
 | Point | Notes |
 |---|---|
-| **Text components** (Augustin, 21 Dec) | **next, now.** |
-| **AI components** (Augustin, 21 Dec 04:39) | after text components. Research in Work from the Sanofi page (AI [Sanofi]) + other sources; rows in the roadmap sheet. **Prompt Input** = CB2 (063). Not started. |
+| **Link 7 titles to their text style by hand** | Page Header 1, Rich Text View 6: GT Flexa can't be loaded by the plugin (064). Same look, no rush. |
+| **Components release note** | one note, stops at 19 Dec: add 20–22 Dec before the first publish. |
+| **AI components** (Augustin, 21 Dec 04:39) | **next.** Research in Work from the Sanofi page (AI [Sanofi]) + other sources; rows in the roadmap sheet. **Prompt Input** = CB2 (063). Not started. |
 | **GT Flexa Mono on the web** | licence + font files. |
 | **Italic** | Geist has none; parked. |
 | **Period picker on the test page** | arrow keys between days don't work yet (062). |
