@@ -44,9 +44,12 @@ The only list of what's open. One subject at a time, in this order. A subject cl
 - **Next, after Augustin tries it:** Figma (Chip Extra Small; Combobox; Menu side padding moves to Menu Section; footer part for Clear all / Done), contracts, CHANGELOG, PR, Work 117 + 121 ✅.
 - **PR #82:** closed, not needed any more (arrow in the middle).
 
-## 2b. Code colours — open (22 Dec)
-- Finding: accents only have `text/accent/*/strong` (90 / 10). Every other colour (brand, danger, info…) has strong 90 / 10, default 70 / 20, subtle 60 / 30 (005, 012), and `icon/accent/*/default` already uses 70 / 20.
-- Proposed: add `text/accent/*/default` (70 / 20, AAA) and use it for S1. Preview with the three steps: test page, Content › Compare: code colours. Foundation change: waits for Augustin.
+## 2b. Code colours — decided (22 Dec), one step left
+- `text/accent/*/default` + `subtle` created in Foundations (28 tokens), repo PR #86. Code uses `subtle` (test page done).
+- **Left:** Augustin publishes Foundations → bind Code Block to `subtle` in Components, contract, CHANGELOG.
+
+## 3b. Chip 24, space before the × — open (22 Dec)
+- Augustin: "the x button touches the text, normal ? lets agree on this before building combobox". Options 0 / 2 / 4 on the test page (Inputs › Compare: chip 24). Recommended: 4, same as chip 32. Combobox build waits for this.
 
 ## 4. Calendar past days
 - **Asked:**

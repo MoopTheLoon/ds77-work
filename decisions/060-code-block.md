@@ -10,14 +10,13 @@
 - **Radius lg (12)** = Copy's 8 + 4 (nested radius, same recipe as Toolbar 045).
 - **Code:** 14 / 20, GT Flexa Mono, 10 above and below, 16 from the start.
 - **Long lines** scroll sideways inside the code column, never wrap.
-- **Syntax colours S1 stay as they are.**
+- **Syntax colours S1, softer step (amended 22 Dec, Augustin):** `text/accent/*/subtle` 60 / 30 instead of `strong` 90 / 10. AA (5.7:1 light, 6.6:1 dark). On the test page; Figma and contract after Foundations is published.
 
 ## Rejected
 - 2 around Copy (36 tall, radius 10) and 6 (44 tall, radius 14): radii that aren't tokens; 2 feels tight in long blocks.
 - Copy on hover only; a header with the language.
-- A softer accent step for syntax colours: not needed (Augustin, 22 Dec).
 
 ## Known
 - 10 above and below is 4 + 6. The 6 isn't a spacing token: it centres a 20 line on the 32 button.
-- In light mode the syntax colours are close to the text colour (about 15:1). Accepted.
+- Code colours are AA, not AAA (same level as comments).
 - Figma: code text is bound to `type/family/mono`. Claude can bind it (range by range) but can't load the font: do text edits first, bind last.
