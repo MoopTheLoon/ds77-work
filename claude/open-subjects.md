@@ -16,10 +16,12 @@ The only list of what's open. One subject at a time, in this order. A subject cl
 ## 0. Built, waiting for your look
 - **List Item "Level 2"** (the indent, 11:54): a boolean on List Item in Components › List. Indent = Start box width, so a child lines up with its parent's label (approved in 107). Test page: List › "5 · Reorder, expand (level 2)".
 
-## 1. Small text markers — built, waiting for your check
-- **Decided (058):** N1 Square, radius xs; box = line height − 4 (Large 24 / Medium 20 / Small 16); marker text one step smaller, never under 14 (A); Geist tabular figures; Source chip = Citation Style Source; no footnote ↩.
-- **Done:** Figma (Inline Code + Citation sets, Citation Source uses Small), contracts (0 differences), CHANGELOG, PR #83, test page (Citation block: Large / Medium / Small + sources list; Rich Text footnotes), Work ✅ 115.
-- **To close:** Augustin checks Figma Components › Code + Citation, the test page, and merges PR #83.
+## 1. Small text markers — built (059), last steps
+- **Decided and built (22 Dec):** decision 059. Figma, contracts (0 differences), CHANGELOG, PR #83, test page (Code, Citation, Rich Text), Work ✅ 115.
+- **To close (Augustin):**
+  - Figma, Components › Code: set the font of the code layers to `type/family/mono` (7 Inline Code variants, 2 Code Block variants).
+  - Check Code and Citation in Figma, then merge PR #83.
+- **Later:** web licence + font files for GT Flexa Mono.
 
 ## 2. Code Block
 - **Asked:**

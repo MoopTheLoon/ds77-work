@@ -1,5 +1,7 @@
 # 058 — Small markers: Inline Code, Citation number, Source chip
 
+> **Replaced by 059 (22 Dec 2026).** Kept for history.
+
 **Approved:** 21 Dec 2026 by Augustin (Work 115, 14:55–15:04). Built in Components (PR #83). Amends 109 (Inline Code) and 110 (Citation).
 
 ## Decided
