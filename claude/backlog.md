@@ -1,13 +1,13 @@
-# DS:77 — backlog (21 Dec 2026)
+# DS:77 — backlog (22 Dec 2026)
 
-**Everything kept for later:** to-dos, open decisions, decided-to-apply, review notes, real-screen gaps, inspirations. Order of work: `roadmap.md`. Where each part stands: `components-status.md`. Where we are now: `status.md`. **Open right now, one at a time: `open-subjects.md`.** What changed on 21 Dec and where: `change-ledger-21dec.md`.
+**Everything kept for later:** to-dos, open decisions, decided-to-apply, review notes, real-screen gaps, inspirations. Order of work: `roadmap.md`. Where each part stands: `components-status.md`. Where we are now: `status.md`. The 21 Dec review is closed (22 Dec, decisions 057, 059–063).
 
 ## To do (Augustin)
 | Point | Notes |
 |---|---|
-| **GitHub `ds77`** | Merge PR #77 (`spec/` folder, decision 054). PR #76 (removes `.claude/` helpers): `status.md` says merged 21 Dec; if it is still open, merge it. Delete old branches small-batch, small-batch-2, token-type-check. **Never merge or delete `archive/design-system-ops-helpers`** (it keeps the removed helpers). |
-| **Publish Components library** | When you want the new components (Accordion, Pagination, Stepper, Toolbar, Side Panel, Bottom Sheet, Popover, the 20 Dec batch, fields on Field Label…) in other files. |
-| **Work ⏳ 096, 097, 099, 100, 101** | Dark frame (K1 / K2), overlay edge (E2?), step error (E1?), icon size (I1?), inputs model prototype. (098 accordion hover: decided 20 Dec, built PR #74.) |
+| **GitHub `ds77`** | Only `main` and the two `archive/` branches are left (22 Dec). They point to history that is also in `main`; keep them as bookmarks. |
+| **Publish Components library** | After each batch, when you want the changes in other files. |
+| **Work ⏳ 020, 023, 026, 096, 097, 100** | Open or parked: see Open decisions. |
 | **Real screens R1–R15** | Pick, after options in Work (below). |
 
 `ds77-work` PRs: Claude opens and merges them itself (Augustin, 21 Dec).
@@ -22,9 +22,7 @@ To edit: `crontab -e`, `i`, paste, `Esc`, `:wq`. Cron needs Full Disk Access (Sy
 ## Open decisions (options in Work first)
 - **Dark: things on the frame (Work ⏳ 096):** K1 (lines, no token change) or K2 (darker frame in dark). Try both on the coded test pages. Linked: 033 "raised = frame in dark".
 - **Overlay edge in dark (Work ⏳ 097):** leaning E2 (1 px line in dark only, like GitHub Primer); scrim stays whole window (004).
-- **Stepper error step (Work ⏳ 099):** only for non-linear steppers; E1 suggested.
-- **Icon size in Icon Buttons (Work ⏳ 100):** I1 16 / 20 / 24 (suggested), I2 16 / 16 / 20, I3 20 / 20 / 24.
-- **Inputs model (Work ⏳ 101):** prototype to try.
+- **Icon size in Icon Buttons (Work ⏳ 100, parked; switch removed from the test page 22 Dec):** I1 16 / 20 / 24 (suggested), I2 16 / 16 / 20, I3 20 / 20 / 24.
 - **Real screens R1–R15 (21 Dec):** below.
 - **Bold fills / warning orange (Work ⏳ 020, parked).** Font (Work ⏳ 023). Visual direction, shape loaders (Work ⏳ 026).
 - Vertical tabs with Side Navigation.
@@ -84,13 +82,13 @@ Test: moop.studio, Flick (Inbox, Flick view), Ritual (Habits, One habit) rebuilt
 |---|---|---|
 | **Aspect Ratio** | 🟡 V1, code-only | layout primitive for video, maps, embeds; Image already has `Ratio`. With Layouts. |
 | **Status Dot** | ✅ built 20 Dec (046) | a small dot in a **Tone** (029) for a state (online, running, failed), alone or before a label; also the **Avatar presence** dot (bottom-right, 075). Badge dot stays "new / needs you". |
-| **Blockquote · Citation · Code · Code Block** | 🟡 V1, Next | Code in GT Flexa Mono; Code Block with a copy button; Citation for sources in AI answers. |
+| **Blockquote · Citation · Code · Code Block** | ✅ built (059–061) | Code in GT Flexa Mono; Code Block with a copy button; Citation for sources in AI answers. |
 | **Carousel** | 🟡 V1, Next | option **snap to start** (each card lines up with the start edge when scrolling stops). Keyboard + previous / next. |
 | **Chat** | **V2** | with our AI components. |
 | **Collapsible** | ✅ 042 | = one Accordion Item. |
 | **Command Palette** | ⏸ V1 if time | ⌘K / Ctrl+K box that jumps to pages or runs actions by typing. Search + Menu in a Dialog; no new parts. |
 | **Context Menu** | ✅ built 20 Dec (050, code) | our Menu opened by right-click / long-press / Shift+F10. Mostly code. |
-| **Date Input / Calendar** | 🟡 V1, Essential 3 | |
+| **Date Input / Calendar** | ✅ built (056, 062) | |
 | **Field Label** | ✅ built 20 Dec (049), on every field (PR #68) | shared part: label, "• Optional" / "• Required", info icon → Rich Tooltip, description, State Disabled. Becomes Input Label with the rename. |
 | **Input Group** | ✅ built 20 Dec (049, G4) | add-ons joined 2 apart; inside vs joined rule. Model to settle (Work ⏳ 101). |
 | **Hover Card** | 🟡 Next | preview on hover / focus of a person or link; no buttons inside. |
@@ -98,18 +96,18 @@ Test: moop.studio, Flick (Inbox, Flick view), Ritual (Habits, One habit) rebuilt
 | **Item** | 🟡 with List | generic row (start / content / end) shared by Menu, List, Nav, Metadata rows. |
 | **Layout** (primitives) | 🟡 V1, Layouts | Stack, Grid, Container, App Shell, Section, Form Layout. |
 | **Lightbox** | 🟡 V1, Next | full-screen media viewer (Overlay + Image + previous / next). |
-| **Metadata List** | 🟡 V1, Next | key → value pairs for detail panels. |
+| **Metadata List** | ✅ built (057) | key → value pairs for detail panels. |
 | **More Menu** | ✅ pattern | Icon Button + Menu (045). |
 | **Navigation tabs · Outline · Resize Handle** | 🟡 V1, Layouts | Outline = "On this page" for long pages and docs. Resize Handle decided (095 D3). |
 | **Overlay** | 🟡 **V1** (Augustin), Layouts | the layer above the page: scrim, elevation, focus handling, top layer; one primitive under Dialog, Side Panel, Bottom Sheet, Lightbox, Popover. Edge in dark = Work ⏳ 097. |
 | **Power Search** | **V2** | query builder with filter tokens; Search + Filter Chips cover V1. |
-| **Rich Text Editor** | **V2** | built on Toolbar (083). |
+| **Rich Text Editor** | ✅ built (057, 063) | built on Toolbar (083). |
 | **Scrollable Area** | 🟡 V1, code-only, Layouts | same scrollbar on every OS, edge fade / line when content is hidden, focusable for keyboard scrolling. |
 | **Segmented Control** | ✅ built 20 Dec (047) | one choice among 2–5 views, radio-group keys; sliding pill in code; no hover on the selected item. |
-| **Combobox** | 🟡 **V1** (Augustin), Essential 3 | type to filter a list, one value or many (Input Chips). |
+| **Combobox** | ✅ built (056, 061) | type to filter a list, one value or many (Input Chips). |
 | **Slider** | ✅ built 20 Dec (051) | |
 | **Stepper** | ✅ 044 | |
-| **Table** | ⏸ V1, Essential 6 | "full but simple". |
+| **Table** | ✅ built (056, 057) | "full but simple". |
 | **Tabs overflow** | ✅ built 20 Dec (048) | More tab + Menu, swipe on phones, arrows option (on the line, disabled at the ends, snap to tab start). |
 | **Timestamp** | 🟡 V1, code-only (Augustin: ok) | relative time ("2 min ago") with the full date on hover and in `<time datetime>`. Timer ✖. |
 | **Toolbar** | ✅ 045 | placement in pages with Layouts. |
@@ -131,6 +129,12 @@ Parked on purpose. Options in Work before any change.
 ## Come back later
 | Point | Notes |
 |---|---|
+| **Text components** (Augustin, 21 Dec) | **next, now.** |
+| **AI components** (Augustin, 21 Dec 04:39) | after text components. Research in Work from the Sanofi page (AI [Sanofi]) + other sources; rows in the roadmap sheet. **Prompt Input** = CB2 (063). Not started. |
+| **GT Flexa Mono on the web** | licence + font files. |
+| **Italic** | Geist has none; parked. |
+| **Period picker on the test page** | arrow keys between days don't work yet (062). |
+| **`title/md` import into Work** | failed twice: a library glitch, the key is unchanged. |
 | **Year / month jump in Calendar + native picker on phones** (Augustin, 21 Dec 04:37) | parked; decision 057. |
 | **Segmented Control vs Button Group** (20 Dec) | keep both for now (Augustin); decide later. |
 | **Panel Header Back padding** (035 Known) | keep as is; change when a case needs it. |
