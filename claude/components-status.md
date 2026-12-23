@@ -28,7 +28,7 @@ Every ✅ component has a contract in the repo (`components/<name>/`, decision 0
 | Menu · Select | ✅ | 019 · Select on Field Label · review 4 decided · ⏸ review 9 |
 | Selectable Card + Group | ✅ | 033 |
 | Slider | ✅ | 051 |
-| Combobox · Date Input · Calendar · Date Picker · Number Input · File Upload | ⬜ | Essential 3 (File Upload: Next) · Calendar: Ritual history (21 Dec) |
+| Combobox · Date Input · Calendar · Date Picker · Number Input · File Upload | ✅ | File Upload 23 Dec (066) · Calendar: Ritual history (21 Dec) |
 | Power Search | V2 | |
 
 ## Feedback and status

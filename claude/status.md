@@ -1,6 +1,6 @@
-# DS:77 — status (23 Dec 2026, 17:05)
+# DS:77 — status (23 Dec 2026, 18:25)
 
-**Rules and decisions: `decisions/README.md` (001–065). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
+**Rules and decisions: `decisions/README.md` (001–066). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
 ## ▶ Now
 - **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, one heading scale everywhere (32 to 14, corrected 23 Dec), `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
@@ -8,7 +8,8 @@
 - **To publish in Figma (Augustin):** Foundations v0.4 first, then Components.
 - **064 closed.** Tables stay at 14; a 16 size waits for a real case.
 - **Order (Augustin, 23 Dec):** smaller components one by one → AI (after he updates the Sanofi files) → waiting decisions → Layouts → code last. See `roadmap.md`.
-- **Now: File Upload** (test page, Inputs). **Agreed 23 Dec:** big area in two looks (Normal, New = tint + three file sheets), One line (Normal only, no outline, same size and padding as a file), Button only on phones · area radius 12, dashed line 4 inside the edge (radius 8) · file row N1: radius 12, padding 8, picture 48 radius 4, trash icon, normal progress bar, name cut in the middle, finished file opens on click · documents = file sheet (type in mono capitals, padding 8 / 8, top right corner = the box radius, other corners = box radius − 8), photos and videos square · label = Input Label above, hint inside the area, list errors in Help Text. **Waiting for his pick:** dragging state, solid violet everywhere, icon A (white box, violet icon) or B (softer box, white icon). Cards parked. Then build in Figma.
+- **File Upload (066) built** in Figma (page `554:866`), test page, contracts, PR #95 open.
+- **Next: Hover Card** (options on the test page).
 
 ## How we work
 - **One conversation for components** (Augustin, 22 Dec), one subject at a time, simple words.
@@ -21,6 +22,7 @@
 ## Figma files
 - **Foundations** `QdODH7YcuqpaMDzEDl7W7c` · **Components** `ty3Fwi2hB6jFyPx0oZDhOK` · **Work** `Owp6O1xEygX6h6znxjHyvX` (✅ pages before separator `110:27019`, ⏳ after) · Material 3 kit (reference) `j2f4Z1QuFdlI4ITavjjTjr`.
 - **Release notes:** Components `2:126` (one note, stops at 19 Dec), Foundations `3:1601` (v0.4 `195:2`).
+- **Ids (23 Dec):** File Upload page `554:866`: File Upload `555:468`, Drop Area `555:210`, File Item `554:1053`, File Icon `554:879`, File Thumbnail `554:885`.
 - **Ids (22 Dec):** Rich Text View set `541:23374` · Blockquote `528:880` · Page Header `469:2899` · Code page `473:7` (Inline Code `509:16`, Code Block `473:2921`) · Citation `509:89` · Rich Text Editor `498:568`, Comment Box `498:694` · Chip `316:422` · Combobox `475:3603` · Menu Footer `528:3985` · Calendar Day `476:2981`, Calendar `476:2982`, Date Picker `477:3161`.
 - **Components ids (20 Dec):** Status Dot page `441:2`, set `441:14` · Avatar `270:15558` (`Show Presence#442:0`) · Segmented Control page `442:3680` (Item `442:3849`, Control `442:3880`) · Tab set `354:239` (`Show Chevron#442:774`) · Field Label `443:319` (Shared `96:2`) · Input Group page `443:523` (`.Add-on` `443:860`, Input Group `443:1287`) · Slider page `444:2`, set `444:328` · `.Bar` `369:45` · Spinner `167:59` · Progress Circle `369:278`.
 - **Components ids (19 Dec):** Accordion page `414:2` (Accordion Item `414:483`, 72 variants; Accordion `414:541`; Examples `414:542` / `414:600`) · Pagination page `414:738`, set `414:803` · Stepper page `415:2` (Step `415:91`, Stepper `415:177`) · Toolbar page `415:324`, set `415:410` · Backdrops (named `Backdrop`, bottom layer) `409:2` (Icon Button Subtle), `409:3` (Link), `409:4` (Spinner), `409:5` (Keyboard Key) · Side Panel page `396:146`, set `396:148` · Bottom Sheet page `396:147`, set `396:191` · Banner set `378:64` · Badge page `317:2` · Avatar page `270:2` · Tooltip `325:20133`, Rich Tooltip `325:20140` · Panel Header set `362:8` · Dialog set `362:67` · Progress Bar `369:62` (Small Top variant `369:46`) · Toggle Button Subtle `75:7395` · Icon Toggle Button Subtle `75:4823` · Icon Button Outline `52:5426` · Divider `354:288` · Menu `172:2245`.
@@ -41,6 +43,8 @@
 - Tokens: edit `tokens/src/figma-export.json` to match Figma, then `npm --prefix tokens run build`.
 
 ## Learned
+- **State layer or ring looks too short after a build (23 Dec):** it was sized before the row hugged its content. Set its size again at the end.
+- **Setting `Type` on a nested instance failed in a slot:** swap the whole part with the `Media` property instead, then set its text.
 - **GT Flexa (22 Dec):** the plugin can't load it, so a style in GT Flexa can't be applied. Same look: set Geist Medium, write the text, then bind `fontSize`, `lineHeight`, `letterSpacing`, `fontFamily` with `setRangeBoundVariable` (family last). Text can't be edited after that.
 - **GT Flexa Mono in a label that hugs or truncates (23 Dec):** Figma can't re-measure it. Put it in Geist Mono first (same letter width), let it hug, turn truncation back on, then bind the family. Example instances: set their text while the main component is in Geist Mono, then bind.
 - **Combining as variants** changes property keys; a component already used elsewhere keeps its instances. A bound paint can show black or grey: give it the colour from `resolveForConsumer`.
