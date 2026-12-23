@@ -75,7 +75,7 @@
 | 063 | **Rich Text Editor** toolbar T1, text 14; **Comment Box** CB1 (8 on every side, radius lg, arrow Send); Prompt Input = its own component, later | 22 Dec 2026 | `063-editor-toolbar-comment-box.md` |
 | 064 | **Text sizes** 14 apps · 16 websites with little text · 18 blog articles; **one heading scale everywhere** (32 / 28 / 24 / 20 / 16 / 14); `caption` removed; small label and coloured word around a title; Rich Text View sizes, Page Header 24; **text components in code** | 22 Dec 2026 | `064-text-sizes-text-components.md` |
 | 065 | **Tag Mono** option: GT Flexa Mono in capitals, short category tags only; the one exception to "no all caps" | 23 Dec 2026 | `065-tag-mono.md` |
-| 066 | **File Upload:** area Normal / New / One Line / Button, File Item (6 states), File Icon (sheet with the extension), File Thumbnail; hover never changes the icon; dragging = solid violet everywhere. Built 23 Dec | 23 Dec 2026 | `066-file-upload.md` |
+| 066 | **File Upload:** area Default / Expressive / One Line / Button, File Item (6 states), File Icon (sheet with the extension), File Thumbnail; hover never changes the icon; dragging = solid violet everywhere. Built 23 Dec | 23 Dec 2026 | `066-file-upload.md` |
 | — | Tooltip + Rich Tooltip (Work ✅ 050): inverse / raised, no arrow, one Link at most; **Tooltip padding 8 all round (18 Dec, 32 tall). 19 Dec: 4 from the trigger, above → below → shifted 8 from the screen edge, never cut (top layer); touch: long press in native apps, none on the web (Rich Tooltip opens on tap)**. Rules in the repo contracts `components/tooltip/`, `components/rich-tooltip/` | 15 Dec 2026 | Work 050 + contracts |
 | — | Palette rules R1–R12, data viz D1–D6 (v5) | 5 Dec 2026 | `../specs/colour-palette.md` |
 
