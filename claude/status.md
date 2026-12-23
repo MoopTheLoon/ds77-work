@@ -1,14 +1,14 @@
-# DS:77 — status (23 Dec 2026, 01:15)
+# DS:77 — status (23 Dec 2026, 17:05)
 
 **Rules and decisions: `decisions/README.md` (001–065). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
 ## ▶ Now
 - **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, one heading scale everywhere (32 to 14, corrected 23 Dec), `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
-- **Tag Mono (065) built.** PR #92 merged; open PR: `tag-mono-065`.
+- **Tag Mono (065) built.** PR #92 and #93 merged.
 - **To publish in Figma (Augustin):** Foundations v0.4 first, then Components.
 - **064 closed.** Tables stay at 14; a 16 size waits for a real case.
 - **Order (Augustin, 23 Dec):** smaller components one by one → AI (after he updates the Sanofi files) → waiting decisions → Layouts → code last. See `roadmap.md`.
-- **Now: File Upload.** Options on the test page (U1 / U2 / U3 areas, F1 / F2 file lists), waiting for his pick.
+- **Now: File Upload** (test page, Inputs). **Agreed 23 Dec:** big area in two looks (Normal, New = tint + three file sheets), One line (Normal only, no outline, same size and padding as a file), Button only on phones · area radius 12, dashed line 4 inside the edge (radius 8) · file row N1: radius 12, padding 8, picture 48 radius 4, trash icon, normal progress bar, name cut in the middle, finished file opens on click · documents = file sheet (type in mono capitals, padding 8 / 8, top right corner = the box radius, other corners = box radius − 8), photos and videos square · label = Input Label above, hint inside the area, list errors in Help Text. **Waiting for his pick:** dragging state, solid violet everywhere, icon A (white box, violet icon) or B (softer box, white icon). Cards parked. Then build in Figma.
 
 ## How we work
 - **One conversation for components** (Augustin, 22 Dec), one subject at a time, simple words.
