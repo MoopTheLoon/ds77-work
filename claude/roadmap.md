@@ -5,8 +5,8 @@
 **Everything is V1.** There is no "Parked for V2" list any more: those items are to do.
 
 ## 1. Smaller components, one by one ← now
-1. **File Upload** (options on the test page, 23 Dec)
-2. Hover Card
+1. ~~File Upload~~ ✅ built 23 Dec (066)
+2. **Hover Card** ← next
 3. Carousel (snap to start) · Lightbox
 4. Command Palette (Search + Menu in a Dialog)
 5. Article Row · Section Header · swipe actions
@@ -34,7 +34,10 @@
 - TV: focus and D-pad
 
 ## 5. Code (last)
-- 9 of 128 documented parts are coded. Then the documentation site, the output check for agents, and brands (Flick, Ritual; a serif title option, size-matched backup fonts).
+- 9 of 133 documented parts are coded. Then the documentation site, the output check for agents, and brands (Flick, Ritual; a serif title option, size-matched backup fonts).
+- **"Uses" / "Used by" in every contract** (23 Dec, from hvpandya.com): filled by the contract script, never by hand (Dialog uses Panel Header; Panel Header is used by Dialog, Side Panel, Bottom Sheet). Tells agents what a component is made of, and tells us which contracts to re-check when a component changes. Can be done any time before the code.
+- **Check everything that uses a changed part** (23 Dec, from "Meet the agent team behind our design system": their tests passed while a change removed 64 px from every existing sidebar). Needs "Used by". Before merging a change to a shared part (Panel Header, Button Part, `.Field End`…): list every component that uses it, screenshot each one in Figma; in code, later, a visual comparison of every story. Part of the check, not a new rule.
+- **Code Connect** (23 Dec, Figma's "AI coding agents" guide): each component gets its Code Connect link when it is coded (Figma component ↔ React component, props mapped from the contract's Figma names), so agents reading Figma use our code instead of rebuilding it. Figma cites Coinbase: better adherence, ~22.5 % fewer tokens.
 
 ## Done
-Foundations v0.4, about 80 components in Figma with their contracts, text components in code (064), Tag Mono (065).
+Foundations v0.4, about 80 components in Figma with their contracts, text components in code (064), Tag Mono (065), File Upload (066), brief template for new chats and hand-overs (`templates/brief.md`, 23 Dec, PR #94).

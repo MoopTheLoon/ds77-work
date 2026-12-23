@@ -75,6 +75,7 @@
 | 063 | **Rich Text Editor** toolbar T1, text 14; **Comment Box** CB1 (8 on every side, radius lg, arrow Send); Prompt Input = its own component, later | 22 Dec 2026 | `063-editor-toolbar-comment-box.md` |
 | 064 | **Text sizes** 14 apps · 16 websites with little text · 18 blog articles; **one heading scale everywhere** (32 / 28 / 24 / 20 / 16 / 14); `caption` removed; small label and coloured word around a title; Rich Text View sizes, Page Header 24; **text components in code** | 22 Dec 2026 | `064-text-sizes-text-components.md` |
 | 065 | **Tag Mono** option: GT Flexa Mono in capitals, short category tags only; the one exception to "no all caps" | 23 Dec 2026 | `065-tag-mono.md` |
+| 066 | **File Upload:** area Normal / New / One Line / Button, File Item (6 states), File Icon (sheet with the extension), File Thumbnail; hover never changes the icon; dragging = solid violet everywhere. Built 23 Dec | 23 Dec 2026 | `066-file-upload.md` |
 | — | Tooltip + Rich Tooltip (Work ✅ 050): inverse / raised, no arrow, one Link at most; **Tooltip padding 8 all round (18 Dec, 32 tall). 19 Dec: 4 from the trigger, above → below → shifted 8 from the screen edge, never cut (top layer); touch: long press in native apps, none on the web (Rich Tooltip opens on tap)**. Rules in the repo contracts `components/tooltip/`, `components/rich-tooltip/` | 15 Dec 2026 | Work 050 + contracts |
 | — | Palette rules R1–R12, data viz D1–D6 (v5) | 5 Dec 2026 | `../specs/colour-palette.md` |
 
@@ -221,7 +222,7 @@ Test frames (options drawn before deciding): Figma "DS:77 Work", one page per de
 - Layers: base 0 · sticky 100 · dropdown 200 · scrim 300 · modal 400 · toast 500 · tooltip 600. **Tooltips live in the top layer (popover / portal), never inside a parent that clips (19 Dec).**
 - Docs: free stack (Figma plugin → DTCG JSON → Style Dictionary → Storybook docs site); written in the repo first.
 
-### Components (012–065)
+### Components (012–066)
 - **Primitives category (10 Dec):** last category `↪ Primitives`, one documentation page per recipe, named after the family ("Buttons", "Fields", title the same, no "recipe" word): what it looks like (real instances), anatomy, tables, rules; frames only, never components.
 - Components file: Cover, Release Notes, `---`, then **categories** (empty page `↪ Category` followed by its component pages in alphabetical order, `---` between categories: Actions · Inputs and Selection · Feedback and Status · Navigation · Containers and Overlays · Data and Identity · Shared), one page per component; each page = component set(s) + Examples frame (Light and Dark), stacked top to bottom, 128 apart.
 - **One component set per emphasis** when a component has emphases (`Button / Solid`, `Icon Button / Outline`…). Same property order across components. (Exception by meaning: Banner's `Emphasis` is a variant, because Bold exists only for Page.)
@@ -309,6 +310,7 @@ Test frames (options drawn before deciding): Figma "DS:77 Work", one page per de
 - **Inline Code, Citation (059):** box as tall as the font, 4 on the sides, radius xs (sm in headings); Citation Number 12/16, Source 14/20 (12/16 in 12/16 text).
 - **Code Block (060):** no title, outline or line numbers; Copy always visible, 4 around it; one line = 40; radius lg.
 - **Rich Text Editor, Comment Box (063):** editor toolbar touches the edges, buttons 4 in with radius sm; Comment Box 8 on every side, radius lg, Send = arrow with the name "Send".
+- **File Upload (066):** area radius 12, dashed line 4 inside (radius 8); file radius 12, padding 8, picture 48 radius 4; dragging = `background/brand/solid` in every look; hover changes only the background or the dashed line, never the icon; a finished file opens on click, trash apart; name cut in the middle.
 - Icon: Material Symbols glyph, `Name` text property, sizes 2X Small–2X Large, font from `icon/family`.
 - **Recipes (9 Dec):** a component family shares one recipe (`tools/figma/recipes/*.json`, documented in `docs/recipes/`) that describes its structure once; a script builds or updates the family's components in place. Never published as a component. Buttons first (Button, Icon Button, Toggles, Split Button, Button Group, Inset Icon Button), then fields; ask "does a recipe fit?" for every new component. The buttons recipe has a gap per size (Small 4, fixed 13 Dec). **Build script (13 Dec):** `tools/figma/build-buttons.js` (+ `prepare.mjs`) builds or updates Button Part, Split Button and Button Group in place; test on a copy first, Button Part one size per run.
 - **Button Part (025):** every joined button (Button Group items, Split Button parts, Search Field button) is a `Button Part` (**Type Button / Toggle**, Tone Brand / Neutral, Content, Position Start / Middle / End, Size, Shape, State, Selected False / True, Disabled; Small gap 4 like Button). Split Button and Search Field nest it (exposed). Standalone buttons keep their own sets.
