@@ -13,6 +13,6 @@
 - A (small picture beside the title), C (picture up to the edges, like most sites). Buttons inside.
 
 ## Open
-- **Skeleton is invisible in dark on menus, dialogs and hover cards** (same grey as the surface), and in light on grey surfaces. Same for the Image placeholder. Proposed: a see-through grey, `background/neutral/subtle-alpha`. Waiting for Augustin (foundation). Demo: test page, Skeleton.
+- **Skeleton is invisible in dark on menus, dialogs and hover cards** (same grey as the surface), and in light on grey surfaces. Same for the Image placeholder. Solved by 068.
 
 Sources: Radix and Base UI (preview for sighted users only), GitHub (hovercards by keyboard), Chrome hovercard guide.

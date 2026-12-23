@@ -21,7 +21,7 @@
 - Rows "AI · …" in the sheet, then Chat, built from them. Prompt Input = CB2 (063). Also: AI insight line (Flick), AI loading signature.
 
 ## 3. Decisions waiting
-- **See-through grey for Skeleton and placeholders** (067, 23 Dec): waiting for Augustin
+- **See-through grey for Skeleton and placeholders** (068, 23 Dec): token added; test to confirm, then Components
 - Dark: things on the frame (Work 096), edge of overlays (097)
 - Light tinted band for page sections (R3), buttons on it (R11)
 - Icon size in Icon Buttons (100) · Bold fills, warning orange (020)
