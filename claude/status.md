@@ -1,6 +1,6 @@
-# DS:77 — status (23 Dec 2026, 19:05)
+# DS:77 — status (23 Dec 2026, 20:00)
 
-**Rules and decisions: `decisions/README.md` (001–067). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
+**Rules and decisions: `decisions/README.md` (001–068). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
 ## ▶ Now
 - **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, one heading scale everywhere (32 to 14, corrected 23 Dec), `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
@@ -10,7 +10,8 @@
 - **Order (Augustin, 23 Dec):** smaller components one by one → AI (after he updates the Sanofi files) → waiting decisions → Layouts → code last. See `roadmap.md`.
 - **File Upload (066) built** in Figma (page `554:866`), test page, contracts, PR #95 merged.
 - **Hover Card (067) built** in Figma, test page, contract, `ds77` PR open.
-- **Waiting for him:** see-through grey (`background/neutral/subtle-alpha`) for Skeleton and placeholders; before / after on the test page, Skeleton. The dark twin of slate in the palette was made for a pure grey page (131313), so it looks slightly violet on ours: recompute (FBF9FF at 8 %).
+- **See-through grey (068):** token in Foundations (v0.5 note `195:2` clone, key `a5d3a3fb6bb51552f770a6ec3ba3b7707f7b9238`) and in code, `ds77` PR #96 with Hover Card. **Waiting for him:** his OK on the test (test page, Skeleton: test 1 Skeleton + Image, test 2 Code Block, Inline Code, read-only, One Line) and publishing Foundations v0.5. Then apply in Components.
+- Foundations v0.4 is published (checked 23 Dec).
 - **Next:** Carousel · Lightbox.
 
 ## How we work
