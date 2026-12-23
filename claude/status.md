@@ -10,7 +10,7 @@
 - **Order (Augustin, 23 Dec):** smaller components one by one → AI (after he updates the Sanofi files) → waiting decisions → Layouts → code last. See `roadmap.md`.
 - **File Upload (066) built** in Figma (page `554:866`), test page, contracts, PR #95 merged.
 - **Hover Card (067) built** in Figma, test page, contract, `ds77` PR open.
-- **See-through grey (068):** token in Foundations (v0.5 note `195:2` clone, key `a5d3a3fb6bb51552f770a6ec3ba3b7707f7b9238`) and in code, `ds77` PR #96 with Hover Card. **Waiting for him:** his OK on the test (test page, Skeleton: test 1 Skeleton + Image, test 2 Code Block, Inline Code, read-only, One Line) and publishing Foundations v0.5. Then apply in Components.
+- **See-through grey (068):** token in Foundations (v0.5 note `201:2`, key `a5d3a3fb6bb51552f770a6ec3ba3b7707f7b9238`) and in code, `ds77` PR #96 with Hover Card. **Waiting for him:** his OK on the test (test page, Skeleton: test 1 Skeleton + Image, test 2 Code Block, Inline Code, read-only, One Line) and publishing Foundations v0.5. Then apply in Components.
 - Foundations v0.4 is published (checked 23 Dec).
 - **Next:** Carousel · Lightbox.
 
