@@ -63,7 +63,7 @@ Every ✅ component has a contract in the repo (`components/<name>/`, decision 0
 | Bottom Sheet | ✅ | 041 · Floating option |
 | Collapsible · Accordion | ✅ | 042 · 3 looks, chevron End / Start, Size Medium / Large · hover + F3 spacing (Work ✅ 098, ✅ 103, PR #74) |
 | Popover | ✅ | 053 · built 21 Dec (PR #75) · phones: Bottom Sheet? (with Date Picker) |
-| Hover Card | ⏸ | Next |
+| Hover Card | ✅ | 067 · 23 Dec |
 | Overlay | 🟡 | V1, Layouts (edge in dark: Work ⏳ 097) |
 | Docked panel · Resize Handle | 🟡 | decided (095 D2 + D3), build with Layouts |
 | Carousel (snap to start) · Lightbox | ⬜ | Next |

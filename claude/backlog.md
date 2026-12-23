@@ -93,7 +93,7 @@ Test: moop.studio, Flick (Inbox, Flick view), Ritual (Habits, One habit) rebuilt
 | **Date Input / Calendar** | ✅ built (056, 062) | |
 | **Field Label** | ✅ built 20 Dec (049), on every field (PR #68) | shared part: label, "• Optional" / "• Required", info icon → Rich Tooltip, description, State Disabled. Becomes Input Label with the rename. |
 | **Input Group** | ✅ built 20 Dec (049, G4) | add-ons joined 2 apart; inside vs joined rule. Model to settle (Work ⏳ 101). |
-| **Hover Card** | 🟡 Next | preview on hover / focus of a person or link; no buttons inside. |
+| **Hover Card** | ✅ 067 | |
 | **Heading + text components** | ✅ built (064) | |
 | **Item** | 🟡 with List | generic row (start / content / end) shared by Menu, List, Nav, Metadata rows. |
 | **Layout** (primitives) | 🟡 V1, Layouts | Stack, Grid, Container, App Shell, Section, Form Layout. |

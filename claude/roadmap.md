@@ -6,8 +6,8 @@
 
 ## 1. Smaller components, one by one ← now
 1. ~~File Upload~~ ✅ built 23 Dec (066)
-2. **Hover Card** ← next
-3. Carousel (snap to start) · Lightbox
+2. ~~Hover Card~~ ✅ built 23 Dec (067)
+3. **Carousel (snap to start) · Lightbox** ← next
 4. Command Palette (Search + Menu in a Dialog)
 5. Article Row · Section Header · swipe actions
 6. Outline ("On this page") · Markdown file reader
@@ -21,6 +21,7 @@
 - Rows "AI · …" in the sheet, then Chat, built from them. Prompt Input = CB2 (063). Also: AI insight line (Flick), AI loading signature.
 
 ## 3. Decisions waiting
+- **See-through grey for Skeleton and placeholders** (067, 23 Dec): waiting for Augustin
 - Dark: things on the frame (Work 096), edge of overlays (097)
 - Light tinted band for page sections (R3), buttons on it (R11)
 - Icon size in Icon Buttons (100) · Bold fills, warning orange (020)
@@ -40,4 +41,4 @@
 - **Code Connect** (23 Dec, Figma's "AI coding agents" guide): each component gets its Code Connect link when it is coded (Figma component ↔ React component, props mapped from the contract's Figma names), so agents reading Figma use our code instead of rebuilding it. Figma cites Coinbase: better adherence, ~22.5 % fewer tokens.
 
 ## Done
-Foundations v0.4, about 80 components in Figma with their contracts, text components in code (064), Tag Mono (065), File Upload (066), brief template for new chats and hand-overs (`templates/brief.md`, 23 Dec, PR #94).
+Foundations v0.4, about 80 components in Figma with their contracts, text components in code (064), Tag Mono (065), File Upload (066), Hover Card (067), brief template for new chats and hand-overs (`templates/brief.md`, 23 Dec, PR #94).
