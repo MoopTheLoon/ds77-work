@@ -1,13 +1,14 @@
-# DS:77 — status (23 Dec 2026, 00:55)
+# DS:77 — status (23 Dec 2026, 01:15)
 
-**Rules and decisions: `decisions/README.md` (001–064). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
+**Rules and decisions: `decisions/README.md` (001–065). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
 ## ▶ Now
 - **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, one heading scale everywhere (32 to 14, corrected 23 Dec), `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
-- **Open: `ds77` PR #92** (`text-components-064`). Augustin merges.
+- **Tag Mono (065) built.** PR #92 merged; open PR: `tag-mono-065`.
 - **To publish in Figma (Augustin):** Foundations v0.4 first, then Components.
 - **064 closed.** Tables stay at 14; a 16 size waits for a real case.
-- **Next: AI components.** Start from the Sanofi page (AI [Sanofi], in Work) + other sources, rows "AI · …" in the roadmap sheet. Prompt Input = CB2 (063): 12 on every side, radius 16. Research first, then options on the test page.
+- **Order (Augustin, 23 Dec):** smaller components one by one → AI (after he updates the Sanofi files) → waiting decisions → Layouts → code last. See `roadmap.md`.
+- **Now: File Upload.** Options on the test page (U1 / U2 / U3 areas, F1 / F2 file lists), waiting for his pick.
 
 ## How we work
 - **One conversation for components** (Augustin, 22 Dec), one subject at a time, simple words.
@@ -41,6 +42,7 @@
 
 ## Learned
 - **GT Flexa (22 Dec):** the plugin can't load it, so a style in GT Flexa can't be applied. Same look: set Geist Medium, write the text, then bind `fontSize`, `lineHeight`, `letterSpacing`, `fontFamily` with `setRangeBoundVariable` (family last). Text can't be edited after that.
+- **GT Flexa Mono in a label that hugs or truncates (23 Dec):** Figma can't re-measure it. Put it in Geist Mono first (same letter width), let it hug, turn truncation back on, then bind the family. Example instances: set their text while the main component is in Geist Mono, then bind.
 - **Combining as variants** changes property keys; a component already used elsewhere keeps its instances. A bound paint can show black or grey: give it the colour from `resolveForConsumer`.
 - **Before removing a style or variable:** move every use first, in Work too, then delete.
 - **Claude can't publish Figma libraries; Claude doesn't merge `ds77` PRs** (it does merge its own `ds77-work` PRs, 21 Dec). The test-page artifact is "updated", never "published".
