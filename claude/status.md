@@ -1,6 +1,6 @@
-# DS:77 — status (23 Dec 2026, 18:25)
+# DS:77 — status (23 Dec 2026, 19:05)
 
-**Rules and decisions: `decisions/README.md` (001–066). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
+**Rules and decisions: `decisions/README.md` (001–067). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
 ## ▶ Now
 - **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, one heading scale everywhere (32 to 14, corrected 23 Dec), `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
@@ -8,8 +8,10 @@
 - **To publish in Figma (Augustin):** Foundations v0.4 first, then Components.
 - **064 closed.** Tables stay at 14; a 16 size waits for a real case.
 - **Order (Augustin, 23 Dec):** smaller components one by one → AI (after he updates the Sanofi files) → waiting decisions → Layouts → code last. See `roadmap.md`.
-- **File Upload (066) built** in Figma (page `554:866`), test page, contracts, PR #95 open.
-- **Next: Hover Card** (options on the test page).
+- **File Upload (066) built** in Figma (page `554:866`), test page, contracts, PR #95 merged.
+- **Hover Card (067) built** in Figma, test page, contract, `ds77` PR open.
+- **Waiting for him:** see-through grey (`background/neutral/subtle-alpha`) for Skeleton and placeholders; before / after on the test page, Skeleton. The dark twin of slate in the palette was made for a pure grey page (131313), so it looks slightly violet on ours: recompute (FBF9FF at 8 %).
+- **Next:** Carousel · Lightbox.
 
 ## How we work
 - **One conversation for components** (Augustin, 22 Dec), one subject at a time, simple words.
@@ -22,7 +24,7 @@
 ## Figma files
 - **Foundations** `QdODH7YcuqpaMDzEDl7W7c` · **Components** `ty3Fwi2hB6jFyPx0oZDhOK` · **Work** `Owp6O1xEygX6h6znxjHyvX` (✅ pages before separator `110:27019`, ⏳ after) · Material 3 kit (reference) `j2f4Z1QuFdlI4ITavjjTjr`.
 - **Release notes:** Components `2:126` (one note, stops at 19 Dec), Foundations `3:1601` (v0.4 `195:2`).
-- **Ids (23 Dec):** File Upload page `554:866`: File Upload `555:468`, Drop Area `555:210`, File Item `554:1053`, File Icon `554:879`, File Thumbnail `554:885`.
+- **Ids (23 Dec):** Hover Card page `560:2`, set `560:49` · File Upload page `554:866`: File Upload `555:468`, Drop Area `555:210`, File Item `554:1053`, File Icon `554:879`, File Thumbnail `554:885`.
 - **Ids (22 Dec):** Rich Text View set `541:23374` · Blockquote `528:880` · Page Header `469:2899` · Code page `473:7` (Inline Code `509:16`, Code Block `473:2921`) · Citation `509:89` · Rich Text Editor `498:568`, Comment Box `498:694` · Chip `316:422` · Combobox `475:3603` · Menu Footer `528:3985` · Calendar Day `476:2981`, Calendar `476:2982`, Date Picker `477:3161`.
 - **Components ids (20 Dec):** Status Dot page `441:2`, set `441:14` · Avatar `270:15558` (`Show Presence#442:0`) · Segmented Control page `442:3680` (Item `442:3849`, Control `442:3880`) · Tab set `354:239` (`Show Chevron#442:774`) · Field Label `443:319` (Shared `96:2`) · Input Group page `443:523` (`.Add-on` `443:860`, Input Group `443:1287`) · Slider page `444:2`, set `444:328` · `.Bar` `369:45` · Spinner `167:59` · Progress Circle `369:278`.
 - **Components ids (19 Dec):** Accordion page `414:2` (Accordion Item `414:483`, 72 variants; Accordion `414:541`; Examples `414:542` / `414:600`) · Pagination page `414:738`, set `414:803` · Stepper page `415:2` (Step `415:91`, Stepper `415:177`) · Toolbar page `415:324`, set `415:410` · Backdrops (named `Backdrop`, bottom layer) `409:2` (Icon Button Subtle), `409:3` (Link), `409:4` (Spinner), `409:5` (Keyboard Key) · Side Panel page `396:146`, set `396:148` · Bottom Sheet page `396:147`, set `396:191` · Banner set `378:64` · Badge page `317:2` · Avatar page `270:2` · Tooltip `325:20133`, Rich Tooltip `325:20140` · Panel Header set `362:8` · Dialog set `362:67` · Progress Bar `369:62` (Small Top variant `369:46`) · Toggle Button Subtle `75:7395` · Icon Toggle Button Subtle `75:4823` · Icon Button Outline `52:5426` · Divider `354:288` · Menu `172:2245`.
