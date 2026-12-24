@@ -20,5 +20,5 @@
 ## Rejected
 - Round buttons. Soft colours. Making the icon bigger when ready.
 
-## Open
-- Avatar Group Small: the overlap leaves 20 px to click on each avatar (AA asks 24). Asked, no answer yet.
+## Parked
+- Avatar Group Small: the overlap leaves 20 px to click on each avatar (AA asks 24). Augustin: keep as is. In `backlog.md`.
