@@ -19,8 +19,8 @@
 ## Rejected
 - Framed search (B). Preview panel (C). Filter by typing # and coloured type tags on each row (E): hidden and busy. App logos.
 
-## Open
-- **Hover on photos (Avatar and other pictures)** has the same mistake: 16 / 24 % of a colour that is already see-through = about 6 / 10 %. It needs the same dark colour without transparency, so a new token: waiting for Augustin.
-- `opacity/scrim` is no longer used by any component: keep or remove, with the token above.
+## After
+- Hover on photos had the same mistake: solved in 072.
+- Nothing found = Empty State Small with one link: "Search everywhere" when a filter is on, else "Clear search".
 
 References: five Dribbble shots from Augustin (24 Dec).

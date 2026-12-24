@@ -99,6 +99,7 @@ Numbers = decisions (`decisions/NNN-*.md`). D1–D9 = parts of 026. R = palette 
 | `flag-icons` (MIT) | Flags in code | 017 |
 | Material Symbols (Apache 2.0) · Geist (OFL) · GT Flexa / GT Flexa Mono (licensed) | Icon font; text font; display and mono | 006, 011, 012 |
 | WAI-ARIA APG, carousel pattern | Region named by its title, arrows keep focus, no auto-rotation | 069 |
+| Atlassian tokens (`color.interaction.hovered`) · eBay interaction states · CatalystOne avatar | Hover on pictures: its own layer, light in dark | 072 |
 | Radix, Base UI (hover card, preview card) · GitHub hovercards · Chrome hovercard guide | Preview only, never the only place for a fact; opens on focus too | 067 |
 | Uber Base (file uploader) · shadcn (attachment) | Trash icon, a file row with its own progress and error, checking step after the upload | 066 |
 | Tailwind Typography (prose sizes) · Carbon type sets · Atlassian applying typography | Text size by place: 14 / 16 / 18; one heading scale apart from the body | 064 |
