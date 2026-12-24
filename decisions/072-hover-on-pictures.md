@@ -19,5 +19,7 @@
 ## Rejected
 - 24 / 40 % in light. White 20 / 36 % in dark (washes out the face). A line around: looks like our focus and activity rings. Two new tokens: not needed.
 
-## Open
-- `opacity/scrim` is no longer used by any component: keep or remove.
+## `opacity/scrim` removed (Augustin, 24 Dec)
+- One token for the layer behind dialogs: `background/scrim`, colour and opacity together (option A, like Atlassian). Two tokens (solid colour + opacity) also work, but forgetting the opacity gives a black page.
+- States keep their opacity apart, because one opacity works with many text colours.
+- Checked first: nothing used it in Foundations and Components; 19 old drawings in Work (065, 066) fixed.

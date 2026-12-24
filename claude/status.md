@@ -15,7 +15,7 @@
 - Foundations v0.4 is published (checked 23 Dec).
 - **Carousel (069) and Lightbox (070) built** in Figma, test page, contracts, `ds77` #98 merged.
 - **Command Palette (071) built** in Figma, test page, contracts; **layer behind Dialog, Side Panel, Bottom Sheet fixed** (opacity was applied twice). `ds77` PR #99.
-- **Hover on pictures (072) done** in Figma, contracts, test page: `text/default` at 16 / 32 %. `ds77` #99 merged, #100 open. **To do: Augustin publishes Foundations v0.6**, then Components takes the update (pressed 24 → 32).
+- **Hover on pictures (072) done** in Figma, contracts, test page: `text/default` at 16 / 32 %. `opacity/scrim` removed. `ds77` #99 merged, #100 open. **To do: Augustin publishes Foundations v0.6**, then Components takes the update (pressed 24 → 32).
 - **Don't start the next component before this is settled** (Augustin, 24 Dec).
 - **Next:** Article Row · Section Header · swipe actions.
 
