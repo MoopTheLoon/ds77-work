@@ -40,10 +40,10 @@
 - 9 of 133 documented parts are coded. Then the documentation site, the output check for agents, and brands (Flick, Ritual; a serif title option, size-matched backup fonts).
 - **"Uses" / "Used by" in every contract** (23 Dec, from hvpandya.com): filled by the contract script, never by hand (Dialog uses Panel Header; Panel Header is used by Dialog, Side Panel, Bottom Sheet). Tells agents what a component is made of, and tells us which contracts to re-check when a component changes. Can be done any time before the code.
 - **Check everything that uses a changed part** (23 Dec, from "Meet the agent team behind our design system": their tests passed while a change removed 64 px from every existing sidebar). Needs "Used by". Before merging a change to a shared part (Panel Header, Button Part, `.Field End`…): list every component that uses it, screenshot each one in Figma; in code, later, a visual comparison of every story. Part of the check, not a new rule.
-- **Code Connect** (23 Dec, Figma's "AI coding agents" guide): each component gets its Code Connect link when it is coded (Figma component ↔ React component, props mapped from the contract's Figma names), so agents reading Figma use our code instead of rebuilding it. Figma cites Coinbase: better adherence, ~22.5 % fewer tokens.
+- **Code Connect** (23 Dec, Figma's "AI coding agents" guide): each component gets its Code Connect link when it is coded (Figma component ↔ React component, props mapped from the contract's Figma names), so agents reading Figma use our code instead of rebuilding it. Figma cites Coinbase: better adherence, ~22.5 % fewer tokens. **Comes after 6a:** once names and values match one rule, each mapping is mechanical (generated from the contract, no per-component translation).
 
 ## 6. At the end, before the code (Augustin, 24 Dec)
-**6a. Same props in Figma and code.** One naming rule so every component behaves the same in both. Scan of the 133 contracts (24 Dec) found:
+**6a. Same props in Figma and code.** One naming rule so every component behaves the same in both, **and so Code Connect mappings can be generated from the contracts** (Augustin, 24 Dec). Scan of the 133 contracts (24 Dec) found:
 - sizes spelled two ways (`sm / md / lg` and `small / medium / large`);
 - "Show X" booleans named three ways (`showIcon`, `cut` for Show Cut, `prev` for Show Previous);
 - states mixed (`rest` and `default`; `selected-hovered` as one state);
@@ -51,7 +51,7 @@
 - `tone` mixing colours with a context (`on-solid`);
 - loading as `State=Loading` in Figma but a `loading` boolean in code.
 
-Steps: naming options on a Work page (Augustin decides, e.g. `showIcon` vs "icon given") → short `spec/props.md` → a check in `npm run check` that lists what breaks it → clean-up in Figma and contracts, a few components at a time, re-checked.
+Steps: naming options on a Work page (Augustin decides, e.g. `showIcon` vs "icon given") → short `spec/props.md` → a check in `npm run check` that lists what breaks it → clean-up in Figma and contracts, a few components at a time, re-checked → Code Connect generated from the contracts.
 
 **6b. Motion review.** List everything that moves (menus, dialogs, sheets, tooltips, accordions, toasts, progress, hover), check it against the 010 tokens and reduced motion, and use the transitions.dev skills (Polish, Design system; github.com/Jakubantalik/transitions.dev) as a reviewer. Our tokens stay the source (their example `duration-fast` 250 ms ≠ our `sm` 150); any token change goes to Augustin first (foundations).
 
