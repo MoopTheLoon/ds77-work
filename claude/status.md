@@ -1,19 +1,19 @@
-# DS:77 — status (24 Dec 2026, 01:25)
+# DS:77 — status (24 Dec 2026, 01:30)
 
 **Rules and decisions: `decisions/README.md` (001–068). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
 ## ▶ Now
 - **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, one heading scale everywhere (32 to 14, corrected 23 Dec), `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
 - **Tag Mono (065) built.** PR #92 and #93 merged.
-- **To publish in Figma (Augustin):** Components (Foundations v0.5 is published, 24 Dec). First add 20–24 Dec to the Components release note.
+- **Publishing Components:** no need for now (Augustin, 24 Dec); never published yet. Its release note is up to date (24 Dec).
 - **064 closed.** Tables stay at 14; a 16 size waits for a real case.
 - **Order (Augustin, 23 Dec):** smaller components one by one → AI (after he updates the Sanofi files) → waiting decisions → Layouts → code last. See `roadmap.md`.
 - **File Upload (066) built** in Figma (page `554:866`), test page, contracts, PR #95 merged.
 - **Hover Card (067) built** in Figma, test page, contract, `ds77` PR open.
 - **See-through grey (068) done** in Foundations (v0.5 published), Components, contracts, test page. `ds77` #94 and #96 merged; the contracts PR (24 Dec) is open.
-- Test page, Moop Studio: tags = Tag Mono, Small, Blue (24 Dec).
+- Test page, Moop Studio: tags = Tag Mono, Small, Blue (24 Dec). **Its tab is hidden on purpose:** open with `#moop` or `#moopstudio` after the page address, or the links at the bottom of All components.
 - Foundations v0.4 is published (checked 23 Dec).
-- **Next:** Carousel · Lightbox.
+- **Now: Carousel · Lightbox**, options on the test page (carousel A arrows in the title row, B arrows on the pictures, C position line; lightbox 1 full window, 2 with small pictures, 3 framed). Waiting for his pick.
 
 ## How we work
 - **One conversation for components** (Augustin, 22 Dec), one subject at a time, simple words.
