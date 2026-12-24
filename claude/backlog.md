@@ -58,7 +58,7 @@ Test: moop.studio, Flick (Inbox, Flick view), Ritual (Habits, One habit) rebuilt
 | Top Bar / Page Header (Back + title + actions) | Layouts, decided 094 | Ritual header, Ritual back button |
 | Site header + footer | Layouts extras (Next) | moop.studio |
 | Stat | Next | moop.studio, Ritual |
-| Article Row · Section Header · swipe actions | Next (list extras) | Flick rows, Ritual swipe to mark done |
+| ~~Article Row~~ ✅ 073 · Section Header · swipe actions | Next (list extras) | Flick rows, Ritual swipe to mark done |
 
 ### New, to decide (options in Work first)
 | # | Item | Tier | Notes |
@@ -70,7 +70,7 @@ Test: moop.studio, Flick (Inbox, Flick view), Ritual (Habits, One habit) rebuilt
 | R5 | **Completion control** | Next | Habit done / not done: round check that turns brand. Or a rule: use Checkbox Large / Icon Toggle Button (014 is Neutral only). |
 | R6 | **Labelled Icon Button** | Next | Icon + label under it (Flick's Keep / More). Same family as the Rail item (092). |
 | R7 | **Image stack** | Next | Overlapping thumbnails with a cut (Flick bundle). Like Avatar Group, for pictures. |
-| R8 | **Source icon / favicon** | Next | 16 px square in article meta lines. With Article Row. |
+| R8 | **Source icon / favicon** | ✅ 073 | Source Icon, with Article Row. |
 | R9 | **Overdue / late text rule** | Next | "Was due 9 days ago" in danger text: rule for late states in lists. |
 | R10 | **Button with icons at both ends, external-link icon** | Next (012 note) | "Book a 30-min call" + `arrow_outward`. |
 | R11 | **Buttons on a tinted band** | Next | Outline is see-through on a tint and looks weak; the page added a raised fill. Rule: which emphasis on bands. |
