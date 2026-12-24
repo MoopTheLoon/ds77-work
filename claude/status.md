@@ -1,17 +1,16 @@
-# DS:77 — status (24 Dec 2026, 01:10)
+# DS:77 — status (24 Dec 2026, 01:25)
 
 **Rules and decisions: `decisions/README.md` (001–068). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
 ## ▶ Now
 - **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, one heading scale everywhere (32 to 14, corrected 23 Dec), `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
 - **Tag Mono (065) built.** PR #92 and #93 merged.
-- **To publish in Figma (Augustin):** Foundations v0.5, then Components.
+- **To publish in Figma (Augustin):** Components (Foundations v0.5 is published, 24 Dec). First add 20–24 Dec to the Components release note.
 - **064 closed.** Tables stay at 14; a 16 size waits for a real case.
 - **Order (Augustin, 23 Dec):** smaller components one by one → AI (after he updates the Sanofi files) → waiting decisions → Layouts → code last. See `roadmap.md`.
 - **File Upload (066) built** in Figma (page `554:866`), test page, contracts, PR #95 merged.
 - **Hover Card (067) built** in Figma, test page, contract, `ds77` PR open.
-- **See-through grey (068):** token in Foundations (v0.5 note `201:2`, key `a5d3a3fb6bb51552f770a6ec3ba3b7707f7b9238`) and in code. **24 Dec: OK for every component** (list in 068), done on the test page. **To do in Figma + contracts once he publishes Foundations v0.5** (24 Dec 01:10: not published yet).
-- **`ds77` PR #96** holds Hover Card, the grey and the brief template of #94: merging #96 closes #94 too.
+- **See-through grey (068) done** in Foundations (v0.5 published), Components, contracts, test page. `ds77` #94 and #96 merged; the contracts PR (24 Dec) is open.
 - Test page, Moop Studio: tags = Tag Mono, Small, Blue (24 Dec).
 - Foundations v0.4 is published (checked 23 Dec).
 - **Next:** Carousel · Lightbox.
