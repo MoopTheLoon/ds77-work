@@ -88,7 +88,7 @@ Test: moop.studio, Flick (Inbox, Flick view), Ritual (Habits, One habit) rebuilt
 | **Carousel** | 🟡 V1, Next | option **snap to start** (each card lines up with the start edge when scrolling stops). Keyboard + previous / next. |
 | **Chat** | **V2** | with our AI components. |
 | **Collapsible** | ✅ 042 | = one Accordion Item. |
-| **Command Palette** | ⏸ V1 if time | ⌘K / Ctrl+K box that jumps to pages or runs actions by typing. Search + Menu in a Dialog; no new parts. |
+| **Command Palette** | ✅ 071, 24 Dec | built. |
 | **Context Menu** | ✅ built 20 Dec (050, code) | our Menu opened by right-click / long-press / Shift+F10. Mostly code. |
 | **Date Input / Calendar** | ✅ built (056, 062) | |
 | **Field Label** | ✅ built 20 Dec (049), on every field (PR #68) | shared part: label, "• Optional" / "• Required", info icon → Rich Tooltip, description, State Disabled. Becomes Input Label with the rename. |
