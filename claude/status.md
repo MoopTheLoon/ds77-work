@@ -18,9 +18,9 @@
 - **Hover on pictures (072) closed:** Foundations v0.6 published, Components updated, `ds77` #100 merged (24 Dec).
 - **Article Row (073) and Source Icon built** in Figma, test page, contracts. `ds77` PR #101.
 - **Section Header (074) built** in Figma, test page, contract; Carousel uses it. `ds77` #102 merged.
-- **Swipe Actions (075) built** in Figma, test page, contracts; avatar tooltip rule. `ds77` PR open.
-- **Waiting for Augustin:** Avatar Group Small, 20 px to click (AA asks 24).
-- **Next:** Outline · Markdown file reader.
+- **Swipe Actions (075) built** in Figma, test page, contracts; avatar tooltip rule. `ds77` #103 merged.
+- Avatar Group Small, 20 px to click (AA asks 24): parked, keep as is.
+- **Now:** Outline and Markdown Reader: options on the test page, waiting for his picks.
 
 ## How we work
 - **One conversation for components** (Augustin, 22 Dec), one subject at a time, simple words.
