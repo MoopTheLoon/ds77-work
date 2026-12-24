@@ -65,3 +65,5 @@
 - Clickable Avatar Item states (whole item as one target).
 - Initials at Extra Large / 2X Large use `title/lg` (20): heading styles use GT Flexa, which Claude's Figma connection can't load — revisit with the font decision.
 - At Extra Small, ring (magenta) + focus (violet) are still a little close; fine since that size is mostly used alone.
+
+**Amended 24 Dec 2026 (072):** on photos the state layer is `text/default` at 16 / 32 % (was the scrim at 16 / 24 %).
