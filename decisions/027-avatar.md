@@ -1,6 +1,7 @@
 # 027 — Avatar, Avatar Item, Avatar Group
 
 **Approved:** 13 Dec 2026 by Augustin (Work ✅ 034 · Avatar, sections 1–12b; Work 038 for the text rule). Components page: "Avatar".
+**Amended:** 24 Dec 2026 (Augustin, 075) — **a Tooltip with the name on every avatar**, not only in a group; not when the name is written next to it. One letter at 24 only, as before.
 **Amended:** 20 Dec 2026 (Augustin, Work ✅ 084 P1, decision 046) — **presence:** Avatar `Show Presence` = a Status Dot (8, Show Cut, Tone mode; Success by default) bottom-right, centre on the picture edge at 45°; the same 8 at every size. Built on all 720 variants. PR #66.
 **Amended:** 19 Dec 2026 (Augustin, Work ✅ 075 B: "option B for both") — **a Badge on an avatar sits on the picture's edge at 45°**: centre on the circle, top-right for counts and dots; bottom-right for presence (built 20 Dec, 046). Same rule at every size (Badge anchor rule, 028). PR #59.
 **Amended:** 18 Dec 2026 (Augustin, Work ✅ 073, 024 amended) — **accent colours only**: `Colour` = Grey (was Neutral, now on `…/accent/grey/…`), Brand (new, `…/accent/brand/…`, Initials and Icon) and the 12 hues. Photo and Counter keep Grey only. PR #58 (code value `neutral` → `grey`).

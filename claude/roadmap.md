@@ -11,8 +11,8 @@
 2. ~~Hover Card~~ ✅ built 23 Dec (067)
 3. ~~Carousel · Lightbox~~ ✅ built 24 Dec (069, 070)
 4. ~~Command Palette~~ ✅ built 24 Dec (071)
-5. ~~Article Row~~ ✅ built 24 Dec (073) · ~~Section Header~~ ✅ built 24 Dec (074) · **swipe actions ← next**
-6. Outline ("On this page") · Markdown file reader
+5. ~~Article Row~~ ✅ built 24 Dec (073) · ~~Section Header~~ ✅ built 24 Dec (074) · ~~swipe actions~~ ✅ built 24 Dec (075)
+6. Outline ("On this page") · Markdown file reader **← next**
 7. Real screens: ring with a value (R4), completion control (R5), Icon Button with a label (R6), image stack (R7), source icon (R8), late text rule (R9), Button with icons at both ends (R10), scrolling chip row (R12), logo strip and project card (R13), image ratios (R15)
 8. Power Search
 9. Shape loader · shape change on selection · Skeleton shimmer
