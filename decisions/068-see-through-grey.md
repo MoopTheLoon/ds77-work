@@ -20,5 +20,5 @@ Skeleton, Image (empty), Code Block, Inline Code, Citation, read-only Text Input
 ## Why not an elevation token
 Elevation says how high a surface is (page, card, dialog). This grey is not a surface: it is a fill drawn on one. A see-through colour follows any surface by itself; an elevation version needs one value per surface and every container to set its mode. Atlassian does the same: solid elevation surfaces, see-through neutral fills.
 
-## Open
-- Figma components and their contracts: once Foundations v0.5 is published (a new token can't be used in Components before).
+## Built
+24 Dec: Foundations v0.5 published; applied in Figma, contracts and test page.
