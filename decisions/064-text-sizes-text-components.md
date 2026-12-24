@@ -50,3 +50,5 @@ Same values as `body/xs` (12/16), which came a day later. One name is enough. HT
 ## Added 23 Dec (Augustin)
 - **Tables in Rich Text View** line up with the paragraphs: no space before the first column or after the last. Not a variant of Data Table, which keeps its 16.
 - **Every title is tied to the scale:** Top Bar title = `title/md`; Stat Large value = `numeral/sm` in GT Flexa (40 on phones, 48 on wider screens).
+
+**Amended 24 Dec 2026 (074):** Display is also allowed for section titles on websites (`display/sm`, 48 / 40), never in apps.

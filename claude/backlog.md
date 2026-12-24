@@ -58,7 +58,7 @@ Test: moop.studio, Flick (Inbox, Flick view), Ritual (Habits, One habit) rebuilt
 | Top Bar / Page Header (Back + title + actions) | Layouts, decided 094 | Ritual header, Ritual back button |
 | Site header + footer | Layouts extras (Next) | moop.studio |
 | Stat | Next | moop.studio, Ritual |
-| ~~Article Row~~ ✅ 073 · Section Header · swipe actions | Next (list extras) | Flick rows, Ritual swipe to mark done |
+| ~~Article Row~~ ✅ 073 · ~~Section Header~~ ✅ 074 · swipe actions | Next (list extras) | Flick rows, Ritual swipe to mark done |
 
 ### New, to decide (options in Work first)
 | # | Item | Tier | Notes |

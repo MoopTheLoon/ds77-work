@@ -13,7 +13,7 @@
 | **Inputs and selection** | Text Input · Password Input · Search Input · Text Area · Phone Input · Number Input · OTP Input · Select · Menu (+ Footer) · Combobox · Date Input · Calendar · Date Picker · Input Group · Input Label · Checkbox · Radio · Switch (+ groups) · Chip · Selectable Card (+ Group) · Slider · **File Upload (066, 23 Dec)** |
 | **Feedback and status** | Badge · Status Dot · Banner · Toast · Empty State · Tooltip · Rich Tooltip · Spinner · Skeleton · Progress Bar · Progress Circle · Meter |
 | **Navigation** | Tabs · Breadcrumbs · Pagination · Stepper · Nav Item · Side Navigation · Rail · Bottom Bar · Page Header · Top Bar |
-| **Containers and overlays** | Card · Divider · Accordion · Panel Header · Dialog · Side Panel · Bottom Sheet · Popover · Docked Panel · Resize Handle · Hover Card (067) · **Carousel (069) · Lightbox (070) · Command Palette (071), 24 Dec** |
+| **Containers and overlays** | Card · Divider · Accordion · Panel Header · Dialog · Side Panel · Bottom Sheet · Popover · Docked Panel · Resize Handle · Hover Card (067) · **Carousel (069) · Lightbox (070) · Command Palette (071) · Section Header (074), 24 Dec** |
 | **Data and identity** | Avatar (+ Item, Group) · Icon · Icon Tile · Image · Tag (**Mono option, 065**) · Status Tag · List (+ Item, Heading) · **Article Row, Source Icon (073, 24 Dec)** · Table / Data Table |
 | **Content** | Inline Code (code) · Code Block · Citation · Blockquote (code) · Metadata List · Stat · Timestamp · Rich Text View · Rich Text Editor · Comment Box |
 | **Code only** | Text · Heading · Section · Text List · Visually Hidden · Keyboard Key |
@@ -21,7 +21,7 @@
 ## To do, in order
 | # | What | Status |
 |---|---|---|
-| 2 | Section Header ← next · swipe actions | ⬜ |
+| 2 | Swipe actions | ⬜ next |
 | 3 | Outline · Markdown file reader | ⬜ |
 | 4 | Real-screen parts R4–R15 | ⬜ list in `backlog.md` |
 | 5 | Power Search | ⬜ |
