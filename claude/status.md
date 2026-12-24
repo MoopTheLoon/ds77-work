@@ -1,4 +1,4 @@
-# DS:77 — status (24 Dec 2026, 11:10)
+# DS:77 — status (24 Dec 2026, 11:20)
 
 **Rules and decisions: `decisions/README.md` (001–072). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
@@ -15,9 +15,8 @@
 - Foundations v0.4 is published (checked 23 Dec).
 - **Carousel (069) and Lightbox (070) built** in Figma, test page, contracts, `ds77` #98 merged.
 - **Command Palette (071) built** in Figma, test page, contracts; **layer behind Dialog, Side Panel, Bottom Sheet fixed** (opacity was applied twice). `ds77` PR #99.
-- **Hover on pictures (072) done** in Figma, contracts, test page: `text/default` at 16 / 32 %. `opacity/scrim` removed. `ds77` #99 merged, #100 open. **To do: Augustin publishes Foundations v0.6**, then Components takes the update (pressed 24 → 32).
-- **Don't start the next component before this is settled** (Augustin, 24 Dec).
-- **Next:** Article Row · Section Header · swipe actions.
+- **Hover on pictures (072) closed:** Foundations v0.6 published, Components updated, `ds77` #100 merged (24 Dec).
+- **Article Row:** options A / B / C on the test page (`#b-article-row`), waiting for Augustin's pick. Then Section Header, then swipe actions, one at a time.
 
 ## How we work
 - **One conversation for components** (Augustin, 22 Dec), one subject at a time, simple words.
@@ -52,6 +51,7 @@
 - Tokens: edit `tokens/src/figma-export.json` to match Figma, then `npm --prefix tokens run build`.
 
 ## Learned
+- **Test page: never use `a`, `b`, `c` as variant class names** (`.b` is our Button): use a prefix (24 Dec, twice).
 - **A colour token that is already see-through (scrim) must not get a layer opacity on top (24 Dec).**
 - **Hidden layers of an instance are not found by a script (24 Dec):** show them, change them, hide them again.
 - **Editing something inside a slot of an instance changes the ids of what is in it (24 Dec):** find the layer again after each change. Uploading pictures to Figma is blocked by the session network: use accent colours in examples.
