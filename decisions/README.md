@@ -77,7 +77,7 @@
 | 065 | **Tag Mono** option: GT Flexa Mono in capitals, short category tags only; the one exception to "no all caps" | 23 Dec 2026 | `065-tag-mono.md` |
 | 066 | **File Upload:** area Default / Expressive / One Line / Button, File Item (6 states), File Icon (sheet with the extension), File Thumbnail; hover never changes the icon; dragging = solid violet everywhere. Built 23 Dec | 23 Dec 2026 | `066-file-upload.md` |
 | 067 | **Hover Card:** preview behind a link, framed picture (8 from the edges, radius 4), Picture Image / Person / None, nothing to click inside, 500 ms, no touch. Built 23 Dec | 23 Dec 2026 | `067-hover-card.md` |
-| 068 | **See-through grey** `background/neutral/subtle-alpha` for placeholders (Skeleton, empty Image): same look on the page, visible on every surface | 23 Dec 2026 | `068-see-through-grey.md` |
+| 068 | **See-through grey** `background/neutral/subtle-alpha` for quiet fills on any surface (Skeleton, empty Image, code, read-only fields, add-ons, One Line upload); not an elevation token | 23 Dec 2026 | `068-see-through-grey.md` |
 | — | Tooltip + Rich Tooltip (Work ✅ 050): inverse / raised, no arrow, one Link at most; **Tooltip padding 8 all round (18 Dec, 32 tall). 19 Dec: 4 from the trigger, above → below → shifted 8 from the screen edge, never cut (top layer); touch: long press in native apps, none on the web (Rich Tooltip opens on tap)**. Rules in the repo contracts `components/tooltip/`, `components/rich-tooltip/` | 15 Dec 2026 | Work 050 + contracts |
 | — | Palette rules R1–R12, data viz D1–D6 (v5) | 5 Dec 2026 | `../specs/colour-palette.md` |
 
@@ -145,7 +145,7 @@ Test frames (options drawn before deciding): Figma "DS:77 Work", one page per de
 - **Role borders and icons:** `border/<role>/default` 60 / 40 (3:1), `icon/<role>/default` 70 / 20, for every colour role.
 - **Accent colours (024):** coloured words on a surface = `text/accent/<hue>/default` (AAA) or `subtle` (AA, code colours), 22 Dec. Decorative only, named by hue: `background/accent/<hue>/default` + `text/accent/<hue>/strong`, `…/solid` + `…/on-solid`, `icon/accent/<hue>/default` 70 / 20 and `border/accent/<hue>/default` 60 / 40. **14 accents (18 Dec): grey, brand + 12 hues** (grey = the brand's neutral scale, brand = the brand scale, same ladder). Never used for status. **Components with no meaning (Icon Tile, Tag, Avatar) use accents only**; role tokens keep their own grades for UI with meaning.
 - Coloured fills: `default` 10 / 70 with `text/<colour>/strong`; `solid` 60 / 30 with `on-solid`.
-- **See-through grey (068):** `background/neutral/subtle-alpha` = `subtle` on the page, visible on every surface. Placeholders only for now.
+- **See-through grey (068):** `background/neutral/subtle-alpha` = `subtle` on the page, visible on every surface. For every quiet fill that sits on a surface; solid `subtle` only to hide what is behind.
 - **Neutral fills:** `subtle` 5 / 85 · `default` 10 / 80 · `strong` 20 / 70 · **`bold` 50 / 40** (3:1: switch track off, scrollbar thumb, **bottom sheet handle**; not meters / progress, whose fill carries the meaning) · `solid` 90 / 10.
 - Text on a coloured fill is the same colour (default fills always; solid fills in dark).
 - Disabled: one look for everything — fill 10 / 80, text and icon 40 / 50, border 20 / 70. Solid colours, no opacity. **In-field button icons when disabled: `icon/disabled`.**
