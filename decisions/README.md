@@ -81,7 +81,7 @@
 | 069 | **Carousel:** snaps to the start, next card cut; arrows in the Title Row (default) or On Pictures with dots; never moves by itself. Position line parked | 24 Dec 2026 | `069-carousel.md` |
 | 070 | **Lightbox:** full window, always dark, counter, caption, row of small pictures; phones: arrows beside the caption | 24 Dec 2026 | `070-lightbox.md` |
 | 071 | **Command Palette:** search on top, filter row on / off, context Tag, purple highlight, second lists; layer behind dialogs = 40 / 60 % once, no blur | 24 Dec 2026 | `071-command-palette.md` |
-| 072 | **Hover and pressed on pictures:** the normal text colour at 16 / 32 % in light and dark; `background/scrim` only behind dialogs | 24 Dec 2026 | `072-hover-on-pictures.md` |
+| 072 | **Hover and pressed on pictures:** the normal text colour at 16 / 32 % in light and dark; `background/scrim` only behind dialogs, `opacity/scrim` removed | 24 Dec 2026 | `072-hover-on-pictures.md` |
 | — | Tooltip + Rich Tooltip (Work ✅ 050): inverse / raised, no arrow, one Link at most; **Tooltip padding 8 all round (18 Dec, 32 tall). 19 Dec: 4 from the trigger, above → below → shifted 8 from the screen edge, never cut (top layer); touch: long press in native apps, none on the web (Rich Tooltip opens on tap)**. Rules in the repo contracts `components/tooltip/`, `components/rich-tooltip/` | 15 Dec 2026 | Work 050 + contracts |
 | — | Palette rules R1–R12, data viz D1–D6 (v5) | 5 Dec 2026 | `../specs/colour-palette.md` |
 
@@ -225,7 +225,7 @@ Test frames (options drawn before deciding): Figma "DS:77 Work", one page per de
 - **Chevron = `expand_more` / `expand_less` everywhere (013, Work 042).**
 - **Status icons = one per tone (028, 029):** circle · progress_activity · info · check_circle · warning · error · star, from `tone/icon/name`. Never used by category tags.
 - Focus: 2 px wide, 2 px offset, colour 60 / 40; ring radius = radius + offset. AAA. **Focused = hover + ring** (the hover state layer shows under the ring) on every component and every new one (17 Dec, Augustin); **fields: ring only** (their 2 px focus border). **The ring is always painted above neighbours** (joined parts, groups, lists): code raises `:focus-visible` (z-index); Figma can't restack siblings by state. **On solid fills: `border/focus/on-solid`** (Icon Button On Solid, Link On Solid).
-- Opacity: hover 8, pressed 16, **on images 16 / 32** (`opacity/state/on-image/hovered` · `pressed`, 24 Dec, 072), scrim 40 / 60. Never for disabled. No shrink on press.
+- Opacity: hover 8, pressed 16, **on images 16 / 32** (`opacity/state/on-image/hovered` · `pressed`, 24 Dec, 072), no token for the scrim (its colour already holds 40 / 60, 072). Never for disabled. No shrink on press.
 - Layers: base 0 · sticky 100 · dropdown 200 · scrim 300 · modal 400 · toast 500 · tooltip 600. **Tooltips live in the top layer (popover / portal), never inside a parent that clips (19 Dec).**
 - Docs: free stack (Figma plugin → DTCG JSON → Style Dictionary → Storybook docs site); written in the repo first.
 

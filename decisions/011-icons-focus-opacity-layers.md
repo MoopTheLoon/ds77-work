@@ -45,3 +45,4 @@
 - 17 Dec: 1,776 Focused variants updated in Components; the buttons recipe's Focused state carries the hover layer; every focusable contract has the Focused and stacking rules.
 
 **Amended 24 Dec 2026 (072):** on photos the state layer is `text/default` at 16 / 32 % (was the scrim at 16 / 24 %).
+**Amended 24 Dec 2026 (072):** `opacity/scrim` removed; `background/scrim` already holds its 40 / 60 %.
