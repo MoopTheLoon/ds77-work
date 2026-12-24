@@ -9,8 +9,8 @@
 ## 1. Smaller components, one by one ← now
 1. ~~File Upload~~ ✅ built 23 Dec (066)
 2. ~~Hover Card~~ ✅ built 23 Dec (067)
-3. **Carousel (snap to start) · Lightbox** ← next
-4. Command Palette (Search + Menu in a Dialog)
+3. ~~Carousel · Lightbox~~ ✅ built 24 Dec (069, 070)
+4. **Command Palette** (Search + Menu in a Dialog) ← next
 5. Article Row · Section Header · swipe actions
 6. Outline ("On this page") · Markdown file reader
 7. Real screens: ring with a value (R4), completion control (R5), Icon Button with a label (R6), image stack (R7), source icon (R8), late text rule (R9), Button with icons at both ends (R10), scrolling chip row (R12), logo strip and project card (R13), image ratios (R15)
@@ -55,4 +55,4 @@ Steps: naming options on a Work page (Augustin decides, e.g. `showIcon` vs "icon
 **6b. Motion review.** List everything that moves (menus, dialogs, sheets, tooltips, accordions, toasts, progress, hover), check it against the 010 tokens and reduced motion, and use the transitions.dev skills (Polish, Design system; github.com/Jakubantalik/transitions.dev) as a reviewer. Our tokens stay the source (their example `duration-fast` 250 ms ≠ our `sm` 150); any token change goes to Augustin first (foundations).
 
 ## Done
-Foundations v0.5, about 80 components in Figma with their contracts, text components in code (064), Tag Mono (065), File Upload (066), Hover Card (067), see-through grey (068), brief template for new chats and hand-overs (`templates/brief.md`, 23 Dec, PR #94).
+Foundations v0.5, about 80 components in Figma with their contracts, text components in code (064), Tag Mono (065), File Upload (066), Hover Card (067), see-through grey (068), Carousel (069), Lightbox (070), brief template for new chats and hand-overs (`templates/brief.md`, 23 Dec, PR #94).

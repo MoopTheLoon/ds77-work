@@ -4,7 +4,7 @@
 
 ✅ built in Figma, with a contract · 🟡 decided, not built · ⬜ to do · ⏸ parked point. "Code" = a real React component exists (`packages/react`); everything else has a contract and a demo on the test page only.
 
-**In short:** every component of the first lists is built. Left: Carousel, Lightbox and the other small ones, the AI components, Layouts, then the code (9 parts coded).
+**In short:** every component of the first lists is built. Left: the other small components, the AI components, Layouts, then the code (9 parts coded).
 
 ## Built
 | Group | Components |
@@ -13,7 +13,7 @@
 | **Inputs and selection** | Text Input · Password Input · Search Input · Text Area · Phone Input · Number Input · OTP Input · Select · Menu (+ Footer) · Combobox · Date Input · Calendar · Date Picker · Input Group · Input Label · Checkbox · Radio · Switch (+ groups) · Chip · Selectable Card (+ Group) · Slider · **File Upload (066, 23 Dec)** |
 | **Feedback and status** | Badge · Status Dot · Banner · Toast · Empty State · Tooltip · Rich Tooltip · Spinner · Skeleton · Progress Bar · Progress Circle · Meter |
 | **Navigation** | Tabs · Breadcrumbs · Pagination · Stepper · Nav Item · Side Navigation · Rail · Bottom Bar · Page Header · Top Bar |
-| **Containers and overlays** | Card · Divider · Accordion · Panel Header · Dialog · Side Panel · Bottom Sheet · Popover · Docked Panel · Resize Handle · **Hover Card (067, 23 Dec)** |
+| **Containers and overlays** | Card · Divider · Accordion · Panel Header · Dialog · Side Panel · Bottom Sheet · Popover · Docked Panel · Resize Handle · Hover Card (067) · **Carousel (069) · Lightbox (070), 24 Dec** |
 | **Data and identity** | Avatar (+ Item, Group) · Icon · Icon Tile · Image · Tag (**Mono option, 065**) · Status Tag · List (+ Item, Heading) · Table / Data Table |
 | **Content** | Inline Code (code) · Code Block · Citation · Blockquote (code) · Metadata List · Stat · Timestamp · Rich Text View · Rich Text Editor · Comment Box |
 | **Code only** | Text · Heading · Section · Text List · Visually Hidden · Keyboard Key |
@@ -21,16 +21,15 @@
 ## To do, in order
 | # | What | Status |
 |---|---|---|
-| 1 | Carousel · Lightbox | ⬜ options on the test page (24 Dec) |
-| 2 | Command Palette | ⬜ |
-| 3 | Article Row · Section Header · swipe actions | ⬜ |
-| 4 | Outline · Markdown file reader | ⬜ |
-| 5 | Real-screen parts R4–R15 | ⬜ list in `backlog.md` |
-| 6 | Power Search | ⬜ |
-| 7 | Shape loader · shape change on selection · Skeleton shimmer | ⬜ |
-| 8 | AI components, then Chat | ⬜ waits for Augustin's Sanofi files |
-| 9 | Layouts: Stack, Grid, Container, App Shell, Overlay 🟡, Scrollable Area, Navigation tabs, site header and footer | ⬜ second last |
-| 10 | Code | ⬜ last |
+| 1 | Command Palette | ⬜ next |
+| 2 | Article Row · Section Header · swipe actions | ⬜ |
+| 3 | Outline · Markdown file reader | ⬜ |
+| 4 | Real-screen parts R4–R15 | ⬜ list in `backlog.md` |
+| 5 | Power Search | ⬜ |
+| 6 | Shape loader · shape change on selection · Skeleton shimmer | ⬜ |
+| 7 | AI components, then Chat | ⬜ waits for Augustin's Sanofi files |
+| 8 | Layouts: Stack, Grid, Container, App Shell, Overlay 🟡, Scrollable Area, Navigation tabs, site header and footer | ⬜ second last |
+| 9 | Code | ⬜ last |
 
 ## Parked points on built components
 - Icon Button: icon size (Work 100). Button: elevated look, icons at both ends (R10). Button Group vs Segmented Control.
