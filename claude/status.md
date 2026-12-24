@@ -1,6 +1,6 @@
-# DS:77 — status (24 Dec 2026, 10:40)
+# DS:77 — status (24 Dec 2026, 11:10)
 
-**Rules and decisions: `decisions/README.md` (001–071). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
+**Rules and decisions: `decisions/README.md` (001–072). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
 ## ▶ Now
 - **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, one heading scale everywhere (32 to 14, corrected 23 Dec), `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
@@ -15,7 +15,8 @@
 - Foundations v0.4 is published (checked 23 Dec).
 - **Carousel (069) and Lightbox (070) built** in Figma, test page, contracts, `ds77` #98 merged.
 - **Command Palette (071) built** in Figma, test page, contracts; **layer behind Dialog, Side Panel, Bottom Sheet fixed** (opacity was applied twice). `ds77` PR #99.
-- **Waiting for Augustin:** hover on photos has the same double opacity; needs one new token (same dark colour, not see-through). Comparison in the Avatar block of the test page.
+- **Hover on pictures (072) done** in Figma, contracts, test page: `text/default` at 16 / 32 %. `ds77` #99 merged, #100 open. **To do: Augustin publishes Foundations v0.6**, then Components takes the update (pressed 24 → 32).
+- **Don't start the next component before this is settled** (Augustin, 24 Dec).
 - **Next:** Article Row · Section Header · swipe actions.
 
 ## How we work

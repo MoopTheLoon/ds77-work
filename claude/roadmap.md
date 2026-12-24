@@ -55,4 +55,4 @@ Steps: naming options on a Work page (Augustin decides, e.g. `showIcon` vs "icon
 **6b. Motion review.** List everything that moves (menus, dialogs, sheets, tooltips, accordions, toasts, progress, hover), check it against the 010 tokens and reduced motion, and use the transitions.dev skills (Polish, Design system; github.com/Jakubantalik/transitions.dev) as a reviewer. Our tokens stay the source (their example `duration-fast` 250 ms ≠ our `sm` 150); any token change goes to Augustin first (foundations).
 
 ## Done
-Foundations v0.5, about 80 components in Figma with their contracts, text components in code (064), Tag Mono (065), File Upload (066), Hover Card (067), see-through grey (068), Carousel (069), Lightbox (070), Command Palette (071), brief template for new chats and hand-overs (`templates/brief.md`, 23 Dec, PR #94).
+Foundations v0.5, about 80 components in Figma with their contracts, text components in code (064), Tag Mono (065), File Upload (066), Hover Card (067), see-through grey (068), Carousel (069), Lightbox (070), Command Palette (071), hover on pictures (072), brief template for new chats and hand-overs (`templates/brief.md`, 23 Dec, PR #94).
