@@ -43,3 +43,5 @@
 ## Consequences
 - 003 amended: icon axes fixed (weight 300, grade 0 / −25); layer values; opacity semantic tokens.
 - 17 Dec: 1,776 Focused variants updated in Components; the buttons recipe's Focused state carries the hover layer; every focusable contract has the Focused and stacking rules.
+
+**Amended 24 Dec 2026 (072):** on photos the state layer is `text/default` at 16 / 32 % (was the scrim at 16 / 24 %).
