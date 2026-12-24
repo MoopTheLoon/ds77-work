@@ -84,6 +84,7 @@
 | 072 | **Hover and pressed on pictures:** the normal text colour at 16 / 32 % in light and dark; `background/scrim` only behind dialogs, `opacity/scrim` removed | 24 Dec 2026 | `072-hover-on-pictures.md` |
 | 073 | **Article Row:** one component, three layouts (Picture End default, Picture Start, Compact); unread = dot + bold; title is the only link; **Source Icon** | 24 Dec 2026 | `073-article-row.md` |
 | 074 | **Section Header:** link at the end, title that can open a menu, five sizes 16 to 48; Display also for section titles on websites; used by Carousel | 24 Dec 2026 | `074-section-header.md` |
+| 075 | **Swipe Actions:** Buttons, One Move, Both; full colour, filled icon when ready; a slide never deletes. Avatar: name in a tooltip everywhere | 24 Dec 2026 | `075-swipe-actions.md` |
 | — | Tooltip + Rich Tooltip (Work ✅ 050): inverse / raised, no arrow, one Link at most; **Tooltip padding 8 all round (18 Dec, 32 tall). 19 Dec: 4 from the trigger, above → below → shifted 8 from the screen edge, never cut (top layer); touch: long press in native apps, none on the web (Rich Tooltip opens on tap)**. Rules in the repo contracts `components/tooltip/`, `components/rich-tooltip/` | 15 Dec 2026 | Work 050 + contracts |
 | — | Palette rules R1–R12, data viz D1–D6 (v5) | 5 Dec 2026 | `../specs/colour-palette.md` |
 
@@ -231,7 +232,7 @@ Test frames (options drawn before deciding): Figma "DS:77 Work", one page per de
 - Layers: base 0 · sticky 100 · dropdown 200 · scrim 300 · modal 400 · toast 500 · tooltip 600. **Tooltips live in the top layer (popover / portal), never inside a parent that clips (19 Dec).**
 - Docs: free stack (Figma plugin → DTCG JSON → Style Dictionary → Storybook docs site); written in the repo first.
 
-### Components (012–074)
+### Components (012–075)
 - **Primitives category (10 Dec):** last category `↪ Primitives`, one documentation page per recipe, named after the family ("Buttons", "Fields", title the same, no "recipe" word): what it looks like (real instances), anatomy, tables, rules; frames only, never components.
 - Components file: Cover, Release Notes, `---`, then **categories** (empty page `↪ Category` followed by its component pages in alphabetical order, `---` between categories: Actions · Inputs and Selection · Feedback and Status · Navigation · Containers and Overlays · Data and Identity · Shared), one page per component; each page = component set(s) + Examples frame (Light and Dark), stacked top to bottom, 128 apart.
 - **One component set per emphasis** when a component has emphases (`Button / Solid`, `Icon Button / Outline`…). Same property order across components. (Exception by meaning: Banner's `Emphasis` is a variant, because Bold exists only for Page.)
@@ -325,6 +326,7 @@ Test frames (options drawn before deciding): Figma "DS:77 Work", one page per de
 - **Command Palette (071):** one highlight for mouse and keys; danger always asks again; the shortcut is shown on the field that opens it. **`background/scrim` already holds its opacity: never add one on top.**
 - **Article Row (073):** one layout per list; only the title is a link and it covers the row, buttons sit above it; actions always visible; a site without an icon gets a globe, never a letter.
 - **Section Header (074):** Page Header = the page, Panel Header = a dialog or panel, Section Header = a group inside; the end holds one thing; folding = Accordion.
+- **Swipe Actions (075):** always another way without sliding; Delete is tapped, never slid; one type per list.
 - Icon: Material Symbols glyph, `Name` text property, sizes 2X Small–2X Large, font from `icon/family`.
 - **Recipes (9 Dec):** a component family shares one recipe (`tools/figma/recipes/*.json`, documented in `docs/recipes/`) that describes its structure once; a script builds or updates the family's components in place. Never published as a component. Buttons first (Button, Icon Button, Toggles, Split Button, Button Group, Inset Icon Button), then fields; ask "does a recipe fit?" for every new component. The buttons recipe has a gap per size (Small 4, fixed 13 Dec). **Build script (13 Dec):** `tools/figma/build-buttons.js` (+ `prepare.mjs`) builds or updates Button Part, Split Button and Button Group in place; test on a copy first, Button Part one size per run.
 - **Button Part (025):** every joined button (Button Group items, Split Button parts, Search Field button) is a `Button Part` (**Type Button / Toggle**, Tone Brand / Neutral, Content, Position Start / Middle / End, Size, Shape, State, Selected False / True, Disabled; Small gap 4 like Button). Split Button and Search Field nest it (exposed). Standalone buttons keep their own sets.

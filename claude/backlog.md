@@ -58,7 +58,7 @@ Test: moop.studio, Flick (Inbox, Flick view), Ritual (Habits, One habit) rebuilt
 | Top Bar / Page Header (Back + title + actions) | Layouts, decided 094 | Ritual header, Ritual back button |
 | Site header + footer | Layouts extras (Next) | moop.studio |
 | Stat | Next | moop.studio, Ritual |
-| ~~Article Row~~ ✅ 073 · ~~Section Header~~ ✅ 074 · swipe actions | Next (list extras) | Flick rows, Ritual swipe to mark done |
+| ~~Article Row~~ ✅ 073 · ~~Section Header~~ ✅ 074 · ~~swipe actions~~ ✅ 075 | Done | Flick rows, Ritual swipe to mark done |
 
 ### New, to decide (options in Work first)
 | # | Item | Tier | Notes |
@@ -174,7 +174,7 @@ Done 20 Dec (PR #69 AGENTS.md short, PR #70 token type check in `npm run check`)
 ## Inspirations to keep
 Every source and what we took from it: `../research/sources.md`.
 1. **Mobile menu that pushes the page aside** ("Muse"): for Side Navigation on mobile, Layouts.
-2. **Swipe-to-act list item, joined like Split Button** (Google Clock): for List Item. **Ritual wants swipe to mark done (21 Dec).**
+2. ✅ built 24 Dec (075) **Swipe-to-act list item, joined like Split Button** (Google Clock): for List Item. **Ritual wants swipe to mark done (21 Dec).**
 3. **Content sheet on a frame** (Claude Android): for Layouts.
 4. **Carousel snapping to the start** (19 Dec).
 5. **Pierre Karanfilovic's tools** (20 Dec, pierrekaranfilovic.com/tools): responsive workshop (Layouts), localization test (RTL / long text), token inspector, contrast matrix. Handy references, not dependencies.
