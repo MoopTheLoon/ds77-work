@@ -1,6 +1,6 @@
-# DS:77 — status (24 Dec 2026, 11:20)
+# DS:77 — status (24 Dec 2026, 11:35)
 
-**Rules and decisions: `decisions/README.md` (001–072). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
+**Rules and decisions: `decisions/README.md` (001–073). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
 ## ▶ Now
 - **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, one heading scale everywhere (32 to 14, corrected 23 Dec), `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
@@ -16,7 +16,8 @@
 - **Carousel (069) and Lightbox (070) built** in Figma, test page, contracts, `ds77` #98 merged.
 - **Command Palette (071) built** in Figma, test page, contracts; **layer behind Dialog, Side Panel, Bottom Sheet fixed** (opacity was applied twice). `ds77` PR #99.
 - **Hover on pictures (072) closed:** Foundations v0.6 published, Components updated, `ds77` #100 merged (24 Dec).
-- **Article Row:** options A / B / C on the test page (`#b-article-row`), waiting for Augustin's pick. Then Section Header, then swipe actions, one at a time.
+- **Article Row (073) and Source Icon built** in Figma, test page, contracts. `ds77` PR #101.
+- **Next:** Section Header, then swipe actions, one at a time.
 
 ## How we work
 - **One conversation for components** (Augustin, 22 Dec), one subject at a time, simple words.
@@ -29,7 +30,7 @@
 ## Figma files
 - **Foundations** `QdODH7YcuqpaMDzEDl7W7c` · **Components** `ty3Fwi2hB6jFyPx0oZDhOK` · **Work** `Owp6O1xEygX6h6znxjHyvX` (✅ pages before separator `110:27019`, ⏳ after) · Material 3 kit (reference) `j2f4Z1QuFdlI4ITavjjTjr`.
 - **Release notes:** Components `2:126` (one note, stops at 19 Dec), Foundations `3:1601` (v0.4 `195:2`).
-- **Ids (24 Dec):** Command Palette page `573:2`, set `575:529`, Command Item `573:114`, Command Heading `573:3` · Carousel page `566:2`, set `566:713` · Lightbox page `567:2`, set `567:124`, Lightbox Thumbnail `567:32`.
+- **Ids (24 Dec):** Article Row page `586:2`, set `586:1420`, Source Icon `586:15` · Command Palette page `573:2`, set `575:529`, Command Item `573:114`, Command Heading `573:3` · Carousel page `566:2`, set `566:713` · Lightbox page `567:2`, set `567:124`, Lightbox Thumbnail `567:32`.
 - **Ids (23 Dec):** Hover Card page `560:2`, set `560:49` · File Upload page `554:866`: File Upload `555:468`, Drop Area `555:210`, File Item `554:1053`, File Icon `554:879`, File Thumbnail `554:885`.
 - **Ids (22 Dec):** Rich Text View set `541:23374` · Blockquote `528:880` · Page Header `469:2899` · Code page `473:7` (Inline Code `509:16`, Code Block `473:2921`) · Citation `509:89` · Rich Text Editor `498:568`, Comment Box `498:694` · Chip `316:422` · Combobox `475:3603` · Menu Footer `528:3985` · Calendar Day `476:2981`, Calendar `476:2982`, Date Picker `477:3161`.
 - **Components ids (20 Dec):** Status Dot page `441:2`, set `441:14` · Avatar `270:15558` (`Show Presence#442:0`) · Segmented Control page `442:3680` (Item `442:3849`, Control `442:3880`) · Tab set `354:239` (`Show Chevron#442:774`) · Field Label `443:319` (Shared `96:2`) · Input Group page `443:523` (`.Add-on` `443:860`, Input Group `443:1287`) · Slider page `444:2`, set `444:328` · `.Bar` `369:45` · Spinner `167:59` · Progress Circle `369:278`.
