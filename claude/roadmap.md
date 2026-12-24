@@ -55,5 +55,18 @@ Steps: naming options on a Work page (Augustin decides, e.g. `showIcon` vs "icon
 
 **6b. Motion review.** List everything that moves (menus, dialogs, sheets, tooltips, accordions, toasts, progress, hover), check it against the 010 tokens and reduced motion, and use the transitions.dev skills (Polish, Design system; github.com/Jakubantalik/transitions.dev) as a reviewer. Our tokens stay the source (their example `duration-fast` 250 ms ≠ our `sm` 150); any token change goes to Augustin first (foundations).
 
+## 6. At the end, before the code (Augustin, 24 Dec)
+**6a. Same props in Figma and code.** One naming rule so every component behaves the same in both. Scan of the 133 contracts (24 Dec) found:
+- sizes spelled two ways (`sm / md / lg` and `small / medium / large`);
+- "Show X" booleans named three ways (`showIcon`, `cut` for Show Cut, `prev` for Show Previous);
+- states mixed (`rest` and `default`; `selected-hovered` as one state);
+- hover / press / focus listed as code props (in code they come from the browser; only disabled, selected, loading, error are props);
+- `tone` mixing colours with a context (`on-solid`);
+- loading as `State=Loading` in Figma but a `loading` boolean in code.
+
+Steps: naming options on a Work page (Augustin decides, e.g. `showIcon` vs "icon given") → short `spec/props.md` → a check in `npm run check` that lists what breaks it → clean-up in Figma and contracts, a few components at a time, re-checked.
+
+**6b. Motion review.** List everything that moves (menus, dialogs, sheets, tooltips, accordions, toasts, progress, hover), check it against the 010 tokens and reduced motion, and use the transitions.dev skills (Polish, Design system; github.com/Jakubantalik/transitions.dev) as a reviewer. Our tokens stay the source (their example `duration-fast` 250 ms ≠ our `sm` 150); any token change goes to Augustin first (foundations).
+
 ## Done
 Foundations v0.4, about 80 components in Figma with their contracts, text components in code (064), Tag Mono (065), File Upload (066), Hover Card (067), brief template for new chats and hand-overs (`templates/brief.md`, 23 Dec, PR #94).
