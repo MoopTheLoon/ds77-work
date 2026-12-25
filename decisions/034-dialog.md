@@ -3,6 +3,8 @@
 **Approved:** 17 Dec 2026 by Augustin (Work ✅ 065: "W2", "small screens are nice", "ok for sizes", "LC2 looks good"; padding rule 065 §3c confirmed: "yes"). **Built 17 Dec** (Components › Containers and Overlays › Dialog: Size Small / Medium / Large × Scrolling), contract `components/dialog/`. Foundations `size/dialog/*` added and published 17 Dec.
 **Amended 18 Dec 2026 (Augustin, test pages):** (1) no description under the title in a dialog: the first sentence goes at the top of the content; (2) **click outside closes** (prop `dismissible`, default on, code only), never on danger dialogs or when closing would lose what was typed. PR #56.
 
+**Amended 26 Dec 2026 (087):** 24 on every side, header and footer included (bars were 16 / 16).
+
 ## What
 - **Shell (D1):** Panel Header (035) + **Content** slot + **Footer** (Actions slot, `Show Footer`). Surface = Overlay (030) + `elevation/overlay`, radius `xl`, scrim `background/scrim` × `opacity/scrim` behind.
 - **Header:** title (+ close). No description in dialogs (18 Dec): the content starts with it. Panel Header's `Show Description` stays for side panels.
