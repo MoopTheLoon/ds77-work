@@ -27,11 +27,13 @@
 - **Test page (25 Dec):** clicks took 1.3 s because of grids inside grids; now plain stacking, 2 ms. Never put the component list back in a grid. **"To validate" is always the first group:** new things go there, and move to their place after his yes. Flick, Ritual and moop.studio updated.
 - **Sanofi files read** (Table, Pagination, AI): `research/sanofi-update-25dec.md`.
 - **Test pages, second round (25 Dec):** top menu = Examples · Real screens (two tabs that open our Menu) · Components · Foundations. New pages: Dashboard, People, Files, Booking, Blog article; new screens: Flick Library, Ritual New habit. Older pages use the newer parts. Live parts for pages: `window.X` (combobox, calendar, number, carousel, lightbox, hover card, file upload, editor, comment box).
-- **Rules (080):** Banner place, tab that opens a menu (two behaviours), Bottom Bar 2 to 4. `ds77` PR #107 open.
+- **Rules (080):** Banner place, tab that opens a menu (two behaviours), Bottom Bar 2 to 4. `ds77` PR #107 merged.
 - Flick and Ritual use the real Bottom Bar (25 Dec). Never draw a look-alike in the app screens.
-- **Floating button (081) built** in Figma, test page (also live on the Blog article page), contracts. Same `ds77` PR #107. "To validate" is empty.
+- **Floating button (081) built** in Figma, test page (also live on the Blog article page), contracts. `ds77` PR #107 merged.
+- **Augustin's Figma comments (25 Dec, 14 of them).** Done: focus corners (Nav Item, List Item, Table Header Cell), Page Header height, no "Material" in examples, 32 around every set and one column per state, Timestamp, Table Message Row on Empty State + new Table Loading Row `622:30938`. Waiting for his answer: Swipe Actions black or grey (test page, To validate) · Floating Button as its own component, also used by the Bottom Bar · `size/floating` 56 / 80 / 96 · removing the Primitives pages · error message under the Rich Text Editor. His comments are not resolved: he does it.
+- **Pagination and Table (Augustin: only what is relevant):** proposed = a table footer example (range, rows per page, pages). Everything else waits for a real case.
 - **Parked:** cards on the grey frame in dark (elevation, with Work 096 / 097).
-- **Next:** Pagination and Table (options from the Sanofi notes), then AI.
+- **Next:** his answers above, then AI.
 
 ## How we work
 - **One conversation for components** (Augustin, 22 Dec), one subject at a time, simple words.

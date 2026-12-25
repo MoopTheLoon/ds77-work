@@ -211,7 +211,7 @@ Test frames (options drawn before deciding): Figma "DS:77 Work", one page per de
 - Checkbox-size ≤ 4. Radius never changes with breakpoint or density.
 - Nested only in a container's corner: inner = outer − padding; below xs the child keeps its own radius. Container tokens (radius, padding, inner-radius) computed by the build per preset and density. **The container's padding must be the same on the sides that touch the corner** (otherwise no radius lines up). Applies to Menu items (md − 4 = sm), **Toolbar (buttons md 8 + padding 4 = lg 12, 045)** and Side Navigation items (pane xl − 8) — computed from the container in every preset. Not applied to a close button hanging in a Toast / Banner (it would give 18 → xl 16, too round: Work 074, 18 Dec). (Open, 17 Dec: with a big item radius the end content sits close to the curve; end padding vs radius to decide with Nav Item / Layouts.)
 - **Button inside a field:** 4 px from the edge → `radius/md` − 4 = `radius/sm` in every preset and density.
-- Focus ring radius `radius/focus/<step>` = element radius + 4 (012); round shape → full.
+- Focus ring radius `radius/focus/<step>` = element radius + 4 (012); round shape → full. **A ring drawn inside (rows, list items, table headers, navigation) has the same radius as the element and covers its line or border (25 Dec, Augustin).**
 
 ### Layout (009)
 - Breakpoints (Tailwind): 0 · 640 · 768 · 1024 · 1280 · 1536.
