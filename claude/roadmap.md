@@ -14,30 +14,33 @@
 5. ~~Article Row~~ ✅ built 24 Dec (073) · ~~Section Header~~ ✅ built 24 Dec (074) · ~~swipe actions~~ ✅ built 24 Dec (075)
 6. ~~Outline · Markdown Reader~~ ✅ built 25 Dec (076, 077)
 7. ~~Real screens (R4 to R15)~~ ✅ built 25 Dec (078, 079)
-8. **← next** Floating button: an option on Button and Icon Button, with "Buttons with a shadow" (079)
-9. Pagination and Table: what to take from the new Sanofi files (`research/sanofi-update-25dec.md`)
-10. Power Search
-11. Shape loader · shape change on selection · Skeleton shimmer
-12. Rich Text View in code: with the AI components or with code, whichever comes first
+8. ~~Test pages: old ones on the newer components, five new ones, Flick, Ritual, moop.studio~~ ✅ 25 Dec. Keep them up to date with each new component.
+9. **← next** Floating button: an option on Button and Icon Button, with "Buttons with a shadow" (079)
+10. Pagination and Table: what to take from the new Sanofi files (`research/sanofi-update-25dec.md`)
 
-**All along, second priority (Augustin, 25 Dec):** test page examples. Update the old ones, add new ones, keep Flick, Ritual and moop.studio up to date.
+**Then AI (section 2), moved up by Augustin on 25 Dec. After AI:**
+
+11. Power Search
+12. Shape loader · shape change on selection · Skeleton shimmer
+13. Rich Text View in code: with the AI components or with code, whichever comes first
 
 ## 2. AI components
 - **Simple, and following what Augustin did for Sanofi** (structure and behaviour), drawn with DS:77. **Files updated 25 Dec, read:** `research/sanofi-update-25dec.md`. Ready to start.
 - Rows "AI · …" in the sheet, then Chat, built from them. Prompt Input = CB2 (063). Also: AI insight line (Flick), AI loading signature.
 
 ## 3. Decisions waiting
-- Dark: things on the frame (Work 096), edge of overlays (097)
+- Dark: things on the frame (Work 096; rule proposed 25 Dec: cards always sit in a pane, no colour change), edge of overlays (097)
 - Light tinted band for page sections (R3), buttons on it (R11)
 - Icon size in Icon Buttons (100) · Bold fills, warning orange (020)
 - Font (023), visual direction (026) · Button Group vs Segmented Control · Tables 14 / 16
-- Year / month jump in Calendar · Italic
+- Year / month jump in Calendar · **month view that shows what was done** (Ritual, real case) · Italic
 
 ## 4. Layouts (second last)
 - App frame, Overlay, Scrollable Area · Stack, Grid, Container
-- Navigation tabs · where Toolbars sit · density in component sizes
+- Navigation tabs (a tab that opens our Menu: on the test page, to validate) · where Toolbars sit · density in component sizes
 - Website: header, footer, bands, content width, section spacing
 - TV: focus and D-pad
+- **Phones (Augustin, 25 Dec):** go through every component and every test page on a phone. Seen so far: the row menu of a task goes on its own line (Project), title buttons wrap one by one (Editor, Booking), the settings at the top of the test pages take four lines, tables, two-month calendar.
 
 ## 5. Code (last)
 - 9 of 133 documented parts are coded. Then the documentation site, the output check for agents, and brands (Flick, Ritual; a serif title option, size-matched backup fonts).
