@@ -29,7 +29,7 @@
 - **Test pages, second round (25 Dec):** top menu = Examples · Real screens (two tabs that open our Menu) · Components · Foundations. New pages: Dashboard, People, Files, Booking, Blog article; new screens: Flick Library, Ritual New habit. Older pages use the newer parts. Live parts for pages: `window.X` (combobox, calendar, number, carousel, lightbox, hover card, file upload, editor, comment box).
 - **Rules (080):** Banner place, tab that opens a menu, Bottom Bar 2 to 4. `ds77` PR open.
 - Flick and Ritual use the real Bottom Bar (25 Dec). Never draw a look-alike in the app screens.
-- **On the test page, to pick:** Floating button (colour, word, other uses). Tab with a menu: shown again with its new behaviour.
+- **On the test page, to pick:** Floating button. Settled (25 Dec): white and violet, icon only or a word that closes on scroll, also Back to top and maps (white). Left: shape, sizes (56, 80, 96) and shadow, from Material with our tokens. Tab with a menu: two behaviours, fixed name or name that changes (080 amended).
 - **Parked:** cards on the grey frame in dark (elevation, with Work 096 / 097).
 - **Next:** build the floating button after his pick, then Pagination and Table, AI.
 

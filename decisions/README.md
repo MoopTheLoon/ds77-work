@@ -89,7 +89,7 @@
 | 077 | **Markdown Reader:** one component, Wide shows everything, Narrow keeps Copy and More | 25 Dec 2026 | `077-markdown-reader.md` |
 | 078 | **Chip Row, Media Item, Logo Strip, Image Fit:** fade when chips scroll; picture and text without a box; logos Row or Moving; pictures shown whole | 25 Dec 2026 | `078-chip-row-media-item-logo-strip.md` |
 | 079 | **Last real-screen parts:** Image Group; ring in parts and value inside; label below an icon button; rules for done, late, two icons; **rule, then option, then component** | 25 Dec 2026 | `079-last-real-screen-parts.md` |
-| 080 | **Banner:** Page only at the top of the window, else Inline · **Tab that opens a menu:** shows the open page, never a category · **Bottom Bar:** 2 to 4 pages | 25 Dec 2026 | `080-banner-place-menu-tab-bottom-bar.md` |
+| 080 | **Banner:** Page only at the top of the window, else Inline · **Tab that opens a menu:** fixed name, or a name that changes · **Bottom Bar:** 2 to 4 pages | 25 Dec 2026 | `080-banner-place-menu-tab-bottom-bar.md` |
 | — | Tooltip + Rich Tooltip (Work ✅ 050): inverse / raised, no arrow, one Link at most; **Tooltip padding 8 all round (18 Dec, 32 tall). 19 Dec: 4 from the trigger, above → below → shifted 8 from the screen edge, never cut (top layer); touch: long press in native apps, none on the web (Rich Tooltip opens on tap)**. Rules in the repo contracts `components/tooltip/`, `components/rich-tooltip/` | 15 Dec 2026 | Work 050 + contracts |
 | — | Palette rules R1–R12, data viz D1–D6 (v5) | 5 Dec 2026 | `../specs/colour-palette.md` |
 
