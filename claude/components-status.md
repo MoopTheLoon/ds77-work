@@ -9,7 +9,7 @@
 ## Built
 | Group | Components |
 |---|---|
-| **Actions** | Button · Icon Button · Toggle Button · Icon Toggle Button · Button Group · Split Button (all on Button Part) · Link (code) · Segmented Control · Toolbar · More Menu (pattern) · Context Menu (code-only contract) |
+| **Actions** | Button · Icon Button · Floating Button (081) · Toggle Button · Icon Toggle Button · Button Group · Split Button (all on Button Part) · Link (code) · Segmented Control · Toolbar · More Menu (pattern) · Context Menu (code-only contract) |
 | **Inputs and selection** | Text Input · Password Input · Search Input · Text Area · Phone Input · Number Input · OTP Input · Select · Menu (+ Footer) · Combobox · Date Input · Calendar · Date Picker · Input Group · Input Label · Checkbox · Radio · Switch (+ groups) · Chip (+ **Chip Row, 078**) · Selectable Card (+ Group) · Slider · **File Upload (066, 23 Dec)** |
 | **Feedback and status** | Badge · Status Dot · Banner · Toast · Empty State · Tooltip · Rich Tooltip · Spinner · Skeleton · Progress Bar · Progress Circle · Meter |
 | **Navigation** | Tabs · Breadcrumbs · Pagination · Stepper · Nav Item · Side Navigation · Rail · Bottom Bar · Page Header · Top Bar |
@@ -21,8 +21,8 @@
 ## To do, in order
 | # | What | Status |
 |---|---|---|
-| 4 | Floating button (option on Button and Icon Button) | ✅ 081 |
-| 4b | Pagination and Table, from the new Sanofi files | ⬜ |
+| 4 | Floating Button | ✅ 081 |
+| 4b | Pagination and Table, from the new Sanofi files | 🟡 to validate on the test page |
 | 5 | AI components, then Chat | ⬜ ready: Sanofi files read 25 Dec |
 | 6 | Power Search | ⬜ |
 | 7 | Shape loader · shape change on selection · Skeleton shimmer | ⬜ |

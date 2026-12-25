@@ -1,5 +1,6 @@
 # 007 — Space and size
 
+**Amended:** 25 Dec 2026 by 082 — control heights are now xs 24 · sm 32 · md 40 · lg 48 · xl 56 · 2xl 64 · 3xl 80 · 4xl 96; base size 56 added.
 **Amended:** 17 Dec 2026 (Work ✅ 055, Augustin: "go for 2 px, add the 3xs token") — new gap step `space/gap/3xs` = **2** (`size/2`, same in both densities). First use: the gap between menu items.
 **Amended:** 6 Dec 2026 by 009 — container padding (cards, panels, dialogs) changes with density; control padding stays fixed.
 **Amended:** 6 Dec 2026 by 012 / 013 — `space/inset/2xl` 32; `size/control/2xs` 24 and `2xl` 80; hidden scale 6 / 28 / 36 for radii.
