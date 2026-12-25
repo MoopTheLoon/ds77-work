@@ -139,7 +139,6 @@ Parked on purpose. Options in Work before any change.
 | **Carousel position line** (Augustin, 24 Dec) | parked. Our track below the row, with "1–3 of 8" and the arrows (069, option C). |
 | **File cards** (Augustin, 23 Dec) | parked. File Upload as cards (picture on top). Open: where the progress sits so every card keeps one height; tried on the picture, and under the text. |
 | **Small file row** | for comments and AI attachments: 48 tall, padding 4. With the AI components. |
-| **Markdown file reader** (Augustin, 23 Dec) | opens a `.md` file: header (name, Copy, Download), Outline on the side, Rich Text View inside. To design; Outline comes with Layouts. |
 | **GT Flexa Mono on the web** | licence + font files. |
 | **Italic** | Geist has none; parked. |
 | **Period picker on the test page** | arrow keys between days don't work yet (062). |

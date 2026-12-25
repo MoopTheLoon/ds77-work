@@ -1,4 +1,4 @@
-# DS:77 — roadmap (24 Dec 2026)
+# DS:77 — roadmap (25 Dec 2026)
 
 **What we build next, in order (Augustin, 23 Dec, 00:58).** Status of each component: the roadmap sheet. Details and ideas: `backlog.md`. Where we are now: `status.md`.
 
@@ -12,8 +12,8 @@
 3. ~~Carousel · Lightbox~~ ✅ built 24 Dec (069, 070)
 4. ~~Command Palette~~ ✅ built 24 Dec (071)
 5. ~~Article Row~~ ✅ built 24 Dec (073) · ~~Section Header~~ ✅ built 24 Dec (074) · ~~swipe actions~~ ✅ built 24 Dec (075)
-6. Outline ("On this page") · Markdown file reader **← next**
-7. Real screens: ring with a value (R4), completion control (R5), Icon Button with a label (R6), image stack (R7), source icon (R8), late text rule (R9), Button with icons at both ends (R10), scrolling chip row (R12), logo strip and project card (R13), image ratios (R15)
+6. ~~Outline · Markdown Reader~~ ✅ built 25 Dec (076, 077)
+7. **← next** Real screens: ring with a value (R4), completion control (R5), Icon Button with a label (R6), image stack (R7), source icon (R8), late text rule (R9), Button with icons at both ends (R10), scrolling chip row (R12), logo strip and project card (R13), image ratios (R15)
 8. Power Search
 9. Shape loader · shape change on selection · Skeleton shimmer
 10. Rich Text View in code: with the AI components or with code, whichever comes first
