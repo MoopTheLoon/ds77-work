@@ -1,6 +1,6 @@
 # DS:77 — status (25 Dec 2026, 20:15)
 
-**Rules and decisions: `decisions/README.md` (001–085). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
+**Rules and decisions: `decisions/README.md` (001–086). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
 ## ▶ Now
 - **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, one heading scale everywhere (32 to 14, corrected 23 Dec), `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
@@ -36,7 +36,8 @@
 - **AI, the conversation (084) built** in Figma (category AI, pages `638:1422` to `638:1426`), test page (group AI), 4 contracts. `ds77` PR open, branch `ai-conversation`, waits for his merge.
 - **Review of 22:56.** Done on both, in PR #111: file error calmer, AI text 14 by default, suggestion icons, back to latest 40, Nav Item moved to the Side Navigation page (like Menu Item). Test page: disabled Switch now drawn like Figma (it was not; he spotted it).
 - **Meter merged into Progress Bar (085)**: Figma, contracts, PR #111. Meter page removed (Figma version "Before: Meter merged…").
-- **Asked, round 2 (23:09, test page, To validate):** 1 header padding, Panel Header and Page Header: he liked C but its hover square lined up with nothing. **New D: 24 on every side (16 in Small), close and back at 32, nothing hangs; hover square = edge of the buttons below (measured). Advice: D.** · 2 Carousel arrows on the real carousel, Floating Button 40 / 56, on the edge / inside, centred on the picture (**advice: 40, on the edge**); Back to latest shown in both, he finds 40 enough. If 40: Floating Button gets Size Extra Small, used by Carousel (On Pictures) and Back to latest. **PR #111 waits for 1** (it still has B for Panel Header).
+- **Floating Button Extra Small 40 (086) built**: Figma, test page, contracts, PR #111. Used by Carousel On Pictures and Back to latest.
+- **Still open: header padding** (Panel Header, Page Header; test page, To validate). B 16, C 24 with icon buttons hanging 8 over, D 24 with everything on one line (close and back 32). At 23:56 he finds C interesting, asked how it works and why two icons look more spaced: buttons 40 instead of 32, and the gap was 12. **Test page now has 4 between icon buttons in every version; Figma still has 12 (Panel Header) and 8 (Page Header): change with his pick.** Advice: D. **PR #111 waits for this** (it still has B for Panel Header).
 - **Next:** AI group 2, reasoning and sources: Reasoning Status, Activity, Chain of Thought, Task List, Sources, Source Card, Context Meter, Feedback. Options on the test page first. He still has to accept the Foundations update inside the Components file.
 
 ## How we work
