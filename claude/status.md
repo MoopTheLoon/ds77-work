@@ -1,4 +1,4 @@
-# DS:77 — status (25 Dec 2026, 13:00)
+# DS:77 — status (25 Dec 2026, 14:30)
 
 **Rules and decisions: `decisions/README.md` (001–079). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
@@ -11,7 +11,7 @@
 - **File Upload (066) built** in Figma (page `554:866`), test page, contracts, PR #95 merged.
 - **Hover Card (067) built** in Figma, test page, contract, `ds77` PR open.
 - **See-through grey (068) done** in Foundations (v0.5 published), Components, contracts, test page. `ds77` #94 and #96 merged; #97 merged.
-- Test page, Moop Studio: tags = Tag Mono, Small, Blue (24 Dec). **Its tab is hidden on purpose:** open with `#moop` or `#moopstudio` after the page address, or the links at the bottom of All components.
+- Test page, Moop Studio: tags = Tag Mono, Small, Blue (24 Dec). Open it from Real screens.
 - Foundations v0.4 is published (checked 23 Dec).
 - **Carousel (069) and Lightbox (070) built** in Figma, test page, contracts, `ds77` #98 merged.
 - **Command Palette (071) built** in Figma, test page, contracts; **layer behind Dialog, Side Panel, Bottom Sheet fixed** (opacity was applied twice). `ds77` PR #99.
@@ -23,10 +23,12 @@
 - **Outline (076) and Markdown Reader (077) built** in Figma, test page, contracts. `ds77` #104 merged.
 - **Fixed 25 Dec, test page only:** in Markdown, a quote had no space above it, and table rows with two lines were too tight (now 8 above and below; one-line rows stay 40).
 - **Chip Row, Media Item, Logo Strip, Image Fit (078) built** in Figma, test page, contracts. `ds77` #105 merged. Never use a container query on the test page: it freezes.
-- **Last real-screen parts (079) built** in Figma, test page, contracts. `ds77` PR #106 open. On the test page they wait in "To validate".
+- **Last real-screen parts (079) built** in Figma, test page, contracts. `ds77` PR #106 open. Validated by Augustin 25 Dec, moved to their place on the test page.
 - **Test page (25 Dec):** clicks took 1.3 s because of grids inside grids; now plain stacking, 2 ms. Never put the component list back in a grid. **"To validate" is always the first group:** new things go there, and move to their place after his yes. Flick, Ritual and moop.studio updated.
 - **Sanofi files read** (Table, Pagination, AI): `research/sanofi-update-25dec.md`.
-- **Next:** floating button, then Pagination and Table, then Power Search.
+- **Test pages, second round (25 Dec):** top menu = Examples · Real screens (two tabs that open our Menu) · Components · Foundations. New pages: Dashboard, People, Files, Booking, Blog article; new screens: Flick Library, Ritual New habit. Older pages use the newer parts. Live parts for pages: `window.X` (combobox, calendar, number, carousel, lightbox, hover card, file upload, editor, comment box).
+- **To validate:** which Banner to use (Billing used Page in the middle of a page, now Inline) · cards never straight on the grey frame (same grey in dark, 033 Known) · a tab that opens a menu.
+- **Next:** his OK on these three, then floating button, Pagination and Table, AI.
 
 ## How we work
 - **One conversation for components** (Augustin, 22 Dec), one subject at a time, simple words.

@@ -23,9 +23,9 @@
 |---|---|---|
 | 4 | Floating button (option on Button and Icon Button) | ⬜ next |
 | 4b | Pagination and Table, from the new Sanofi files | ⬜ |
-| 5 | Power Search | ⬜ |
-| 6 | Shape loader · shape change on selection · Skeleton shimmer | ⬜ |
-| 7 | AI components, then Chat | ⬜ ready: Sanofi files read 25 Dec |
+| 5 | AI components, then Chat | ⬜ ready: Sanofi files read 25 Dec |
+| 6 | Power Search | ⬜ |
+| 7 | Shape loader · shape change on selection · Skeleton shimmer | ⬜ |
 | 8 | Layouts: Stack, Grid, Container, App Shell, Overlay 🟡, Scrollable Area, Navigation tabs, site header and footer | ⬜ second last |
 | 9 | Code | ⬜ last |
 
