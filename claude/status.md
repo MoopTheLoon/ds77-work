@@ -1,6 +1,6 @@
-# DS:77 — status (25 Dec 2026, 10:40)
+# DS:77 — status (25 Dec 2026, 13:00)
 
-**Rules and decisions: `decisions/README.md` (001–078). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
+**Rules and decisions: `decisions/README.md` (001–079). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
 ## ▶ Now
 - **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, one heading scale everywhere (32 to 14, corrected 23 Dec), `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
@@ -22,8 +22,11 @@
 - Avatar Group Small, 20 px to click (AA asks 24): parked, keep as is.
 - **Outline (076) and Markdown Reader (077) built** in Figma, test page, contracts. `ds77` #104 merged.
 - **Fixed 25 Dec, test page only:** in Markdown, a quote had no space above it, and table rows with two lines were too tight (now 8 above and below; one-line rows stay 40).
-- **Chip Row, Media Item, Logo Strip, Image Fit (078) built** in Figma, test page, contracts. `ds77` PR open. Never use a container query on the test page: it freezes.
-- **Next:** the other real-screen parts (R4, R5, R6, R7, R9, R10).
+- **Chip Row, Media Item, Logo Strip, Image Fit (078) built** in Figma, test page, contracts. `ds77` #105 merged. Never use a container query on the test page: it freezes.
+- **Last real-screen parts (079) built** in Figma, test page, contracts. `ds77` PR #106 open. On the test page they wait in "To validate".
+- **Test page (25 Dec):** clicks took 1.3 s because of grids inside grids; now plain stacking, 2 ms. Never put the component list back in a grid. **"To validate" is always the first group:** new things go there, and move to their place after his yes. Flick, Ritual and moop.studio updated.
+- **Sanofi files read** (Table, Pagination, AI): `research/sanofi-update-25dec.md`.
+- **Next:** floating button, then Pagination and Table, then Power Search.
 
 ## How we work
 - **One conversation for components** (Augustin, 22 Dec), one subject at a time, simple words.
@@ -36,7 +39,7 @@
 ## Figma files
 - **Foundations** `QdODH7YcuqpaMDzEDl7W7c` · **Components** `ty3Fwi2hB6jFyPx0oZDhOK` · **Work** `Owp6O1xEygX6h6znxjHyvX` (✅ pages before separator `110:27019`, ⏳ after) · Material 3 kit (reference) `j2f4Z1QuFdlI4ITavjjTjr`.
 - **Release notes:** Components `2:126` (one note, stops at 19 Dec), Foundations `3:1601` (v0.4 `195:2`).
-- **Ids (25 Dec):** Chip Row `604:369` (Chip page) · Media Item page `606:2`, set `606:116` · Logo Strip page `606:236`, set `606:428`, Logo `606:256` · Outline page `598:2`: Item `598:67`, Outline `598:68`, Mark `598:94`, Marks `598:135`, Bar `598:164` · Markdown Reader page `599:68`, set `599:399`.
+- **Ids (25 Dec):** Image Group Item `610:3678`, Image Group `610:3742` (Image page) · Progress Circle / Steps `610:713` · Labelled Icon Button `610:3624` (Icon Button page) · Chip Row `604:369` (Chip page) · Media Item page `606:2`, set `606:116` · Logo Strip page `606:236`, set `606:428`, Logo `606:256` · Outline page `598:2`: Item `598:67`, Outline `598:68`, Mark `598:94`, Marks `598:135`, Bar `598:164` · Markdown Reader page `599:68`, set `599:399`.
 - **Ids (24 Dec):** Swipe Actions page `594:118`, set `594:455`, Swipe Action `594:187` · Section Header page `591:2`, set `591:270` · Article Row page `586:2`, set `586:1420`, Source Icon `586:15` · Command Palette page `573:2`, set `575:529`, Command Item `573:114`, Command Heading `573:3` · Carousel page `566:2`, set `566:713` · Lightbox page `567:2`, set `567:124`, Lightbox Thumbnail `567:32`.
 - **Ids (23 Dec):** Hover Card page `560:2`, set `560:49` · File Upload page `554:866`: File Upload `555:468`, Drop Area `555:210`, File Item `554:1053`, File Icon `554:879`, File Thumbnail `554:885`.
 - **Ids (22 Dec):** Rich Text View set `541:23374` · Blockquote `528:880` · Page Header `469:2899` · Code page `473:7` (Inline Code `509:16`, Code Block `473:2921`) · Citation `509:89` · Rich Text Editor `498:568`, Comment Box `498:694` · Chip `316:422` · Combobox `475:3603` · Menu Footer `528:3985` · Calendar Day `476:2981`, Calendar `476:2982`, Date Picker `477:3161`.
