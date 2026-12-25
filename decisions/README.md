@@ -89,6 +89,7 @@
 | 077 | **Markdown Reader:** one component, Wide shows everything, Narrow keeps Copy and More | 25 Dec 2026 | `077-markdown-reader.md` |
 | 078 | **Chip Row, Media Item, Logo Strip, Image Fit:** fade when chips scroll; picture and text without a box; logos Row or Moving; pictures shown whole | 25 Dec 2026 | `078-chip-row-media-item-logo-strip.md` |
 | 079 | **Last real-screen parts:** Image Group; ring in parts and value inside; label below an icon button; rules for done, late, two icons; **rule, then option, then component** | 25 Dec 2026 | `079-last-real-screen-parts.md` |
+| 080 | **Banner:** Page only at the top of the window, else Inline · **Tab that opens a menu:** shows the open page, never a category · **Bottom Bar:** 2 to 4 pages | 25 Dec 2026 | `080-banner-place-menu-tab-bottom-bar.md` |
 | — | Tooltip + Rich Tooltip (Work ✅ 050): inverse / raised, no arrow, one Link at most; **Tooltip padding 8 all round (18 Dec, 32 tall). 19 Dec: 4 from the trigger, above → below → shifted 8 from the screen edge, never cut (top layer); touch: long press in native apps, none on the web (Rich Tooltip opens on tap)**. Rules in the repo contracts `components/tooltip/`, `components/rich-tooltip/` | 15 Dec 2026 | Work 050 + contracts |
 | — | Palette rules R1–R12, data viz D1–D6 (v5) | 5 Dec 2026 | `../specs/colour-palette.md` |
 
@@ -236,7 +237,7 @@ Test frames (options drawn before deciding): Figma "DS:77 Work", one page per de
 - Layers: base 0 · sticky 100 · dropdown 200 · scrim 300 · modal 400 · toast 500 · tooltip 600. **Tooltips live in the top layer (popover / portal), never inside a parent that clips (19 Dec).**
 - Docs: free stack (Figma plugin → DTCG JSON → Style Dictionary → Storybook docs site); written in the repo first.
 
-### Components (012–079)
+### Components (012–080)
 - **Primitives category (10 Dec):** last category `↪ Primitives`, one documentation page per recipe, named after the family ("Buttons", "Fields", title the same, no "recipe" word): what it looks like (real instances), anatomy, tables, rules; frames only, never components.
 - Components file: Cover, Release Notes, `---`, then **categories** (empty page `↪ Category` followed by its component pages in alphabetical order, `---` between categories: Actions · Inputs and Selection · Feedback and Status · Navigation · Containers and Overlays · Data and Identity · Shared), one page per component; each page = component set(s) + Examples frame (Light and Dark), stacked top to bottom, 128 apart.
 - **One component set per emphasis** when a component has emphases (`Button / Solid`, `Icon Button / Outline`…). Same property order across components. (Exception by meaning: Banner's `Emphasis` is a variant, because Bold exists only for Page.)
