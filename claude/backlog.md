@@ -123,7 +123,7 @@ Parked on purpose. Options in Work before any change.
 | 5 | **Menu shortcuts** | ✖ no tabular figures (20 Dec). |
 | 6 | **Filled fields** | grey fill, no border, border on focus; pill search. (Look again with the inputs model.) |
 | 7 | **Chips like Material** | regular weight, rounded rectangle, selected = tint without border. |
-| 8 | **Buttons with a shadow, floating button** | ✅ built 25 Dec (081). Open: tokens for 56 and 96 (also Bottom Bar Action). |
+| 8 | **Buttons with a shadow, floating button** | ✅ built 25 Dec, its own component (081, 082). |
 | 9 | **Menu items with more padding** | icon → label ~12. Test against Select alignment. |
 | 12 | **Input with a solid button inside** | round brand button in a pill search. (With the inputs model.) |
 | 14 | **App components (Flick-style)** | Page Header, Top Bar, Section Header, Article Row. With Layouts / List. Page Header + Top Bar decided (094). 21 Dec: Flick and Ritual rebuilt on the test pages (real screens above). |

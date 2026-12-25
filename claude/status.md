@@ -1,6 +1,6 @@
-# DS:77 — status (25 Dec 2026, 18:55)
+# DS:77 — status (25 Dec 2026, 20:15)
 
-**Rules and decisions: `decisions/README.md` (001–081). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
+**Rules and decisions: `decisions/README.md` (001–082). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
 ## ▶ Now
 - **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, one heading scale everywhere (32 to 14, corrected 23 Dec), `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
@@ -30,10 +30,10 @@
 - **Rules (080):** Banner place, tab that opens a menu (two behaviours), Bottom Bar 2 to 4. `ds77` PR #107 merged.
 - Flick and Ritual use the real Bottom Bar (25 Dec). Never draw a look-alike in the app screens.
 - **Floating button (081) built** in Figma, test page (also live on the Blog article page), contracts. `ds77` PR #107 merged.
-- **Augustin's Figma comments (25 Dec, 14 of them).** Done: focus corners (Nav Item, List Item, Table Header Cell), Page Header height, no "Material" in examples, 32 around every set and one column per state, Timestamp, Table Message Row on Empty State + new Table Loading Row `622:30938`. Then his answers (19:15): Swipe Actions grey, error message under the Rich Text Editor, Primitives pages removed: done, `ds77` PR open. Waiting: Floating Button as its own component · **control scale reviewed** (his wish: 56 and 96 inside the existing scale; proposed xs 24 · sm 32 · md 40 · lg 48 · xl 56 · 2xl 64 · 3xl 80 · 4xl 96) · what to take for Table and Pagination (he wants a few more things; full list given). His comments are not resolved: he does it.
-- **Pagination and Table (Augustin: only what is relevant):** list of every difference with the Sanofi files given on 25 Dec, he picks.
+- **Augustin's Figma comments (25 Dec, 14 of them).** Done: focus corners (Nav Item, List Item, Table Header Cell), Page Header height, no "Material" in examples, 32 around every set and one column per state, Timestamp, Table Message Row on Empty State + new Table Loading Row `622:30938`. Then his answers (19:15): Swipe Actions grey, error message under the Rich Text Editor, Primitives pages removed: done, `ds77` PR open. Then (19:46): **control heights (082)** done in Foundations, **v0.7 waits for him to publish**; **Floating Button** `618:4273` is its own page `625:756`, and the Bottom Bar uses it. His comments are not resolved: he does it.
+- **Pagination and Table:** he said "try what you suggested". Working table and pagination on the test page, To validate. Nothing in Figma yet.
 - **Parked:** cards on the grey frame in dark (elevation, with Work 096 / 097).
-- **Next:** his answers above, then AI.
+- **Next:** after he publishes Foundations v0.7, bind the Floating Button heights in Components (xl key `9518c63e29d2da799563b826c96ba8608fabbc05`, 4xl key `2688adb012bd223703dcf3dd92313e3aa07188b9`; Medium 80 is already bound). Table and Pagination: his yes, then Figma. Then AI.
 
 ## How we work
 - **One conversation for components** (Augustin, 22 Dec), one subject at a time, simple words.
@@ -46,7 +46,7 @@
 ## Figma files
 - **Foundations** `QdODH7YcuqpaMDzEDl7W7c` · **Components** `ty3Fwi2hB6jFyPx0oZDhOK` · **Work** `Owp6O1xEygX6h6znxjHyvX` (✅ pages before separator `110:27019`, ⏳ after) · Material 3 kit (reference) `j2f4Z1QuFdlI4ITavjjTjr`.
 - **Release notes:** Components `2:126` (one note, stops at 19 Dec), Foundations `3:1601` (v0.4 `195:2`).
-- **Ids (25 Dec):** Button / Floating `618:4273` (examples `618:4274`, `618:4308`), Icon Button / Floating `618:3247` · Image Group Item `610:3678`, Image Group `610:3742` (Image page) · Progress Circle / Steps `610:713` · Labelled Icon Button `610:3624` (Icon Button page) · Chip Row `604:369` (Chip page) · Media Item page `606:2`, set `606:116` · Logo Strip page `606:236`, set `606:428`, Logo `606:256` · Outline page `598:2`: Item `598:67`, Outline `598:68`, Mark `598:94`, Marks `598:135`, Bar `598:164` · Markdown Reader page `599:68`, set `599:399`.
+- **Ids (25 Dec):** Floating Button page `625:756`, set `618:4273` · Image Group Item `610:3678`, Image Group `610:3742` (Image page) · Progress Circle / Steps `610:713` · Labelled Icon Button `610:3624` (Icon Button page) · Chip Row `604:369` (Chip page) · Media Item page `606:2`, set `606:116` · Logo Strip page `606:236`, set `606:428`, Logo `606:256` · Outline page `598:2`: Item `598:67`, Outline `598:68`, Mark `598:94`, Marks `598:135`, Bar `598:164` · Markdown Reader page `599:68`, set `599:399`.
 - **Ids (24 Dec):** Swipe Actions page `594:118`, set `594:455`, Swipe Action `594:187` · Section Header page `591:2`, set `591:270` · Article Row page `586:2`, set `586:1420`, Source Icon `586:15` · Command Palette page `573:2`, set `575:529`, Command Item `573:114`, Command Heading `573:3` · Carousel page `566:2`, set `566:713` · Lightbox page `567:2`, set `567:124`, Lightbox Thumbnail `567:32`.
 - **Ids (23 Dec):** Hover Card page `560:2`, set `560:49` · File Upload page `554:866`: File Upload `555:468`, Drop Area `555:210`, File Item `554:1053`, File Icon `554:879`, File Thumbnail `554:885`.
 - **Ids (22 Dec):** Rich Text View set `541:23374` · Blockquote `528:880` · Page Header `469:2899` · Code page `473:7` (Inline Code `509:16`, Code Block `473:2921`) · Citation `509:89` · Rich Text Editor `498:568`, Comment Box `498:694` · Chip `316:422` · Combobox `475:3603` · Menu Footer `528:3985` · Calendar Day `476:2981`, Calendar `476:2982`, Date Picker `477:3161`.
