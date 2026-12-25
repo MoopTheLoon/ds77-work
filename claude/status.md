@@ -22,7 +22,8 @@
 - Avatar Group Small, 20 px to click (AA asks 24): parked, keep as is.
 - **Outline (076) and Markdown Reader (077) built** in Figma, test page, contracts. `ds77` #104 merged.
 - **Fixed 25 Dec, test page only:** in Markdown, a quote had no space above it, and table rows with two lines were too tight (now 8 above and below; one-line rows stay 40). **To add to the Rich Text View contract with the next `ds77` PR.**
-- **Next:** real-screen parts (R4–R15).
+- **Now (25 Dec):** options on the test page for Chip Row (R12), Project Card and Logo Strip (R13), Image ratios (R15): waiting for his picks. Never use a container query on the test page: it freezes.
+- **Next:** the other real-screen parts (R4, R5, R6, R7, R9, R10).
 
 ## How we work
 - **One conversation for components** (Augustin, 22 Dec), one subject at a time, simple words.
