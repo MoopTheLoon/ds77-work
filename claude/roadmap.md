@@ -16,9 +16,9 @@
 7. ~~Real screens (R4 to R15)~~ ✅ built 25 Dec (078, 079)
 8. ~~Test pages: old ones on the newer components, five new ones, Flick, Ritual, moop.studio~~ ✅ 25 Dec. Keep them up to date with each new component.
 9. ~~Floating button~~ ✅ built 25 Dec (081)
-10. **← next** Pagination and Table: what to take from the new Sanofi files (`research/sanofi-update-25dec.md`)
+10. ~~Pagination and Table~~ ✅ built 25 Dec (083)
 
-**Then AI (section 2), moved up by Augustin on 25 Dec. After AI:**
+**← next: AI (section 2), moved up by Augustin on 25 Dec. After AI:**
 
 11. Power Search
 12. Shape loader · shape change on selection · Skeleton shimmer
