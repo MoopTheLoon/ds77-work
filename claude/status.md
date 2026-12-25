@@ -20,7 +20,8 @@
 - **Section Header (074) built** in Figma, test page, contract; Carousel uses it. `ds77` #102 merged.
 - **Swipe Actions (075) built** in Figma, test page, contracts; avatar tooltip rule. `ds77` #103 merged.
 - Avatar Group Small, 20 px to click (AA asks 24): parked, keep as is.
-- **Outline (076) and Markdown Reader (077) built** in Figma, test page, contracts. `ds77` PR open.
+- **Outline (076) and Markdown Reader (077) built** in Figma, test page, contracts. `ds77` #104 merged.
+- **Fixed 25 Dec, test page only:** in Markdown, a quote had no space above it, and table rows with two lines were too tight (now 8 above and below; one-line rows stay 40). **To add to the Rich Text View contract with the next `ds77` PR.**
 - **Next:** real-screen parts (R4–R15).
 
 ## How we work
