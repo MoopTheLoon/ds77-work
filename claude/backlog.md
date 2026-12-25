@@ -66,13 +66,13 @@ Test: moop.studio, Flick (Inbox, Flick view), Ritual (Habits, One habit) rebuilt
 | R1 | **Eyebrow / overline style** | ✅ 064 | `label/sm`, `text/subtle`, sentence case. |
 | R2 | **Emphasis in a headline** | ✅ 064 | One word or short phrase, `text/brand/default`. |
 | R3 | **Tinted section surface** | Essential 7 (foundation, Augustin) | Full-width band lighter than `background/brand/default` (10): the site's lavender is ~5 (`brand/subtle`?). |
-| R4 | **Progress Ring with a value inside** | Next (036 amendment) | The test page wrote "1/4" in 10 px: **breaks the 12 px minimum (006)**. Bigger ring at Small, or value outside. |
-| R5 | **Completion control** | Next | Habit done / not done: round check that turns brand. Or a rule: use Checkbox Large / Icon Toggle Button (014 is Neutral only). |
-| R6 | **Labelled Icon Button** | Next | Icon + label under it (Flick's Keep / More). Same family as the Rail item (092). |
-| R7 | **Image stack** | Next | Overlapping thumbnails with a cut (Flick bundle). Like Avatar Group, for pictures. |
+| R4 | **Progress Ring with a value inside** | ✅ 079, Progress Circle: inside from 48, parts | The test page wrote "1/4" in 10 px: **breaks the 12 px minimum (006)**. Bigger ring at Small, or value outside. |
+| R5 | **Completion control** | ✅ 079, rule: Icon Toggle Button Solid Round | Habit done / not done: round check that turns brand. Or a rule: use Checkbox Large / Icon Toggle Button (014 is Neutral only). |
+| R6 | **Labelled Icon Button** | ✅ 079, option: label below | Icon + label under it (Flick's Keep / More). Same family as the Rail item (092). |
+| R7 | **Image stack** | ✅ 079, Image Group | Overlapping thumbnails with a cut (Flick bundle). Like Avatar Group, for pictures. |
 | R8 | **Source icon / favicon** | ✅ 073 | Source Icon, with Article Row. |
-| R9 | **Overdue / late text rule** | Next | "Was due 9 days ago" in danger text: rule for late states in lists. |
-| R10 | **Button with icons at both ends, external-link icon** | Next (012 note) | "Book a 30-min call" + `arrow_outward`. |
+| R9 | **Overdue / late text rule** | ✅ 079, rule | "Was due 9 days ago" in danger text: rule for late states in lists. |
+| R10 | **Button with icons at both ends, external-link icon** | ✅ 079, rule | "Book a 30-min call" + `arrow_outward`. |
 | R11 | **Buttons on a tinted band** | Next | Outline is see-through on a tint and looks weak; the page added a raised fill. Rule: which emphasis on bands. |
 | R12 | **Scrolling chip row** | ✅ 078, Done, Chip Row | Filter chips in one scrolling row with an edge fade (phones). |
 | R13 | **Logo strip · media item / project card** | ✅ 078, Done, Media Item and Logo Strip | moop.studio clients row; project grid without a card shell. |
@@ -123,7 +123,7 @@ Parked on purpose. Options in Work before any change.
 | 5 | **Menu shortcuts** | ✖ no tabular figures (20 Dec). |
 | 6 | **Filled fields** | grey fill, no border, border on focus; pill search. (Look again with the inputs model.) |
 | 7 | **Chips like Material** | regular weight, rounded rectangle, selected = tint without border. |
-| 8 | **Buttons with a shadow** | a fifth emphasis "Elevated". Check dark mode. |
+| 8 | **Buttons with a shadow, floating button** ← next (079) | a fifth emphasis "Elevated". Check dark mode. |
 | 9 | **Menu items with more padding** | icon → label ~12. Test against Select alignment. |
 | 12 | **Input with a solid button inside** | round brand button in a pill search. (With the inputs model.) |
 | 14 | **App components (Flick-style)** | Page Header, Top Bar, Section Header, Article Row. With Layouts / List. Page Header + Top Bar decided (094). 21 Dec: Flick and Ritual rebuilt on the test pages (real screens above). |
@@ -133,7 +133,7 @@ Parked on purpose. Options in Work before any change.
 |---|---|
 | **Link titles to their text style by hand** | Page Header 1, Rich Text View 9, Stat 3, plus Drop Area Expressive 3 (066) and Section Header 6 (074): GT Flexa can't be loaded by the plugin (064). Same look, no rush. |
 | **Components release note** | one note, stops at 19 Dec: add 20–22 Dec before the first publish. |
-| **AI components** (Augustin, 21 Dec 04:39) | after the smaller components; he updates the Sanofi files first (23 Dec). Simple, following his Sanofi work. Research in Work from the Sanofi page (AI [Sanofi]) + other sources; rows in the roadmap sheet. **Prompt Input** = CB2 (063). Not started. |
+| **AI components** (Augustin, 21 Dec 04:39) | after the smaller components; Sanofi files updated and read 25 Dec. Simple, following his Sanofi work. Research in Work from the Sanofi page (AI [Sanofi]) + other sources; rows in the roadmap sheet. **Prompt Input** = CB2 (063). Not started. |
 | **Rich Text View in code** | designed, not coded yet: takes Markdown, shows it with our components. Useful for AI messages. |
 | **Avatar Group Small: 20 px to click** (Augustin, 24 Dec: keep as is) | parked. The overlap leaves 20 px of each avatar to click; AA asks 24. Idea: pictures that touch instead of covering each other, at that size only. |
 | **Carousel position line** (Augustin, 24 Dec) | parked. Our track below the row, with "1–3 of 8" and the arrows (069, option C). |

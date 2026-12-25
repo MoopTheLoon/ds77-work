@@ -13,13 +13,17 @@
 4. ~~Command Palette~~ ✅ built 24 Dec (071)
 5. ~~Article Row~~ ✅ built 24 Dec (073) · ~~Section Header~~ ✅ built 24 Dec (074) · ~~swipe actions~~ ✅ built 24 Dec (075)
 6. ~~Outline · Markdown Reader~~ ✅ built 25 Dec (076, 077)
-7. **← next** Real screens: ring with a value (R4), completion control (R5), Icon Button with a label (R6), image stack (R7), late text rule (R9), Button with icons at both ends (R10). ~~Chip Row (R12), Media Item and Logo Strip (R13), image ratios (R15)~~ ✅ built 25 Dec (078)
-8. Power Search
-9. Shape loader · shape change on selection · Skeleton shimmer
-10. Rich Text View in code: with the AI components or with code, whichever comes first
+7. ~~Real screens (R4 to R15)~~ ✅ built 25 Dec (078, 079)
+8. **← next** Floating button: an option on Button and Icon Button, with "Buttons with a shadow" (079)
+9. Pagination and Table: what to take from the new Sanofi files (`research/sanofi-update-25dec.md`)
+10. Power Search
+11. Shape loader · shape change on selection · Skeleton shimmer
+12. Rich Text View in code: with the AI components or with code, whichever comes first
+
+**All along, second priority (Augustin, 25 Dec):** test page examples. Update the old ones, add new ones, keep Flick, Ritual and moop.studio up to date.
 
 ## 2. AI components
-- **Simple, and following what Augustin did for Sanofi** (structure and behaviour), drawn with DS:77. He is updating the files first (Reasoning, Chain of Thought, Task List, Sources…). **Read the updated files before starting.**
+- **Simple, and following what Augustin did for Sanofi** (structure and behaviour), drawn with DS:77. **Files updated 25 Dec, read:** `research/sanofi-update-25dec.md`. Ready to start.
 - Rows "AI · …" in the sheet, then Chat, built from them. Prompt Input = CB2 (063). Also: AI insight line (Flick), AI loading signature.
 
 ## 3. Decisions waiting
@@ -55,4 +59,4 @@ Steps: naming options on a Work page (Augustin decides, e.g. `showIcon` vs "icon
 **6b. Motion review.** List everything that moves (menus, dialogs, sheets, tooltips, accordions, toasts, progress, hover), check it against the 010 tokens and reduced motion, and use the transitions.dev skills (Polish, Design system; github.com/Jakubantalik/transitions.dev) as a reviewer. Our tokens stay the source (their example `duration-fast` 250 ms ≠ our `sm` 150); any token change goes to Augustin first (foundations).
 
 ## Done
-Foundations v0.5, about 80 components in Figma with their contracts, text components in code (064), Tag Mono (065), File Upload (066), Hover Card (067), see-through grey (068), Carousel (069), Lightbox (070), Command Palette (071), hover on pictures (072), Article Row + Source Icon (073), Section Header (074), brief template for new chats and hand-overs (`templates/brief.md`, 23 Dec, PR #94).
+Foundations v0.5, about 80 components in Figma with their contracts, text components in code (064), Tag Mono (065), File Upload (066), Hover Card (067), see-through grey (068), Carousel (069), Lightbox (070), Command Palette (071), hover on pictures (072), Article Row + Source Icon (073), Section Header (074), Swipe Actions (075), Outline (076), Markdown Reader (077), Chip Row, Media Item, Logo Strip (078), Image Group and ring options (079), brief template for new chats and hand-overs (`templates/brief.md`, 23 Dec, PR #94).

@@ -1,4 +1,4 @@
-# DS:77 — components status (24 Dec 2026)
+# DS:77 — components status (25 Dec 2026)
 
 **The live list is the roadmap sheet** (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb): one row per component, with its decision and notes. This page is the short version, updated in the same session. Order of work: `roadmap.md`. Kept for later: `backlog.md`.
 
@@ -14,25 +14,26 @@
 | **Feedback and status** | Badge · Status Dot · Banner · Toast · Empty State · Tooltip · Rich Tooltip · Spinner · Skeleton · Progress Bar · Progress Circle · Meter |
 | **Navigation** | Tabs · Breadcrumbs · Pagination · Stepper · Nav Item · Side Navigation · Rail · Bottom Bar · Page Header · Top Bar |
 | **Containers and overlays** | Card · Divider · Accordion · Panel Header · Dialog · Side Panel · Bottom Sheet · Popover · Docked Panel · Resize Handle · Hover Card (067) · **Carousel (069) · Lightbox (070) · Command Palette (071) · Section Header (074), 24 Dec** |
-| **Data and identity** | Avatar (+ Item, Group) · Icon · Icon Tile · Image · Tag (**Mono option, 065**) · Status Tag · List (+ Item, Heading) · **Article Row, Source Icon (073) · Swipe Actions (075), 24 Dec** · **Media Item · Logo Strip (078), 25 Dec** · Table / Data Table |
+| **Data and identity** | Avatar (+ Item, Group) · Icon · Icon Tile · Image · Tag (**Mono option, 065**) · Status Tag · List (+ Item, Heading) · **Article Row, Source Icon (073) · Swipe Actions (075), 24 Dec** · **Media Item · Logo Strip (078) · Image Group (079), 25 Dec** · Table / Data Table |
 | **Content** | Inline Code (code) · Code Block · Citation · Blockquote (code) · Metadata List · Stat · Timestamp · Rich Text View · **Outline (076) · Markdown Reader (077), 25 Dec** · Rich Text Editor · Comment Box |
 | **Code only** | Text · Heading · Section · Text List · Visually Hidden · Keyboard Key |
 
 ## To do, in order
 | # | What | Status |
 |---|---|---|
-| 4 | Real-screen parts R4–R15 | ⬜ next, list in `backlog.md` |
+| 4 | Floating button (option on Button and Icon Button) | ⬜ next |
+| 4b | Pagination and Table, from the new Sanofi files | ⬜ |
 | 5 | Power Search | ⬜ |
 | 6 | Shape loader · shape change on selection · Skeleton shimmer | ⬜ |
-| 7 | AI components, then Chat | ⬜ waits for Augustin's Sanofi files |
+| 7 | AI components, then Chat | ⬜ ready: Sanofi files read 25 Dec |
 | 8 | Layouts: Stack, Grid, Container, App Shell, Overlay 🟡, Scrollable Area, Navigation tabs, site header and footer | ⬜ second last |
 | 9 | Code | ⬜ last |
 
 ## Parked points on built components
-- Icon Button: icon size (Work 100). Button: elevated look, icons at both ends (R10). Button Group vs Segmented Control.
+- Icon Button: icon size (Work 100). Button: elevated look (with the floating button). Button Group vs Segmented Control.
 - Files as cards (066). Small file row: with AI.
 - Calendar: quick jump to a month or year, native picker on phones. Tables 16. Italic.
-- Progress Circle with a value inside (R4). Avatar: colour from the name.
+- Avatar: colour from the name.
 
 ## Foundations
 Color · Base · Breakpoint · Density · Tone · Surface · Type: ✅, v0.5 published 24 Dec (see-through grey, 068). ⏸ tinted band for page sections (R3).
