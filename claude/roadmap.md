@@ -25,7 +25,7 @@
 13. Rich Text View in code: with the AI components or with code, whichever comes first
 
 ## 2. AI components
-- **Simple, and following what Augustin did for Sanofi** (structure and behaviour), drawn with DS:77. **Files updated 25 Dec, read:** `research/sanofi-update-25dec.md`. Ready to start.
+- **Simple, and following what Augustin did for Sanofi** (structure and behaviour), drawn with DS:77. **Files updated 25 Dec, read:** `research/sanofi-update-25dec.md`. **Three groups: ~~1 conversation~~ ✅ 084 · ← next 2 reasoning and sources · 3 cards.**
 - Rows "AI · …" in the sheet, then Chat, built from them. Prompt Input = CB2 (063). Also: AI insight line (Flick), AI loading signature.
 
 ## 3. Decisions waiting

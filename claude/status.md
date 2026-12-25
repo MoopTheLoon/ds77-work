@@ -1,6 +1,6 @@
 # DS:77 — status (25 Dec 2026, 20:15)
 
-**Rules and decisions: `decisions/README.md` (001–083). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
+**Rules and decisions: `decisions/README.md` (001–084). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
 ## ▶ Now
 - **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, one heading scale everywhere (32 to 14, corrected 23 Dec), `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
@@ -33,7 +33,9 @@
 - **Augustin's Figma comments (25 Dec, 14 of them).** Done: focus corners (Nav Item, List Item, Table Header Cell), Page Header height, no "Material" in examples, 32 around every set and one column per state, Timestamp, Table Message Row on Empty State + new Table Loading Row `622:30938`. Then his answers (19:15): Swipe Actions grey, error message under the Rich Text Editor, Primitives pages removed: done, `ds77` PR open. Then (19:46): **control heights (082)** done in Foundations, v0.7 published, `ds77` #109 merged, Floating Button heights bound; **Floating Button** `618:4273` is its own page `625:756`, and the Bottom Bar uses it. His comments are not resolved: he does it.
 - **Pagination and Table (083) built** in Figma (pages `414:738`, `478:2898`), test page (in their place; To validate is empty), 8 contracts. `ds77` PR #110 merged.
 - **Parked:** cards on the grey frame in dark (elevation, with Work 096 / 097).
-- **AI, round 1 (25 Dec, 22:34), to validate on the test page, nothing in Figma:** the Conversation group. Live demo with prepared answers; Prompt Input (CB2: 12, radius 16; two lines / one line 56), User Message, AI Message (Thinking, Stopped, Waiting, Error), small file row 48, suggestions = Button Outline Round, back to latest = Button with a shadow. Asked: 1 prompt layouts (advice: keep both) · 2 name and time (advice: hidden by default, option) · 3 user message grey or outlined (advice: grey). **Then** group 2 Trust and reasoning, group 3 Cards. He still has to accept the Foundations update inside the Components file.
+- **AI, the conversation (084) built** in Figma (category AI, pages `638:1422` to `638:1426`), test page (group AI), 4 contracts. `ds77` PR open, branch `ai-conversation`, waits for his merge.
+- **Panel Header:** same padding on every side, done on both, same PR. **Asked (test page, To validate):** should the content of Dialog, Side Panel, Bottom Sheet and Popover follow, 24 → 16 and 16 → 12? (advice: yes)
+- **Next:** AI group 2, reasoning and sources: Reasoning Status, Activity, Chain of Thought, Task List, Sources, Source Card, Context Meter, Feedback. Options on the test page first. He still has to accept the Foundations update inside the Components file.
 
 ## How we work
 - **One conversation for components** (Augustin, 22 Dec), one subject at a time, simple words.

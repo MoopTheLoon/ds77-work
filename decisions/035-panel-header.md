@@ -2,6 +2,8 @@
 
 **Approved:** 17 Dec 2026 by Augustin (Work ✅ 066: "ok for panel", "desc should be optional", "looks good otherwise"). **Built 17 Dec** (Components › Containers and Overlays › Panel Header), contract `components/panel-header/`.
 
+**Amended 25 Dec 2026 (Augustin):** same padding on every side: 16 in Medium (left was 24), 12 in Small (left was 16). Open: does the content of Dialog, Side Panel, Bottom Sheet and Popover follow (16 / 12), so it lines up with the title? Shown on the test page.
+
 ## What
 - **One header for every panel:** Dialog, Side Panel / Drawer, Bottom Sheet (later Popover with a title). Card does not use it (free content, 033). Name: **Panel Header** (no clash with Page Header, the top of a page).
 - **Parts:** Back (Icon Button, `Show Back`) · Leading visual (Icon Tile or Avatar, `Leading` slot + `Show Leading`) · **Title** (always) · Description (`Show Description`, **off by default**) · End slot (Icon Buttons for actions, `Show End`) · Close (Icon Button, `Show Close`, on by default, always last) · `Show Divider`.
