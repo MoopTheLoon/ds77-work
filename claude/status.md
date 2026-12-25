@@ -1,6 +1,6 @@
-# DS:77 — status (24 Dec 2026, 16:30)
+# DS:77 — status (25 Dec 2026, 01:10)
 
-**Rules and decisions: `decisions/README.md` (001–075). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
+**Rules and decisions: `decisions/README.md` (001–077). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
 ## ▶ Now
 - **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, one heading scale everywhere (32 to 14, corrected 23 Dec), `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
@@ -20,7 +20,8 @@
 - **Section Header (074) built** in Figma, test page, contract; Carousel uses it. `ds77` #102 merged.
 - **Swipe Actions (075) built** in Figma, test page, contracts; avatar tooltip rule. `ds77` #103 merged.
 - Avatar Group Small, 20 px to click (AA asks 24): parked, keep as is.
-- **Now:** Outline and Markdown Reader: options on the test page, waiting for his picks.
+- **Outline (076) and Markdown Reader (077) built** in Figma, test page, contracts. `ds77` PR open.
+- **Next:** real-screen parts (R4–R15).
 
 ## How we work
 - **One conversation for components** (Augustin, 22 Dec), one subject at a time, simple words.
@@ -33,6 +34,7 @@
 ## Figma files
 - **Foundations** `QdODH7YcuqpaMDzEDl7W7c` · **Components** `ty3Fwi2hB6jFyPx0oZDhOK` · **Work** `Owp6O1xEygX6h6znxjHyvX` (✅ pages before separator `110:27019`, ⏳ after) · Material 3 kit (reference) `j2f4Z1QuFdlI4ITavjjTjr`.
 - **Release notes:** Components `2:126` (one note, stops at 19 Dec), Foundations `3:1601` (v0.4 `195:2`).
+- **Ids (25 Dec):** Outline page `598:2`: Item `598:67`, Outline `598:68`, Mark `598:94`, Marks `598:135`, Bar `598:164` · Markdown Reader page `599:68`, set `599:399`.
 - **Ids (24 Dec):** Swipe Actions page `594:118`, set `594:455`, Swipe Action `594:187` · Section Header page `591:2`, set `591:270` · Article Row page `586:2`, set `586:1420`, Source Icon `586:15` · Command Palette page `573:2`, set `575:529`, Command Item `573:114`, Command Heading `573:3` · Carousel page `566:2`, set `566:713` · Lightbox page `567:2`, set `567:124`, Lightbox Thumbnail `567:32`.
 - **Ids (23 Dec):** Hover Card page `560:2`, set `560:49` · File Upload page `554:866`: File Upload `555:468`, Drop Area `555:210`, File Item `554:1053`, File Icon `554:879`, File Thumbnail `554:885`.
 - **Ids (22 Dec):** Rich Text View set `541:23374` · Blockquote `528:880` · Page Header `469:2899` · Code page `473:7` (Inline Code `509:16`, Code Block `473:2921`) · Citation `509:89` · Rich Text Editor `498:568`, Comment Box `498:694` · Chip `316:422` · Combobox `475:3603` · Menu Footer `528:3985` · Calendar Day `476:2981`, Calendar `476:2982`, Date Picker `477:3161`.

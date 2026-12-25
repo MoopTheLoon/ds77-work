@@ -15,14 +15,13 @@
 | **Navigation** | Tabs · Breadcrumbs · Pagination · Stepper · Nav Item · Side Navigation · Rail · Bottom Bar · Page Header · Top Bar |
 | **Containers and overlays** | Card · Divider · Accordion · Panel Header · Dialog · Side Panel · Bottom Sheet · Popover · Docked Panel · Resize Handle · Hover Card (067) · **Carousel (069) · Lightbox (070) · Command Palette (071) · Section Header (074), 24 Dec** |
 | **Data and identity** | Avatar (+ Item, Group) · Icon · Icon Tile · Image · Tag (**Mono option, 065**) · Status Tag · List (+ Item, Heading) · **Article Row, Source Icon (073) · Swipe Actions (075), 24 Dec** · Table / Data Table |
-| **Content** | Inline Code (code) · Code Block · Citation · Blockquote (code) · Metadata List · Stat · Timestamp · Rich Text View · Rich Text Editor · Comment Box |
+| **Content** | Inline Code (code) · Code Block · Citation · Blockquote (code) · Metadata List · Stat · Timestamp · Rich Text View · **Outline (076) · Markdown Reader (077), 25 Dec** · Rich Text Editor · Comment Box |
 | **Code only** | Text · Heading · Section · Text List · Visually Hidden · Keyboard Key |
 
 ## To do, in order
 | # | What | Status |
 |---|---|---|
-| 3 | Outline · Markdown file reader | ⬜ next |
-| 4 | Real-screen parts R4–R15 | ⬜ list in `backlog.md` |
+| 4 | Real-screen parts R4–R15 | ⬜ next, list in `backlog.md` |
 | 5 | Power Search | ⬜ |
 | 6 | Shape loader · shape change on selection · Skeleton shimmer | ⬜ |
 | 7 | AI components, then Chat | ⬜ waits for Augustin's Sanofi files |
