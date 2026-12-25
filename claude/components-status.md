@@ -21,7 +21,7 @@
 ## To do, in order
 | # | What | Status |
 |---|---|---|
-| 4 | Floating button (option on Button and Icon Button) | ⬜ next |
+| 4 | Floating button (option on Button and Icon Button) | ✅ 081 |
 | 4b | Pagination and Table, from the new Sanofi files | ⬜ |
 | 5 | AI components, then Chat | ⬜ ready: Sanofi files read 25 Dec |
 | 6 | Power Search | ⬜ |
@@ -30,7 +30,7 @@
 | 9 | Code | ⬜ last |
 
 ## Parked points on built components
-- Icon Button: icon size (Work 100). Button: elevated look (with the floating button). Button Group vs Segmented Control.
+- Icon Button: icon size (Work 100). Button Group vs Segmented Control.
 - Files as cards (066). Small file row: with AI.
 - Calendar: quick jump to a month or year, native picker on phones. Tables 16. Italic.
 - Avatar: colour from the name.
