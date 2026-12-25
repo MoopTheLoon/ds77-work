@@ -2,6 +2,8 @@
 
 **Approved:** 20 Dec 2026 by Augustin (Work ✅ 080: P2, "Close can be hidden"). **Built 21 Dec** ("1. ok do it") — Components › Containers and Overlays › Popover (set `462:630`), contract `components/popover/` (PR #75).
 
+**Amended 26 Dec 2026 (087):** header 16 on every side.
+
 ## What
 - **A panel attached to a button.** Opens on click next to its trigger and can hold anything: inputs, buttons, short lists. Unlike a Rich Tooltip it takes actions; unlike a Dialog it doesn't block the page.
 - **Parts (P2):** Panel Header **Small** (title `title/md`, Close Small, `Show Close` can be hidden; 16 left, 12 right, 12 above and below) · **Content** slot (sides 16, 16 below) · **Footer** with **Actions** slot (`Show Footer`; sides 16, 16 below, right-aligned, 8 apart).

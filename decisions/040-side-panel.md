@@ -2,6 +2,8 @@
 
 **Approved:** 19 Dec 2026 by Augustin (Work ✅ 076: "P1 / S1 yes"). **Built 19 Dec** (Components › Containers and Overlays › Side Panel, set `396:148`, Scrolling False / True), contract `components/side-panel/` (PR #59).
 
+**Amended 26 Dec 2026 (087):** 24 on every side.
+
 ## What
 - **Overlay only for now:** a panel that slides in from the side above the page, with a scrim, like a dialog. A **docked panel** (a pane in the app frame that makes the page narrower, 009) is Layouts: parked until Layouts is designed. Same Panel Header and padding for both, so the overlay panel can become docked later without changes.
 - **P1 look:** full window height, flush against the edge, no radius. Surface = Overlay (030): `background/surface/overlay` + `elevation/overlay`; scrim `background/scrim` × `opacity/scrim`.

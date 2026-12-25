@@ -8,7 +8,7 @@
 - **Side Navigation:** 240, padding 8, Header / Items / Footer slots 16 apart, items 2 apart. `Placement` Frame (default) / Pane (only with panels, 009).
 - **Rail Item + Rail:** 80 wide; pill 56 × 32 behind the icon, label 12 below; Show Badge.
 - **Bottom Bar Item + Bottom Bar Action + Bottom Bar:** floating capsule (overlay surface + elevation/overlay, radius full, padding 4), max 4 items; rest = icon 24, selected = tint pill + label; one round action apart. 8 above, 24 below + safe area.
-- **Page Header:** title/lg, Actions slot, Show Breadcrumbs (H3), Show Description; 24 start, 16 other sides.
+- **Page Header:** title/lg, Actions slot, Show Breadcrumbs (H3), Show Description; 24 on every side (087, was 24 start and 16).
 - **Top Bar:** `Type` Global (H1: product, Search Input 360, End slot) / Page (phones: back, title, actions). 56 tall.
 - **Resize Handle + Docked Panel:** pane radius xl, Panel Header Medium + Content slot; width = 4 of 12 columns (lg / xl), 5 (2xl); handle 8 wide, grip 4 × 32 → 48, keyboard arrows, min 320, max half the body.
 
