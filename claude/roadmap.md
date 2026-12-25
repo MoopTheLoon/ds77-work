@@ -29,7 +29,7 @@
 - Rows "AI · …" in the sheet, then Chat, built from them. Prompt Input = CB2 (063). Also: AI insight line (Flick), AI loading signature.
 
 ## 3. Decisions waiting
-- Dark: things on the frame (Work 096; rule proposed 25 Dec: cards always sit in a pane, no colour change), edge of overlays (097)
+- Dark: things on the frame (Work 096), with **cards on the grey frame: same grey in dark; Augustin sees an elevation problem, shadow or border (25 Dec)**, edge of overlays (097)
 - Light tinted band for page sections (R3), buttons on it (R11)
 - Icon size in Icon Buttons (100) · Bold fills, warning orange (020)
 - Font (023), visual direction (026) · Button Group vs Segmented Control · Tables 14 / 16
@@ -37,7 +37,7 @@
 
 ## 4. Layouts (second last)
 - App frame, Overlay, Scrollable Area · Stack, Grid, Container
-- Navigation tabs (a tab that opens our Menu: on the test page, to validate) · where Toolbars sit · density in component sizes
+- Navigation tabs (a tab that opens our Menu ✅ 080) · where Toolbars sit · density in component sizes
 - Website: header, footer, bands, content width, section spacing
 - TV: focus and D-pad
 - **Phones (Augustin, 25 Dec):** go through every component and every test page on a phone. Seen so far: the row menu of a task goes on its own line (Project), title buttons wrap one by one (Editor, Booking), the settings at the top of the test pages take four lines, tables, two-month calendar.

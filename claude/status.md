@@ -1,6 +1,6 @@
-# DS:77 — status (25 Dec 2026, 14:30)
+# DS:77 — status (25 Dec 2026, 18:40)
 
-**Rules and decisions: `decisions/README.md` (001–079). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
+**Rules and decisions: `decisions/README.md` (001–080). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
 ## ▶ Now
 - **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, one heading scale everywhere (32 to 14, corrected 23 Dec), `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
@@ -23,12 +23,15 @@
 - **Outline (076) and Markdown Reader (077) built** in Figma, test page, contracts. `ds77` #104 merged.
 - **Fixed 25 Dec, test page only:** in Markdown, a quote had no space above it, and table rows with two lines were too tight (now 8 above and below; one-line rows stay 40).
 - **Chip Row, Media Item, Logo Strip, Image Fit (078) built** in Figma, test page, contracts. `ds77` #105 merged. Never use a container query on the test page: it freezes.
-- **Last real-screen parts (079) built** in Figma, test page, contracts. `ds77` PR #106 open. Validated by Augustin 25 Dec, moved to their place on the test page.
+- **Last real-screen parts (079) built** in Figma, test page, contracts. `ds77` PR #106 merged. Validated by Augustin 25 Dec, moved to their place on the test page.
 - **Test page (25 Dec):** clicks took 1.3 s because of grids inside grids; now plain stacking, 2 ms. Never put the component list back in a grid. **"To validate" is always the first group:** new things go there, and move to their place after his yes. Flick, Ritual and moop.studio updated.
 - **Sanofi files read** (Table, Pagination, AI): `research/sanofi-update-25dec.md`.
 - **Test pages, second round (25 Dec):** top menu = Examples · Real screens (two tabs that open our Menu) · Components · Foundations. New pages: Dashboard, People, Files, Booking, Blog article; new screens: Flick Library, Ritual New habit. Older pages use the newer parts. Live parts for pages: `window.X` (combobox, calendar, number, carousel, lightbox, hover card, file upload, editor, comment box).
-- **To validate:** which Banner to use (Billing used Page in the middle of a page, now Inline) · cards never straight on the grey frame (same grey in dark, 033 Known) · a tab that opens a menu.
-- **Next:** his OK on these three, then floating button, Pagination and Table, AI.
+- **Rules (080):** Banner place, tab that opens a menu, Bottom Bar 2 to 4. `ds77` PR open.
+- Flick and Ritual use the real Bottom Bar (25 Dec). Never draw a look-alike in the app screens.
+- **On the test page, to pick:** Floating button (colour, word, other uses). Tab with a menu: shown again with its new behaviour.
+- **Parked:** cards on the grey frame in dark (elevation, with Work 096 / 097).
+- **Next:** build the floating button after his pick, then Pagination and Table, AI.
 
 ## How we work
 - **One conversation for components** (Augustin, 22 Dec), one subject at a time, simple words.
