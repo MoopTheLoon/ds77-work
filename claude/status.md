@@ -31,9 +31,9 @@
 - Flick and Ritual use the real Bottom Bar (25 Dec). Never draw a look-alike in the app screens.
 - **Floating button (081) built** in Figma, test page (also live on the Blog article page), contracts. `ds77` PR #107 merged.
 - **Augustin's Figma comments (25 Dec, 14 of them).** Done: focus corners (Nav Item, List Item, Table Header Cell), Page Header height, no "Material" in examples, 32 around every set and one column per state, Timestamp, Table Message Row on Empty State + new Table Loading Row `622:30938`. Then his answers (19:15): Swipe Actions grey, error message under the Rich Text Editor, Primitives pages removed: done, `ds77` PR open. Then (19:46): **control heights (082)** done in Foundations, v0.7 published, `ds77` #109 merged, Floating Button heights bound; **Floating Button** `618:4273` is its own page `625:756`, and the Bottom Bar uses it. His comments are not resolved: he does it.
-- **Pagination and Table (083) built** in Figma (pages `414:738`, `478:2898`), test page (in their place; To validate is empty), 8 contracts. `ds77` PR #110 open, waits for his merge.
+- **Pagination and Table (083) built** in Figma (pages `414:738`, `478:2898`), test page (in their place; To validate is empty), 8 contracts. `ds77` PR #110 merged.
 - **Parked:** cards on the grey frame in dark (elevation, with Work 096 / 097).
-- **Next:** AI components, from `research/sanofi-update-25dec.md`: options on the test page first. He still has to accept the Foundations update inside the Components file.
+- **AI, round 1 (25 Dec, 22:34), to validate on the test page, nothing in Figma:** the Conversation group. Live demo with prepared answers; Prompt Input (CB2: 12, radius 16; two lines / one line 56), User Message, AI Message (Thinking, Stopped, Waiting, Error), small file row 48, suggestions = Button Outline Round, back to latest = Button with a shadow. Asked: 1 prompt layouts (advice: keep both) · 2 name and time (advice: hidden by default, option) · 3 user message grey or outlined (advice: grey). **Then** group 2 Trust and reasoning, group 3 Cards. He still has to accept the Foundations update inside the Components file.
 
 ## How we work
 - **One conversation for components** (Augustin, 22 Dec), one subject at a time, simple words.
