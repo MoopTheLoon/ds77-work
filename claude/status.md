@@ -1,4 +1,4 @@
-# DS:77 — status (25 Dec 2026, 20:15)
+# DS:77 — status (26 Dec 2026)
 
 **Rules and decisions: `decisions/README.md` (001–087). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
@@ -38,7 +38,9 @@
 - **Meter merged into Progress Bar (085)**: Figma, contracts, PR #111. Meter page removed (Figma version "Before: Meter merged…").
 - **Floating Button Extra Small 40 (086) built**: Figma, test page, contracts, PR #111. Used by Carousel On Pictures and Back to latest.
 - **Header padding (087, version D) built**: Panel Header, Page Header, Dialog, Side Panel, Popover, Bottom Sheet, in Figma, test page (measured), contracts. **PR #111 is complete (084 to 087), waits for his merge.** To validate is empty.
-- **Next:** AI group 2, reasoning and sources: Reasoning Status, Activity, Chain of Thought, Task List, Sources, Source Card, Context Meter, Feedback. Options on the test page first. He still has to accept the Foundations update inside the Components file.
+- **Keyboard fix (26 Dec):** in Dialog, Side Panel, Bottom Sheet, content that scrolls is a Tab stop. Test page and contracts, PR #111. Nothing in Figma.
+- **AI group 2, options on the test page (26 Dec, To validate), nothing in Figma yet.** Waits for his picks: 1 Reasoning Line / Box · 2 while it works One line / All steps · 3 Sources List / Cards / Side Panel · 4 bad answer Below / Dialog · 5 almost full Above the prompt / Ring. Advice: Line, One line, List, Below, Above. No question asked: Plan (same lines, static), done steps grey, confidence = Status Tag + Rich Tooltip in words, citation = Hover Card, one line under the prompt. New components if yes: Reasoning (with its steps), Sources; the rest is made of our parts.
+- **Then:** AI group 3, cards. He still has to accept the Foundations update inside the Components file.
 
 ## How we work
 - **One conversation for components** (Augustin, 22 Dec), one subject at a time, simple words.
@@ -75,6 +77,7 @@
 
 ## Learned
 - **A general `:focus-visible {position: relative}` moves anything placed with `fixed` or `absolute` (25 Dec):** give it its position back on focus.
+- **Test page:** `.chat .log ol` styles every list inside a conversation, and `.cxm` is the context menu: check names before adding (26 Dec).
 - **Test page:** no container query on a preview box with a grid inside (the page took 23 s to load, 24 Dec). Check speed with `/tmp/perf2.py`-style runs; the first second is always slow.
 - **`findOne` by layer name can catch a layer inside a nested instance** (Link has a "Label"): skip instance children (24 Dec).
 - **Test page: never use `a`, `b`, `c` as variant class names** (`.b` is our Button): use a prefix (24 Dec, twice).
