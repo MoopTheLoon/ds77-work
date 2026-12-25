@@ -16,6 +16,7 @@
 | **Containers and overlays** | Card · Divider · Accordion · Panel Header · Dialog · Side Panel · Bottom Sheet · Popover · Docked Panel · Resize Handle · Hover Card (067) · **Carousel (069) · Lightbox (070) · Command Palette (071) · Section Header (074), 24 Dec** |
 | **Data and identity** | Avatar (+ Item, Group) · Icon · Icon Tile · Image · Tag (**Mono option, 065**) · Status Tag · List (+ Item, Heading) · **Article Row, Source Icon (073) · Swipe Actions (075), 24 Dec** · **Media Item · Logo Strip (078) · Image Group (079), 25 Dec** · Table / Data Table (**groups, columns menu, filters, footer, 083**) |
 | **Content** | Inline Code (code) · Code Block · Citation · Blockquote (code) · Metadata List · Stat · Timestamp · Rich Text View · **Outline (076) · Markdown Reader (077), 25 Dec** · Rich Text Editor · Comment Box |
+| **AI** | **Prompt Input · User Message · AI Message · File Row (084), 25 Dec** |
 | **Code only** | Text · Heading · Section · Text List · Visually Hidden · Keyboard Key |
 
 ## To do, in order
@@ -23,7 +24,7 @@
 |---|---|---|
 | 4 | Floating Button | ✅ 081 |
 | 4b | Pagination and Table, from the new Sanofi files | ✅ 083 |
-| 5 | AI components, then Chat | ⬜ ready: Sanofi files read 25 Dec |
+| 5 | AI components: conversation ✅ 084 · reasoning and sources · cards | 🟡 group 1 of 3 done |
 | 6 | Power Search | ⬜ |
 | 7 | Shape loader · shape change on selection · Skeleton shimmer | ⬜ |
 | 8 | Layouts: Stack, Grid, Container, App Shell, Overlay 🟡, Scrollable Area, Navigation tabs, site header and footer | ⬜ second last |
