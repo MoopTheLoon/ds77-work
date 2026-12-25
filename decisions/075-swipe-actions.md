@@ -7,7 +7,7 @@
   - **Buttons:** slide, square buttons appear and stay, tap one.
   - **One Move:** slide past 40 %, grey turns to full colour and the icon fills, let go, it's done. Icon and label never change size.
   - **Both:** short slide = the buttons. Long slide (60 %) = the button at the edge takes all the space, its icon fills, let go, it's done. Same on both sides.
-- **Full colour**, from the Tone mode (Brand, Neutral, Success, Danger).
+- **Full colour**, from the Tone mode (Brand, Success, Danger). **Amended 25 Dec by Augustin: neutral actions (Archive, Skip) are grey, not black** (`background/neutral/strong`), so Delete stands out. Figma: `Emphasis` Solid / Default.
 - **Avatar (amends 027):** the name shows in a Tooltip on every avatar, not only in a group; not when it is written next to it. Letters stay as they were: one at 24, two from 32.
 
 ## Claude's choices, built as defaults (he can change them)

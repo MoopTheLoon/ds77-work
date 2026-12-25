@@ -239,7 +239,7 @@ Test frames (options drawn before deciding): Figma "DS:77 Work", one page per de
 - Docs: free stack (Figma plugin → DTCG JSON → Style Dictionary → Storybook docs site); written in the repo first.
 
 ### Components (012–081)
-- **Primitives category (10 Dec):** last category `↪ Primitives`, one documentation page per recipe, named after the family ("Buttons", "Fields", title the same, no "recipe" word): what it looks like (real instances), anatomy, tables, rules; frames only, never components.
+- **No Primitives pages in Figma (25 Dec, Augustin):** the recipes live in the repo only (`spec/recipes.md`).
 - Components file: Cover, Release Notes, `---`, then **categories** (empty page `↪ Category` followed by its component pages in alphabetical order, `---` between categories: Actions · Inputs and Selection · Feedback and Status · Navigation · Containers and Overlays · Data and Identity · Shared), one page per component; each page = component set(s) + Examples frame (Light and Dark), stacked top to bottom, 128 apart.
 - **One component set per emphasis** when a component has emphases (`Button / Solid`, `Icon Button / Outline`…). Same property order across components. (Exception by meaning: Banner's `Emphasis` is a variant, because Bold exists only for Page.)
 - **Names in Figma: Title Case** for pages, components, properties, values and layers (`Release Notes`, `Icon Button`, `Tone=Brand`, `Icon Start`, `.State Layer`). Sizes in full words: 2X Small · Extra Small · Small · Medium · Large · Extra Large · 2X Large. Token and icon names stay lowercase. Private layers start with `.`.
@@ -325,14 +325,14 @@ Test frames (options drawn before deciding): Figma "DS:77 Work", one page per de
 - **Same size as the text around it (059–063):** Inline Code, Blockquote (Medium 14 / Large 16 / Extra Large 18), task-list checkboxes and editor text all match the text they sit in. Rich Text View: Size Medium 14 / Large 16 / Extra Large 18 (064).
 - **Inline Code, Citation (059):** box as tall as the font, 4 on the sides, radius xs (sm in headings); Citation Number 12/16, Source 14/20 (12/16 in 12/16 text).
 - **Code Block (060):** no title, outline or line numbers; Copy always visible, 4 around it; one line = 40; radius lg.
-- **Rich Text Editor, Comment Box (063):** editor toolbar touches the edges, buttons 4 in with radius sm; Comment Box 8 on every side, radius lg, Send = arrow with the name "Send".
+- **Rich Text Editor, Comment Box (063):** editor toolbar touches the edges, buttons 4 in with radius sm; Comment Box 8 on every side, radius lg, Send = arrow with the name "Send". **Editor in error: a message under the box, like every input (25 Dec).**
 - **File Upload (066):** area radius 12, dashed line 4 inside (radius 8); file radius 12, padding 8, picture 48 radius 4; dragging = `background/brand/solid` in every look; hover changes only the background or the dashed line, never the icon; a finished file opens on click, trash apart; name cut in the middle.
 - **Hover Card (067):** 320, radius 12, picture 8 from every edge with radius 4, text 16 from the edge; opens after 500 ms on hover or focus, nothing to click inside, everything in it is also behind the link.
 - **Carousel (069), Lightbox (070):** native scroll with snap, arrows always there (swipe is never the only way), nothing moves by itself, no loop. **A row that scrolls leaves 8 around it, so focus and selected rings are never cut.**
 - **Command Palette (071):** one highlight for mouse and keys; danger always asks again; the shortcut is shown on the field that opens it. **`background/scrim` already holds its opacity: never add one on top.**
 - **Article Row (073):** one layout per list; only the title is a link and it covers the row, buttons sit above it; actions always visible; a site without an icon gets a globe, never a letter.
 - **Section Header (074):** Page Header = the page, Panel Header = a dialog or panel, Section Header = a group inside; the end holds one thing; folding = Accordion.
-- **Swipe Actions (075):** always another way without sliding; Delete is tapped, never slid; one type per list.
+- **Swipe Actions (075):** neutral actions are grey, never black; always another way without sliding; Delete is tapped, never slid; one type per list.
 - **Outline (076), Markdown Reader (077):** any list that opens is our Menu, never a new panel; the reader follows its own width (720), not the screen.
 - **Media Item (078):** no box; with a box it is a Card. Anything that moves by itself has a Pause button. **Image:** no new ratio; very tall pictures use Fit Contain.
 - **A new need (079):** a rule first, then an option on an existing component, then a new component.
