@@ -59,6 +59,14 @@
 
 Steps: naming options on a Work page (Augustin decides, e.g. `showIcon` vs "icon given") → short `spec/props.md` → a check in `npm run check` that lists what breaks it → clean-up in Figma and contracts, a few components at a time, re-checked → Code Connect generated from the contracts.
 
+**6c. More expressive components (Augustin, 25 Dec).** Which ones, and how. Few moments, never on everyday controls; expressive motion tokens (010), reduced motion always. First ideas, to test live on the test page:
+- **Done moments:** Checkbox, done button, Switch: the check draws itself, a small bounce. Toast success: the icon pops in.
+- **Loading:** Spinner with changing shapes, Skeleton shimmer (point 12), an AI thinking sign of our own.
+- **Selection:** Toggle Button, Segmented Control, Chip: the corners change shape when on.
+- **Big moments:** Empty State with a drawing, Progress Circle that celebrates 100 %, Stepper finish, a Ritual streak.
+- **Marketing:** Carousel, Logo Strip, big titles with GT Flexa, coloured Cards and Sections.
+- Goes with the visual direction (026) and the shapes in point 12.
+
 **6b. Motion review.** List everything that moves (menus, dialogs, sheets, tooltips, accordions, toasts, progress, hover), check it against the 010 tokens and reduced motion, and use the transitions.dev skills (Polish, Design system; github.com/Jakubantalik/transitions.dev) as a reviewer. Our tokens stay the source (their example `duration-fast` 250 ms ≠ our `sm` 150); any token change goes to Augustin first (foundations).
 
 ## Done

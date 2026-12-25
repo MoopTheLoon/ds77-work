@@ -34,7 +34,8 @@
 - **Pagination and Table (083) built** in Figma (pages `414:738`, `478:2898`), test page (in their place; To validate is empty), 8 contracts. `ds77` PR #110 merged.
 - **Parked:** cards on the grey frame in dark (elevation, with Work 096 / 097).
 - **AI, the conversation (084) built** in Figma (category AI, pages `638:1422` to `638:1426`), test page (group AI), 4 contracts. `ds77` PR open, branch `ai-conversation`, waits for his merge.
-- **Panel Header:** same padding on every side, done on both, same PR. **Asked (test page, To validate):** should the content of Dialog, Side Panel, Bottom Sheet and Popover follow, 24 → 16 and 16 → 12? (advice: yes)
+- **Review of 22:56.** Done on both, in PR #111: file error calmer, AI text 14 by default, suggestion icons, back to latest 40, Nav Item moved to the Side Navigation page (like Menu Item). Test page: disabled Switch now drawn like Figma (it was not; he spotted it).
+- **Asked (test page, To validate):** 1 header padding for Panel Header and Page Header: A 24 left / 16 others (before), B 16 everywhere (in Figma and PR #111 now), C 24 everywhere with icon buttons hanging over the padding, 16 in Small (**advice: C**) · 2 Carousel arrows with Floating Button: 56, or a new size Extra Small 40, also for Back to latest and maps (**advice: 40**) · 3 merge Meter into Progress Bar (**advice: yes**, reopens M1 of 036). PR #111 should wait for 1.
 - **Next:** AI group 2, reasoning and sources: Reasoning Status, Activity, Chain of Thought, Task List, Sources, Source Card, Context Meter, Feedback. Options on the test page first. He still has to accept the Foundations update inside the Components file.
 
 ## How we work
