@@ -4,6 +4,8 @@
 
 **Amended 25 Dec, 19:46: its own component, Floating Button.** First built as an option (`Button / Floating`, `Icon Button / Floating`). In Figma these were already two separate sets, so Augustin: "then we can separate". One set, word on or off (`Show Label`), its own page. It also replaces Bottom Bar Action. Button and Icon Button go back to four emphases.
 
+**Amended 25 Dec, 23:57 (086):** new size Extra Small 40.
+
 - **What:** `Floating Button`, `<FloatingButton>` in code. Stays above the page while it scrolls.
 - **Colour:** white by default, violet for the main action of the page. Back to top and map buttons are always white.
 - **Shape:** both, rounded square by default, or round.

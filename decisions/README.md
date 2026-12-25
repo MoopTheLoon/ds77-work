@@ -95,6 +95,7 @@
 | 083 | **Table and Pagination completed:** groups, rows that open, columns menu with drag, filters, first column as a title, footer; Pagination Medium, Page List, Previous Next | 25 Dec 2026 | `083-table-pagination.md` |
 | 084 | **AI, the conversation:** Prompt Input (two lines, one line), User Message in grey, AI Message without a box, File Row 48; suggestions and back to latest = our Buttons | 25 Dec 2026 | `084-ai-conversation.md` |
 | 085 | **Meter is part of Progress Bar:** one drawing, `type` task or level in code | 25 Dec 2026 | `085-meter-in-progress-bar.md` |
+| 086 | **Floating Button Extra Small 40:** Carousel arrows (inside, centred on the picture), Back to latest, map buttons | 25 Dec 2026 | `086-floating-button-40.md` |
 | — | Tooltip + Rich Tooltip (Work ✅ 050): inverse / raised, no arrow, one Link at most; **Tooltip padding 8 all round (18 Dec, 32 tall). 19 Dec: 4 from the trigger, above → below → shifted 8 from the screen edge, never cut (top layer); touch: long press in native apps, none on the web (Rich Tooltip opens on tap)**. Rules in the repo contracts `components/tooltip/`, `components/rich-tooltip/` | 15 Dec 2026 | Work 050 + contracts |
 | — | Palette rules R1–R12, data viz D1–D6 (v5) | 5 Dec 2026 | `../specs/colour-palette.md` |
 
@@ -242,7 +243,7 @@ Test frames (options drawn before deciding): Figma "DS:77 Work", one page per de
 - Layers: base 0 · sticky 100 · dropdown 200 · scrim 300 · modal 400 · toast 500 · tooltip 600. **Tooltips live in the top layer (popover / portal), never inside a parent that clips (19 Dec).**
 - Docs: free stack (Figma plugin → DTCG JSON → Style Dictionary → Storybook docs site); written in the repo first.
 
-### Components (012–085)
+### Components (012–086)
 - **No Primitives pages in Figma (25 Dec, Augustin):** the recipes live in the repo only (`spec/recipes.md`).
 - Components file: Cover, Release Notes, `---`, then **categories** (empty page `↪ Category` followed by its component pages in alphabetical order, `---` between categories: Actions · Inputs and Selection · Feedback and Status · Navigation · Containers and Overlays · Data and Identity · Shared), one page per component; each page = component set(s) + Examples frame (Light and Dark), stacked top to bottom, 128 apart.
 - **One component set per emphasis** when a component has emphases (`Button / Solid`, `Icon Button / Outline`…). Same property order across components. (Exception by meaning: Banner's `Emphasis` is a variant, because Bold exists only for Page.)
@@ -341,7 +342,7 @@ Test frames (options drawn before deciding): Figma "DS:77 Work", one page per de
 - **Media Item (078):** no box; with a box it is a Card. Anything that moves by itself has a Pause button. **Image:** no new ratio; very tall pictures use Fit Contain.
 - **A new need (079):** a rule first, then an option on an existing component, then a new component.
 - **Ring (079):** text inside only from 48; 2 to 8 parts. **Done** = Icon Toggle Button Solid Round. **Late** = red text + icon in a list, Status Tag on one item. **Two icons in a button** only with `arrow_outward` at the end.
-- **Floating Button (081):** its own component; one per screen, beside the Bottom Bar when there is one, white unless it is the page's main action, 16 from the edges, never disabled.
+- **Floating Button (081, 086):** its own component; 40 for help inside a part of the page (Carousel arrows, back to latest, maps); from 56, one per screen, beside the Bottom Bar when there is one, white unless it is the page's main action, 16 from the edges, never disabled.
 - **Table (083):** only group rows and a Row Title column are grey; column widths never change when a group opens; title above the table in a Section Header. **Dragging:** the original stays, a copy of the whole row follows, a line shows where it lands, Escape cancels, always a way without dragging.
 - **AI conversation (084):** your message in grey on the right, the answer without a box; name and time hidden by default; Send becomes Stop; a status is always a word and an icon; nothing is sent by itself.
 - Icon: Material Symbols glyph, `Name` text property, sizes 2X Small–2X Large, font from `icon/family`.

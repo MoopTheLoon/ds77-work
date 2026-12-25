@@ -2,6 +2,8 @@
 
 **24 Dec 2026, approved by Augustin.** Options were on the test page. Built in Figma the same day, page "Carousel".
 
+**Amended 25 Dec (086):** arrows on pictures = Floating Button Extra Small 40, inside, 8 from the edges, centred on the picture.
+
 ## Decided
 - **A row of cards or pictures that scrolls**, each card snaps to the start. The last one on screen is cut on purpose: it says there is more.
 - **Two places for the arrows (both kept):**
