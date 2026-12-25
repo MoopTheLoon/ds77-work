@@ -13,7 +13,7 @@
 4. ~~Command Palette~~ ✅ built 24 Dec (071)
 5. ~~Article Row~~ ✅ built 24 Dec (073) · ~~Section Header~~ ✅ built 24 Dec (074) · ~~swipe actions~~ ✅ built 24 Dec (075)
 6. ~~Outline · Markdown Reader~~ ✅ built 25 Dec (076, 077)
-7. **← next** Real screens: ring with a value (R4), completion control (R5), Icon Button with a label (R6), image stack (R7), source icon (R8), late text rule (R9), Button with icons at both ends (R10), scrolling chip row (R12), logo strip and project card (R13), image ratios (R15)
+7. **← next** Real screens: ring with a value (R4), completion control (R5), Icon Button with a label (R6), image stack (R7), late text rule (R9), Button with icons at both ends (R10). ~~Chip Row (R12), Media Item and Logo Strip (R13), image ratios (R15)~~ ✅ built 25 Dec (078)
 8. Power Search
 9. Shape loader · shape change on selection · Skeleton shimmer
 10. Rich Text View in code: with the AI components or with code, whichever comes first

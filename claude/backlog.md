@@ -74,10 +74,10 @@ Test: moop.studio, Flick (Inbox, Flick view), Ritual (Habits, One habit) rebuilt
 | R9 | **Overdue / late text rule** | Next | "Was due 9 days ago" in danger text: rule for late states in lists. |
 | R10 | **Button with icons at both ends, external-link icon** | Next (012 note) | "Book a 30-min call" + `arrow_outward`. |
 | R11 | **Buttons on a tinted band** | Next | Outline is see-through on a tint and looks weak; the page added a raised fill. Rule: which emphasis on bands. |
-| R12 | **Scrolling chip row** | Next (028 note) | Filter chips in one scrolling row with an edge fade (phones). |
-| R13 | **Logo strip · media item / project card** | Layouts extras | moop.studio clients row; project grid without a card shell. |
+| R12 | **Scrolling chip row** | ✅ 078, Done, Chip Row | Filter chips in one scrolling row with an edge fade (phones). |
+| R13 | **Logo strip · media item / project card** | ✅ 078, Done, Media Item and Logo Strip | moop.studio clients row; project grid without a card shell. |
 | R14 | **Brands in code + serif option** | Later / platform | Flick / Ritual orange and Flick's serif titles: the Brand layer is in the decisions (001, 006), the token build only makes the default brand. |
-| R15 | **Image ratios** | Next (033 note) | Site screenshots are ~1264 / 817 (≈ 3:2 but not exact): check the list covers real cases. |
+| R15 | **Image ratios** | ✅ 078, Done, no new ratio; Image Fit | Site screenshots are ~1264 / 817 (≈ 3:2 but not exact): check the list covers real cases. |
 
 ## Astryx review (Augustin, 19 Dec) — what we take, and how
 | Item | Decision | How it fits DS:77 |
