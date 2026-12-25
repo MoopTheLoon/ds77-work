@@ -5,6 +5,8 @@
 **Amended 20 Dec 2026 (052 tracks, Work ✅ 090 D):** `.Bar` = Fill + 4 gap + Rest (`tone/background/default`, the tint of the fill's tone), round ends, auto layout; indeterminate = Rest · Fill · Rest. Progress Circle track = `tone/background/default` with a gap of (4 + stroke) / r at both ends of the arc, round caps. Password strength empty segments = the level's tint (044). PR #66.
 **Amended 20 Dec 2026 (afternoon, Augustin spotted it):** in Figma the Track arc doesn't follow the Indicator. **When you change a Progress Circle's value, move the Track's start to (4 + stroke) / r after the Indicator's end; hide the Track at 100 %.** The examples were re-fitted. Code draws both arcs from the value (as SVG paths). PR #67.
 
+**Amended 25 Dec 2026 (085):** Meter is merged into Progress Bar (`type` level).
+
 ## What
 - **Shared base `.Bar`** (private): fill `tone/background/solid` + rest `tone/background/default`, 4 apart, radius full (amended 20 Dec). Value = fill width (resize the Fill in Figma; no variant per %).
 - **Progress Bar:** Size **Small 4 / Medium 8** (T2) × **Layout** Top (label + value, bar, help line; default) · Below (label, bar, details) · Inline (bar + value; tables, cards) · None (bar only) × Indeterminate. Props: Label, Value, Show Value, Show Help. Label `label/md`, value `body/sm` subtle (tabular), help line = the shared **.Help Text** (type follows the status, with its icon). Value never inside the bar.
