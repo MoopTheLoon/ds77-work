@@ -30,8 +30,8 @@
 - **Rules (080):** Banner place, tab that opens a menu (two behaviours), Bottom Bar 2 to 4. `ds77` PR #107 merged.
 - Flick and Ritual use the real Bottom Bar (25 Dec). Never draw a look-alike in the app screens.
 - **Floating button (081) built** in Figma, test page (also live on the Blog article page), contracts. `ds77` PR #107 merged.
-- **Augustin's Figma comments (25 Dec, 14 of them).** Done: focus corners (Nav Item, List Item, Table Header Cell), Page Header height, no "Material" in examples, 32 around every set and one column per state, Timestamp, Table Message Row on Empty State + new Table Loading Row `622:30938`. Waiting for his answer: Swipe Actions black or grey (test page, To validate) · Floating Button as its own component, also used by the Bottom Bar · `size/floating` 56 / 80 / 96 · removing the Primitives pages · error message under the Rich Text Editor. His comments are not resolved: he does it.
-- **Pagination and Table (Augustin: only what is relevant):** proposed = a table footer example (range, rows per page, pages). Everything else waits for a real case.
+- **Augustin's Figma comments (25 Dec, 14 of them).** Done: focus corners (Nav Item, List Item, Table Header Cell), Page Header height, no "Material" in examples, 32 around every set and one column per state, Timestamp, Table Message Row on Empty State + new Table Loading Row `622:30938`. Then his answers (19:15): Swipe Actions grey, error message under the Rich Text Editor, Primitives pages removed: done, `ds77` PR open. Waiting: Floating Button as its own component · **control scale reviewed** (his wish: 56 and 96 inside the existing scale; proposed xs 24 · sm 32 · md 40 · lg 48 · xl 56 · 2xl 64 · 3xl 80 · 4xl 96) · what to take for Table and Pagination (he wants a few more things; full list given). His comments are not resolved: he does it.
+- **Pagination and Table (Augustin: only what is relevant):** list of every difference with the Sanofi files given on 25 Dec, he picks.
 - **Parked:** cards on the grey frame in dark (elevation, with Work 096 / 097).
 - **Next:** his answers above, then AI.
 
