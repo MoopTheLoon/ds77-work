@@ -10,11 +10,11 @@
 | Group | Components |
 |---|---|
 | **Actions** | Button · Icon Button · Toggle Button · Icon Toggle Button · Button Group · Split Button (all on Button Part) · Link (code) · Segmented Control · Toolbar · More Menu (pattern) · Context Menu (code-only contract) |
-| **Inputs and selection** | Text Input · Password Input · Search Input · Text Area · Phone Input · Number Input · OTP Input · Select · Menu (+ Footer) · Combobox · Date Input · Calendar · Date Picker · Input Group · Input Label · Checkbox · Radio · Switch (+ groups) · Chip · Selectable Card (+ Group) · Slider · **File Upload (066, 23 Dec)** |
+| **Inputs and selection** | Text Input · Password Input · Search Input · Text Area · Phone Input · Number Input · OTP Input · Select · Menu (+ Footer) · Combobox · Date Input · Calendar · Date Picker · Input Group · Input Label · Checkbox · Radio · Switch (+ groups) · Chip (+ **Chip Row, 078**) · Selectable Card (+ Group) · Slider · **File Upload (066, 23 Dec)** |
 | **Feedback and status** | Badge · Status Dot · Banner · Toast · Empty State · Tooltip · Rich Tooltip · Spinner · Skeleton · Progress Bar · Progress Circle · Meter |
 | **Navigation** | Tabs · Breadcrumbs · Pagination · Stepper · Nav Item · Side Navigation · Rail · Bottom Bar · Page Header · Top Bar |
 | **Containers and overlays** | Card · Divider · Accordion · Panel Header · Dialog · Side Panel · Bottom Sheet · Popover · Docked Panel · Resize Handle · Hover Card (067) · **Carousel (069) · Lightbox (070) · Command Palette (071) · Section Header (074), 24 Dec** |
-| **Data and identity** | Avatar (+ Item, Group) · Icon · Icon Tile · Image · Tag (**Mono option, 065**) · Status Tag · List (+ Item, Heading) · **Article Row, Source Icon (073) · Swipe Actions (075), 24 Dec** · Table / Data Table |
+| **Data and identity** | Avatar (+ Item, Group) · Icon · Icon Tile · Image · Tag (**Mono option, 065**) · Status Tag · List (+ Item, Heading) · **Article Row, Source Icon (073) · Swipe Actions (075), 24 Dec** · **Media Item · Logo Strip (078), 25 Dec** · Table / Data Table |
 | **Content** | Inline Code (code) · Code Block · Citation · Blockquote (code) · Metadata List · Stat · Timestamp · Rich Text View · **Outline (076) · Markdown Reader (077), 25 Dec** · Rich Text Editor · Comment Box |
 | **Code only** | Text · Heading · Section · Text List · Visually Hidden · Keyboard Key |
 
