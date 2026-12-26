@@ -1,10 +1,12 @@
 # 002 — Scope and system
 
 **Decided:** 4 Dec 2026, Augustin. From draft 001.
+**Amended:** 26 Dec 2026, Augustin — TV and mobile are taken into account in the Layouts step (TV was "later").
 
 ## Scope
 - **v1:** web (responsive sites and apps), native phone and tablet (iOS, Android).
-- **Later:** desktop apps, TV. Names and structure leave room for them.
+- **Later:** desktop apps. Names and structure leave room for them.
+- **TV:** designed with Layouts (26 Dec).
 - **Not planned:** watch, car, print, email templates.
 
 ## What can change
