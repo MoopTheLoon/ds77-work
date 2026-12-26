@@ -1,6 +1,6 @@
 # DS:77 — status (26 Dec 2026)
 
-**Rules and decisions: `decisions/README.md` (001–091). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
+**Rules and decisions: `decisions/README.md` (001–092). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
 ## ▶ Now
 - **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, one heading scale everywhere (32 to 14, corrected 23 Dec), `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
@@ -43,7 +43,8 @@
 - **Before proposing a change to an existing component, read "Rejected" in its decision** (Accordion hover, 26 Dec).
 - **#111 merged by him (26 Dec).** **Card Look (Raised, Flat, Outline), Button / Surface (`668:1584`), approval example in Conversation (089) built** in Figma, test page, contracts, PR #112 merged. No AI cards.
 - **Glow, question, capitals (090) built (26 Dec)** in Figma (`opacity/halo` in Foundations, Status Dot, Conversation: Asking a question `669:7500` light, `669:7807` dark), test page, contracts. `ds77` PR #113 merged. Foundations v0.8 published, Halo layer `441:11` linked to `opacity/halo`. To validate is empty.
-- **Power Search (091) built (26 Dec)** in Figma (page `674:3547`; sets Power Search `674:4129`, Power Search Filter `674:3744`, Power Search Condition `674:4178`; examples light and dark), test page (after Combobox), 3 contracts. `ds77` PR #114 merged. **Chip hover (11:17):** the original Chip rule stays, Power Search follows it; Input Chip hover on the × only. PR #115 waits for his merge, then he publishes Components. To validate is empty.
+- **Power Search (091) built (26 Dec)** in Figma (page `674:3547`; sets Power Search `674:4129`, Power Search Filter `674:3744`, Power Search Condition `674:4178`; examples light and dark), test page (after Combobox), 3 contracts. `ds77` PR #114 merged. **Chip hover (11:17):** the original Chip rule stays, Power Search follows it; Input Chip hover on the × only. PR #115 merged.
+- **Loading light (092) built (26 Dec):** Skeleton and "Thinking…" (AI Message, Running, no Spinner). Figma example `679:1734`, test page (Skeleton, AI messages), contracts, `spec/foundations/motion.md`. `ds77` PR #116 waits for his merge, then he publishes Components (091 and 092). To validate is empty. **Next: decisions waiting (roadmap, section 3), first dark: things on the frame.**
 - **moop.studio page:** pictures and logos come from his site, typed title, sections that rise, light / dark menu.
 - He still has to accept the Foundations update inside the Components file.
 
