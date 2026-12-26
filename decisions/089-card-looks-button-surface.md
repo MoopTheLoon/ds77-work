@@ -20,10 +20,7 @@
 - Question as Selectable Cards inside a Card (a card in a card).
 - On moop.studio: a bigger avatar in the header; Download CV as a grey button.
 
-## Waiting for his pick (To validate)
-- **Question:** A buttons, B radios in one card, C list.
-- **Status Dot halo:** see-through, 16, 24 or 32 %. 24 needs a new opacity token.
-- Capitals for small mono titles: allowed on moop.studio only, or everywhere (amends 065)?
+**Question, glow and capitals: settled in 090.**
 
 ## Learned
 - Cloning a Card variant turns its slots into frames: link them again with `componentPropertyReferences`; the content of existing cards is kept when the look changes.

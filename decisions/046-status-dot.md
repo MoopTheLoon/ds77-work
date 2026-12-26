@@ -6,7 +6,7 @@
 - A small dot in a status colour that says a state (online, away, running, failed). **One size: 8**, everywhere — the same dot as the Tag dot (028) and the Badge dot.
 - Colour from the **Tone mode** (`tone/background/solid`), like every status component (029).
 - **Always with words:** a label (body/sm, 8 after the dot) or, when the column already says it, a Tooltip + hidden text. Never colour alone (WCAG 1.4.1).
-- **Pulse** (live states only, e.g. recording): a 16 halo in `tone/background/default` that breathes (`duration/loop/md`); static with reduced motion.
+- **Pulse** (live states only, e.g. recording): a 16 halo in the dot's colour at 24 % (`opacity/halo`, amended 26 Dec, 090) that breathes (`duration/loop/md`); static with reduced motion.
 - **Show Cut:** 2 px ring in `surface/background/default` when it sits on an Avatar or icon (030).
 
 ## Avatar presence (P1)
