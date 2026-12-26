@@ -11,7 +11,7 @@
 | # | Topic | Date | File |
 |---|---|---|---|
 | 001 | Colour scale named by lightness grade | 4 Dec 2026 | `001-colour-scale.md` |
-| 002 | Scope and system | 4 Dec 2026 | `002-scope-and-system.md` |
+| 002 | Scope and system (amended 26 Dec: TV and mobile are part of Layouts) | 4 Dec 2026 | `002-scope-and-system.md` |
 | 003 | Foundations structure and naming (amended 6 Dec by 006–011) | 4 Dec 2026 | `003-foundations-structure.md` |
 | 004 | Elevation (revised 5 Dec: dark page 94; amended 6 Dec by 009: confirmed, frame role, flat option) | 5 Dec 2026 | `004-elevation.md` |
 | 005 | Colour roles (amended 6 Dec by 012: neutral solid, disabled, coloured text ladder B, dark on-solid; by 014: selected tokens; by 015: role border and icon tokens; 7 Dec by 016: neutral bold fill; by 017: `background/input`; **15 Dec (Work 051): on-solid family, a token is used only for its kind; 20 Dec (052): slider track = brand tint, not `neutral/bold`**) | 5 Dec 2026 | `005-colour-roles.md` |

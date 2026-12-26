@@ -21,7 +21,7 @@
 **AI (section 2) ✅ done 26 Dec. ← next:**
 
 11. Power Search
-12. Shape loader · shape change on selection · Skeleton shimmer
+12. Shape change on selection · Skeleton shimmer (the shape loader moved to 6d, with the visual direction, Augustin, 26 Dec)
 13. Rich Text View in code: with the AI components or with code, whichever comes first
 
 ## 2. AI components
@@ -36,10 +36,12 @@
 - Year / month jump in Calendar · **month view that shows what was done** (Ritual, real case) · Italic
 
 ## 4. Layouts (second last)
+- **Every layout is designed for phone, tablet, desktop and TV from the start (Augustin, 26 Dec).**
 - App frame, Overlay, Scrollable Area · Stack, Grid, Container
 - Navigation tabs (a tab that opens our Menu ✅ 080) · where Toolbars sit · density in component sizes
 - Website: header, footer, bands, content width, section spacing
-- TV: focus and D-pad
+- **TV (part of Layouts, Augustin, 26 Dec):** focus and D-pad, safe margins, text and target sizes, page layouts, which components work on TV. TV breakpoint and density are foundations: propose, then wait.
+- **Mobile:** phone and tablet page layouts, web and apps; notch, system bars, keyboard, landscape.
 - **Phones (Augustin, 25 Dec):** go through every component and every test page on a phone. Seen so far: the row menu of a task goes on its own line (Project), title buttons wrap one by one (Editor, Booking), the settings at the top of the test pages take four lines, tables, two-month calendar.
 
 ## 5. Code (last)
@@ -65,9 +67,11 @@ Steps: naming options on a Work page (Augustin decides, e.g. `showIcon` vs "icon
 - **Selection:** Toggle Button, Segmented Control, Chip: the corners change shape when on.
 - **Big moments:** Empty State with a drawing, Progress Circle that celebrates 100 %, Stepper finish, a Ritual streak.
 - **Marketing:** Carousel, Logo Strip, big titles with GT Flexa, coloured Cards and Sections.
-- Goes with the visual direction (026) and the shapes in point 12.
+- Goes with the visual direction and its shapes (6d).
 
 **6b. Motion review.** List everything that moves (menus, dialogs, sheets, tooltips, accordions, toasts, progress, hover), check it against the 010 tokens and reduced motion, and use the transitions.dev skills (Polish, Design system; github.com/Jakubantalik/transitions.dev) as a reviewer. Our tokens stay the source (their example `duration-fast` 250 ms ≠ our `sm` 150); any token change goes to Augustin first (foundations).
+
+**6d. Visual direction (Work 026), before 6c.** Decide the direction, build the set of shapes, then the **shape loader** (grouped here by Augustin, 26 Dec), illustrated empty states, AI thinking sign. Ideas: `research/visual-direction.md`.
 
 ## Done
 Foundations v0.5, about 80 components in Figma with their contracts, text components in code (064), Tag Mono (065), File Upload (066), Hover Card (067), see-through grey (068), Carousel (069), Lightbox (070), Command Palette (071), hover on pictures (072), Article Row + Source Icon (073), Section Header (074), Swipe Actions (075), Outline (076), Markdown Reader (077), Chip Row, Media Item, Logo Strip (078), Image Group and ring options (079), Floating button (081), brief template for new chats and hand-overs (`templates/brief.md`, 23 Dec, PR #94).
