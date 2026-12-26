@@ -1,6 +1,6 @@
 # DS:77 — status (26 Dec 2026)
 
-**Rules and decisions: `decisions/README.md` (001–087). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
+**Rules and decisions: `decisions/README.md` (001–088). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
 ## ▶ Now
 - **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, one heading scale everywhere (32 to 14, corrected 23 Dec), `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
@@ -39,7 +39,8 @@
 - **Floating Button Extra Small 40 (086) built**: Figma, test page, contracts, PR #111. Used by Carousel On Pictures and Back to latest.
 - **Header padding (087, version D) built**: Panel Header, Page Header, Dialog, Side Panel, Popover, Bottom Sheet, in Figma, test page (measured), contracts. **PR #111 is complete (084 to 087), waits for his merge.** To validate is empty.
 - **Keyboard fix (26 Dec):** in Dialog, Side Panel, Bottom Sheet, content that scrolls is a Tab stop. Test page and contracts, PR #111. Nothing in Figma.
-- **AI group 2, round 3 on the test page (26 Dec, To validate), nothing in Figma yet.** Decided by Augustin: Reasoning = Line, one line while it works · Sources = List or Side Panel, a choice, no rule · almost full = ring on the right of the Prompt Input, no number, from 80 %; full = Send becomes "Start a new one" · how sure = Status Tag without a help button (info on hover, focus, tap) or in the Sources button, a choice, only when there is something to check · "What went wrong" dropped for now (backlog). Source row (26 Dec, 09:51): the same in the list and in the side panel, 12 above and below, 4 between title and site, sentence used = an option (off by default) with 8 above; its arrow sits on the same line as the close button or the chevron above. Still to pick: space between the actions under messages 0 / 2 / 4 (0 shown) · Accordion space between title and text, today 0 / 4 / 8. **Accordion hover: he already declined the pill and the hover that bleeds (042). Read "Rejected" before proposing.** Then build all in Figma.
+- **AI, reasoning and sources (088) built (26 Dec)** in Figma (pages Reasoning `663:1838`, Sources `663:1839`; sets Reasoning `664:227`, Reasoning Activity `664:70`, .Reasoning Status `664:31`, Plan `664:232`, Sources Button `665:536`, Source Row `665:689`, Source List `666:92`), test page (group AI), contracts, PR #111. AI Message: Show Reasoning, Show Status, Show Sources, Show Source List. Prompt Input: Show Length, State Full. Status Tag: Static Hovered and Focused. Accordion: 8, rounded hover in Boxed. **PR #111 holds 084 to 088, waits for his merge.** To validate is empty.
+- **Before proposing a change to an existing component, read "Rejected" in its decision** (Accordion hover, 26 Dec).
 - **Then:** AI group 3, cards. He still has to accept the Foundations update inside the Components file.
 
 ## How we work
@@ -76,6 +77,9 @@
 - Tokens: edit `tokens/src/figma-export.json` to match Figma, then `npm --prefix tokens run build`.
 
 ## Learned
+- **An auto-layout frame that hugs is never narrower than its widest child**, even with a negative gap. To let icons go 8 past an edge: a fixed frame 8 narrower, not clipped, children aligned to the other side (26 Dec).
+- **`descriptionMarkdown` can be empty when `description` is not:** check before writing over it (26 Dec).
+- **A nested instance keeps its component's own Tone mode:** set the mode on the instance too (Progress Circle in the length ring, 26 Dec).
 - **A general `:focus-visible {position: relative}` moves anything placed with `fixed` or `absolute` (25 Dec):** give it its position back on focus.
 - **Test page:** `.chat .log ol` styles every list inside a conversation, and `.cxm` is the context menu: check names before adding (26 Dec).
 - **Test page:** in a comparison, measure each version before showing it (the Boxed accordion stayed at 0 in all three columns, 26 Dec).

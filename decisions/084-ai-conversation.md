@@ -2,6 +2,8 @@
 
 **25 Dec 2026, decided by Augustin** on the test page. First of three AI groups (next: reasoning and sources, then cards). Follows his Sanofi work, drawn with our own parts. Prompt Input = CB2 (063).
 
+**Amended 26 Dec 2026 (088):** actions under messages are 0 apart; reasoning, sources, almost full and "check this" added.
+
 ## New components
 - **Prompt Input:** 12 on every side, radius 16. **Two Lines** (96) for a page, **One Line** (56) for a panel or a phone; it opens into two when the text gets long. Send becomes Stop while the assistant answers. Listening never sends by itself.
 - **User Message:** on the right, **grey box**. Edit starts again from that message.

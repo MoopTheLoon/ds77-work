@@ -3,6 +3,8 @@
 **Approved:** 19 Dec 2026 by Augustin (Work ✅ 079: "keep text size as a choice", "I like everything else, chevron at start and all the layouts"). **Built 19 Dec** (Components › Containers and Overlays › Accordion: Accordion Item `414:483`, Accordion `414:541`), contracts `components/accordion-item/`, `components/accordion/` (PR #63).
 **Amended:** 20 Dec 2026 by Augustin — Work ✅ 098: hover stays on the whole header, content right under it (no gap). Work ✅ 103 **F3** spacing: "i'd go with F3, divided hover = whole header for better cohesion". Built 20 Dec (PR #74).
 
+**Amended 26 Dec 2026 (088):** 8 between title and text (was 0). In Boxed, the hover is rounded like the box, open or closed. Divided and Contained: no change.
+
 ## What
 - **Accordion Item** = one section that opens and closes. Alone it is the **Collapsible**; in an **Accordion** it is one item.
 - **Header** = a button: title + chevron Icon 20 (`text/subtle`), `expand_more` closed / `expand_less` open. Hover = state layer on the whole header, every look; focus ring on the header edges.
