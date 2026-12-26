@@ -43,7 +43,7 @@
 - **Before proposing a change to an existing component, read "Rejected" in its decision** (Accordion hover, 26 Dec).
 - **#111 merged by him (26 Dec).** **Card Look (Raised, Flat, Outline), Button / Surface (`668:1584`), approval example in Conversation (089) built** in Figma, test page, contracts, PR #112 merged. No AI cards.
 - **Glow, question, capitals (090) built (26 Dec)** in Figma (`opacity/halo` in Foundations, Status Dot, Conversation: Asking a question `669:7500` light, `669:7807` dark), test page, contracts. `ds77` PR #113 merged. Foundations v0.8 published, Halo layer `441:11` linked to `opacity/halo`. To validate is empty.
-- **Power Search (091) built (26 Dec)** in Figma (page `674:3547`; sets Power Search `674:4129`, Power Search Filter `674:3744`, Power Search Condition `674:4178`; examples light and dark), test page (after Combobox), 3 contracts. `ds77` PR #114 waits for his merge, then he publishes Components. To validate is empty.
+- **Power Search (091) built (26 Dec)** in Figma (page `674:3547`; sets Power Search `674:4129`, Power Search Filter `674:3744`, Power Search Condition `674:4178`; examples light and dark), test page (after Combobox), 3 contracts. `ds77` PR #114 merged. **Chip hover (11:17):** the original Chip rule stays, Power Search follows it; Input Chip hover on the × only. PR #115 waits for his merge, then he publishes Components. To validate is empty.
 - **moop.studio page:** pictures and logos come from his site, typed title, sections that rise, light / dark menu.
 - He still has to accept the Foundations update inside the Components file.
 
