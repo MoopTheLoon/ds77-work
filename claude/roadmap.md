@@ -29,13 +29,15 @@
 - Rows "AI · …" in the sheet, then Chat, built from them. Prompt Input = CB2 (063). Also: AI insight line (Flick), AI loading signature.
 
 ## 3. Decisions waiting
-- Dark: things on the frame (Work 096), with **cards on the grey frame: same grey in dark; Augustin sees an elevation problem, shadow or border (25 Dec)**, edge of overlays (097)
+**Order (Augustin, 26 Dec, 11:37): first the components left, the open decisions and the parked points, then Layouts.** Cards on the grey frame in dark go with Layouts.
+- Components left before Layouts: AI answer versions and model choice, Tool Call detail, Chat row, AI insight line
 - Light tinted band for page sections (R3) · ~~buttons on it (R11)~~ ✅ 089
 - Icon size in Icon Buttons (100) · Bold fills, warning orange (020)
 - Font (023), visual direction (026) · Button Group vs Segmented Control · Tables 14 / 16
 - Year / month jump in Calendar · **month view that shows what was done** (Ritual, real case) · Italic
 
 ## 4. Layouts (second last)
+- Dark: things on the frame (Work 096), with **cards on the grey frame: same grey in dark; Augustin sees an elevation problem, shadow or border (25 Dec)**, edge of overlays (097). Moved here by Augustin, 26 Dec.
 - **Every layout is designed for phone, tablet, desktop and TV from the start (Augustin, 26 Dec).**
 - App frame, Overlay, Scrollable Area · Stack, Grid, Container
 - Navigation tabs (a tab that opens our Menu ✅ 080) · where Toolbars sit · density in component sizes
@@ -45,7 +47,7 @@
 - **Phones (Augustin, 25 Dec):** go through every component and every test page on a phone. Seen so far: the row menu of a task goes on its own line (Project), title buttons wrap one by one (Editor, Booking), the settings at the top of the test pages take four lines, tables, two-month calendar.
 
 ## 5. Code (last)
-- 9 of 133 documented parts are coded. Then the documentation site, the output check for agents, and brands (Flick, Ritual; a serif title option, size-matched backup fonts).
+- 9 of 176 documented parts are coded. Then the documentation site, the output check for agents, and brands (Flick, Ritual; a serif title option, size-matched backup fonts).
 - **"Uses" / "Used by" in every contract** (23 Dec, from hvpandya.com): filled by the contract script, never by hand (Dialog uses Panel Header; Panel Header is used by Dialog, Side Panel, Bottom Sheet). Tells agents what a component is made of, and tells us which contracts to re-check when a component changes. Can be done any time before the code.
 - **Check everything that uses a changed part** (23 Dec, from "Meet the agent team behind our design system": their tests passed while a change removed 64 px from every existing sidebar). Needs "Used by". Before merging a change to a shared part (Panel Header, Button Part, `.Field End`…): list every component that uses it, screenshot each one in Figma; in code, later, a visual comparison of every story. Part of the check, not a new rule.
 - **Code Connect** (23 Dec, Figma's "AI coding agents" guide): each component gets its Code Connect link when it is coded (Figma component ↔ React component, props mapped from the contract's Figma names), so agents reading Figma use our code instead of rebuilding it. Figma cites Coinbase: better adherence, ~22.5 % fewer tokens. **Comes after 6a:** once names and values match one rule, each mapping is mechanical (generated from the contract, no per-component translation).
