@@ -54,7 +54,7 @@ The new colours (five for drawings, one dark violet) are approved by Augustin (2
 ## In Figma
 - Foundations v0.9 (published 26 Dec): 7 variables, release note.
 - Components: Calendar Months `685:6028` · Shape `688:232` · Illustration `688:249` (page `688:2`) · Carousel Indicator `689:12636` · Feedback Form `689:13499` · Menu is now a set `689:10989`. Examples light and dark on each page.
-- **After v0.9 is published:** link the fills of Shape, Illustration and Spinner Shapes to `background/illustration/*`.
+- The fills of Shape, Illustration and Spinner Shapes are linked to `background/illustration/*`.
 
 ## Still open
 - **1, icon size in Icon Buttons:** the switch is on the test page.
