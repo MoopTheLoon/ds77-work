@@ -25,12 +25,12 @@
 13. Rich Text View in code: with the AI components or with code, whichever comes first
 
 ## 2. AI components
-- **Simple, and following what Augustin did for Sanofi** (structure and behaviour), drawn with DS:77. **Files updated 25 Dec, read:** `research/sanofi-update-25dec.md`. **Three groups: ~~1 conversation~~ ✅ 084 · ~~2 reasoning and sources~~ ✅ 088 · ← next 3 cards.**
+- **Simple, and following what Augustin did for Sanofi** (structure and behaviour), drawn with DS:77. **Files updated 25 Dec, read:** `research/sanofi-update-25dec.md`. **Three groups: ~~1 conversation~~ ✅ 084 · ~~2 reasoning and sources~~ ✅ 088 · ~~3 cards~~ ✅ 089, not needed: our Card and our parts.** Left: how a question looks (To validate).
 - Rows "AI · …" in the sheet, then Chat, built from them. Prompt Input = CB2 (063). Also: AI insight line (Flick), AI loading signature.
 
 ## 3. Decisions waiting
 - Dark: things on the frame (Work 096), with **cards on the grey frame: same grey in dark; Augustin sees an elevation problem, shadow or border (25 Dec)**, edge of overlays (097)
-- Light tinted band for page sections (R3), buttons on it (R11)
+- Light tinted band for page sections (R3) · ~~buttons on it (R11)~~ ✅ 089
 - Icon size in Icon Buttons (100) · Bold fills, warning orange (020)
 - Font (023), visual direction (026) · Button Group vs Segmented Control · Tables 14 / 16
 - Year / month jump in Calendar · **month view that shows what was done** (Ritual, real case) · Italic

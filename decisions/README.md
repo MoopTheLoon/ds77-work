@@ -98,6 +98,7 @@
 | 086 | **Floating Button Extra Small 40:** Carousel arrows (inside, centred on the picture), Back to latest, map buttons | 25 Dec 2026 | `086-floating-button-40.md` |
 | 087 | **Headers: one padding on every side:** 24 (Panel Header Medium, Page Header, Dialog, Side Panel), 16 (Small, Bottom Sheet, Popover); icon buttons 32, 4 apart, nothing over the padding | 26 Dec 2026 | `087-header-padding.md` |
 | 088 | **AI, reasoning and sources:** Reasoning (one light line that opens), Plan, Sources (list or Side Panel), ring when almost full, Status Tag that explains itself; actions 0 apart; Accordion 8 under the title, rounded hover in Boxed | 26 Dec 2026 | `088-ai-reasoning-sources.md` |
+| 089 | **Card looks** (Raised, Flat, Outline), **Button Surface** (white, for a coloured band), **no AI cards:** the assistant asks first, the button names the action, the card stays | 26 Dec 2026 | `089-card-looks-button-surface.md` |
 | — | Tooltip + Rich Tooltip (Work ✅ 050): inverse / raised, no arrow, one Link at most; **Tooltip padding 8 all round (18 Dec, 32 tall). 19 Dec: 4 from the trigger, above → below → shifted 8 from the screen edge, never cut (top layer); touch: long press in native apps, none on the web (Rich Tooltip opens on tap)**. Rules in the repo contracts `components/tooltip/`, `components/rich-tooltip/` | 15 Dec 2026 | Work 050 + contracts |
 | — | Palette rules R1–R12, data viz D1–D6 (v5) | 5 Dec 2026 | `../specs/colour-palette.md` |
 
