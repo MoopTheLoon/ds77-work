@@ -5,7 +5,7 @@
 ## What it is
 **Changed**
 - **Chip (18):** regular text; on = tint and check, no line.
-- **Floating Button (54):** the Large size (96) is removed. Breaking, nobody used it. `size/control/4xl` (96) is now used by nothing: keep it or remove it later.
+- **Floating Button (54):** the Large size (96) is removed. Breaking, nobody used it. `size/control/4xl` (96) is used by nothing now, but **stays** (Augustin, 26 Dec, 16:34).
 
 **New components**
 - **Calendar Months (7):** the title of the calendar opens the 12 months, arrows for the year.
@@ -36,6 +36,7 @@
 **Stay as today:** 11, 12, 16, 17, 30, 33, 43, 46, 47, 48, 50 part 2, 55, 56, 57.
 
 ## Claude's calls, to check
+The new colours (five for drawings, one dark violet) are approved by Augustin (26 Dec, 16:34).
 - **Five new tokens** `background/illustration/red · amber · blue · violet · green`: they point to palette colours we already have, the same in light and dark. Needed because a design never uses the palette directly.
 - The brand band in dark is a new palette value, `dark/violet/tint` #1f1830: the nearest steps were too vivid.
 - The bounce uses a spring we already had (expressive, spatial, fast), written as a curve of 400 ms on the web.
