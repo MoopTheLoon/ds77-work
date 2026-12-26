@@ -31,10 +31,8 @@
 ## 3. Decisions waiting
 **Order (Augustin, 26 Dec, 11:37): first the components left, the open decisions and the parked points, then Layouts.** Cards on the grey frame in dark go with Layouts.
 - ~~Components left before Layouts: AI answer versions and model choice, Tool Call detail, Chat, AI insight line~~ ✅ 093. **Components to design before Layouts: none left. Open decisions now, first the icon size in Icon Buttons.**
-- Light tinted band for page sections (R3) · ~~buttons on it (R11)~~ ✅ 089
-- Icon size in Icon Buttons (100) · Bold fills, warning orange (020)
-- Font (023), visual direction (026) · Button Group vs Segmented Control · Tables 14 / 16
-- Year / month jump in Calendar · **month view that shows what was done** (Ritual, real case) · Italic
+- ~~Tinted band, Button Group vs Segmented Control, Tables 16, month jump, italic, visual direction~~ ✅ 094.
+- **Open:** icon size in Icon Buttons (100, switch on the test page) · second round of 12 points on the points page, with the font (023), the warning orange (020) and the month view. The one list: the roadmap document.
 
 ## 4. Layouts (second last)
 - Dark: things on the frame (Work 096), with **cards on the grey frame: same grey in dark; Augustin sees an elevation problem, shadow or border (25 Dec)**, edge of overlays (097). Moved here by Augustin, 26 Dec.
