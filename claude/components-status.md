@@ -10,7 +10,7 @@
 | Group | Components |
 |---|---|
 | **Actions** | Button · Icon Button · Floating Button (081) · Toggle Button · Icon Toggle Button · Button Group · Split Button (all on Button Part) · Link (code) · Segmented Control · Toolbar · More Menu (pattern) · Context Menu (code-only contract) |
-| **Inputs and selection** | Text Input · Password Input · Search Input · Text Area · Phone Input · Number Input · OTP Input · Select · Menu (+ Footer) · Combobox · Date Input · Calendar · Date Picker · Input Group · Input Label · Checkbox · Radio · Switch (+ groups) · Chip (+ **Chip Row, 078**) · Selectable Card (+ Group) · Slider · **File Upload (066, 23 Dec)** |
+| **Inputs and selection** | Text Input · Password Input · Search Input · Text Area · Phone Input · Number Input · OTP Input · Select · Menu (+ Footer) · Combobox · **Power Search (091), 26 Dec** · Date Input · Calendar · Date Picker · Input Group · Input Label · Checkbox · Radio · Switch (+ groups) · Chip (+ **Chip Row, 078**) · Selectable Card (+ Group) · Slider · **File Upload (066, 23 Dec)** |
 | **Feedback and status** | Badge · Status Dot · Banner · Toast · Empty State · Tooltip · Rich Tooltip · Spinner · Skeleton · Progress Bar · Progress Circle |
 | **Navigation** | Tabs · Breadcrumbs · Pagination · Stepper · Nav Item · Side Navigation · Rail · Bottom Bar · Page Header · Top Bar |
 | **Containers and overlays** | Card · Divider · Accordion · Panel Header · Dialog · Side Panel · Bottom Sheet · Popover · Docked Panel · Resize Handle · Hover Card (067) · **Carousel (069) · Lightbox (070) · Command Palette (071) · Section Header (074), 24 Dec** |
@@ -25,7 +25,7 @@
 | 4 | Floating Button | ✅ 081 |
 | 4b | Pagination and Table, from the new Sanofi files | ✅ 083 |
 | 5 | AI components: conversation ✅ 084 · reasoning and sources · cards | 🟡 group 1 of 3 done |
-| 6 | Power Search | ⬜ |
+| 6 | Power Search | ✅ 091 |
 | 7 | Shape change on selection · Skeleton shimmer | ⬜ |
 | 7b | Shape loader, with the visual direction (Work 026) | ⬜ |
 | 8 | Layouts: Stack, Grid, Container, App Shell, Overlay 🟡, Scrollable Area, Navigation tabs, site header and footer | ⬜ second last |

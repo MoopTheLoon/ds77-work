@@ -102,7 +102,6 @@ Test: moop.studio, Flick (Inbox, Flick view), Ritual (Habits, One habit) rebuilt
 | **More Menu** | ✅ pattern | Icon Button + Menu (045). |
 | **Navigation tabs · Outline · Resize Handle** | 🟡 V1, Layouts | Outline = "On this page" for long pages and docs. Resize Handle decided (095 D3). |
 | **Overlay** | 🟡 **V1** (Augustin), Layouts | the layer above the page: scrim, elevation, focus handling, top layer; one primitive under Dialog, Side Panel, Bottom Sheet, Lightbox, Popover. Edge in dark = Work ⏳ 097. |
-| **Power Search** | **V2** | query builder with filter tokens; Search + Filter Chips cover V1. |
 | **Rich Text Editor** | ✅ built (057, 063) | built on Toolbar (083). |
 | **Scrollable Area** | 🟡 V1, code-only, Layouts | same scrollbar on every OS, edge fade / line when content is hidden, focusable for keyboard scrolling. |
 | **Segmented Control** | ✅ built 20 Dec (047) | one choice among 2–5 views, radio-group keys; sliding pill in code; no hover on the selected item. |
