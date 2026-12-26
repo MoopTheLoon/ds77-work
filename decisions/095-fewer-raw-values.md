@@ -19,4 +19,4 @@
 - In the export: `@colour|@opacity`. The CSS gets the final colour, because a DTCG reference can't carry an opacity.
 
 ## Built
-Foundations v0.9 (to publish), `ds77` PR #120.
+Foundations v0.9 (published 26 Dec), `ds77` PR #120 (merged).
