@@ -10,7 +10,7 @@
 | Group | Components |
 |---|---|
 | **Actions** | Button · Icon Button · Floating Button (081) · Toggle Button · Icon Toggle Button · Button Group · Split Button (all on Button Part) · Link (code) · Segmented Control · Toolbar · More Menu (pattern) · Context Menu (code-only contract) |
-| **Inputs and selection** | Text Input · Password Input · Search Input · Text Area · Phone Input · Number Input · OTP Input · Select · Menu (+ Footer) · Combobox · **Power Search (091), 26 Dec** · Date Input · Calendar (**+ Months 094, History 096**) · Date Picker · Input Group · Input Label · Checkbox · Radio · Switch (+ groups) · Chip (+ **Chip Row, 078**) · Selectable Card (+ Group) · Slider · **File Upload (066, 23 Dec)** |
+| **Inputs and selection** | Text Input · Password Input · Search Input · Text Area · Phone Input · Number Input · OTP Input · Select · Menu (+ Footer) · Combobox · **Power Search (091), 26 Dec** · Date Input · Calendar (**+ Months 094, History 096, 097**) · Date Picker · Input Group · Input Label · Checkbox · Radio · Switch (+ groups) · Chip (+ **Chip Row, 078**) · Selectable Card (+ Group) · Slider · **File Upload (066, 23 Dec)** |
 | **Feedback and status** | Badge · Status Dot · Banner · Toast · Empty State · Tooltip · Rich Tooltip · Spinner · Skeleton · Progress Bar · Progress Circle |
 | **Navigation** | Tabs · **Vertical Tabs (096), 26 Dec** · Breadcrumbs · Pagination · Stepper · Nav Item · Side Navigation · Rail · Bottom Bar · Page Header · Top Bar |
 | **Containers and overlays** | Card · Divider · Accordion · Panel Header · Dialog · Side Panel · Bottom Sheet · Popover · Docked Panel · Resize Handle · Hover Card (067) · **Carousel (069) · Lightbox (070) · Command Palette (071) · Section Header (074), 24 Dec** · **Carousel Indicator (094), 26 Dec** |
@@ -28,13 +28,13 @@
 | 6 | Power Search | ✅ 091 |
 | 7 | Skeleton shimmer (loading light) | ✅ 092 |
 | 7b | Visual direction: Shape, Illustration, Spinner Shapes · points decided on 26 Dec | ✅ 094 |
-| 7c | Points decided, second round | ✅ 096 |
+| 7c | Points decided, second round | ✅ 096, 097 |
 | 8 | Layouts: Stack, Grid, Container, App Shell, Overlay 🟡, Scrollable Area, Navigation tabs, site header and footer | ⬜ second last |
 | 9 | Code | ⬜ last |
 
 ## Parked points on built components
 - Whole items parked (Augustin, 26 Dec): shape change on selection.
-- Open: Icon Button, icon size (Work 100), and the font of the text, two switches on the test page. All other points are closed.
+- Open: icons without 16 (097), switch "Icons" on the test page. The font stays Geist. All other points are closed.
 
 ## Foundations
 Color · Base · Breakpoint · Density · Tone · Surface · Type: ✅, v0.5 published 24 Dec (see-through grey, 068). ⏸ tinted band for page sections (R3).

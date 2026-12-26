@@ -33,7 +33,8 @@
 - ~~Components left before Layouts: AI answer versions and model choice, Tool Call detail, Chat, AI insight line~~ ✅ 093. **Components to design before Layouts: none left. Open decisions now, first the icon size in Icon Buttons.**
 - ~~Tinted band, Button Group vs Segmented Control, Tables 16, month jump, italic, visual direction~~ ✅ 094.
 - ~~Second round of points: month view, AI Label, vertical tabs, dark Toast, warning orange (stays)~~ ✅ 096.
-- **Open:** icon size in Icon Buttons (100) and the font of the text (023), two switches on the test page. The one list: the roadmap document.
+- ~~Font of the text (023)~~ ✅ Geist stays (097).
+- **Open:** icons without 16 (097, replaces 100), switch "Icons" on the test page. The one list: the roadmap document.
 
 ## 4. Layouts (second last)
 - Dark: things on the frame (Work 096), with **cards on the grey frame: same grey in dark; Augustin sees an elevation problem, shadow or border (25 Dec)**, edge of overlays (097). Moved here by Augustin, 26 Dec.
