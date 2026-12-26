@@ -5,7 +5,7 @@
 ## ▶ Now
 - **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, one heading scale everywhere (32 to 14, corrected 23 Dec), `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
 - **Tag Mono (065) built.** PR #92 and #93 merged.
-- **Publishing Components:** no need for now (Augustin, 24 Dec); never published yet. Its release note is up to date (24 Dec).
+- **Components is published** (Augustin, 26 Dec). Status Dot and other sets changed since: publish again at the next round.
 - **064 closed.** Tables stay at 14; a 16 size waits for a real case.
 - **Order (Augustin, 23 Dec):** smaller components one by one → AI (after he updates the Sanofi files) → waiting decisions → Layouts → code last. See `roadmap.md`.
 - **File Upload (066) built** in Figma (page `554:866`), test page, contracts, PR #95 merged.
@@ -43,7 +43,7 @@
 - **Before proposing a change to an existing component, read "Rejected" in its decision** (Accordion hover, 26 Dec).
 - **#111 merged by him (26 Dec).** **Card Look (Raised, Flat, Outline), Button / Surface (`668:1584`), approval example in Conversation (089) built** in Figma, test page, contracts, PR #112 merged. No AI cards.
 - **Glow, question, capitals (090) built (26 Dec)** in Figma (`opacity/halo` in Foundations, Status Dot, Conversation: Asking a question `669:7500` light, `669:7807` dark), test page, contracts. `ds77` PR #113 merged. Foundations v0.8 published, Halo layer `441:11` linked to `opacity/halo`. To validate is empty.
-- **Next: Power Search**, options on the test page first.
+- **Power Search: three options on the test page (26 Dec), waits for his pick.** A in the field, one chip (my pick) · B in the field, chip in parts (field + is / is not, then value) · C under the field with a Filter button. All three: several values in one chip, every filter must match. Not included: "or" between filters, saved filters.
 - **moop.studio page:** pictures and logos come from his site, typed title, sections that rise, light / dark menu.
 - He still has to accept the Foundations update inside the Components file.
 
