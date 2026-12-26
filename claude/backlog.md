@@ -179,3 +179,4 @@ Every source and what we took from it: `../research/sources.md`.
 4. **Carousel snapping to the start** (19 Dec).
 5. **Pierre Karanfilovic's tools** (20 Dec, pierrekaranfilovic.com/tools): responsive workshop (Layouts), localization test (RTL / long text), token inspector, contrast matrix. Handy references, not dependencies.
 6. **"Badges, pills, chips & tags: which ones should I be able to click?"** (20 Dec): our 028 model already matches; use its quick test for the statuses work.
+- **AI, "What went wrong" after a bad answer** (dropped for now, Augustin, 26 Dec): reasons as chips, a text area, in a card below the answer, never a dialog.
