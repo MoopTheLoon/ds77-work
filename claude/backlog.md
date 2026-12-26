@@ -26,7 +26,6 @@ To edit: `crontab -e`, `i`, paste, `Esc`, `:wq`. Cron needs Full Disk Access (Sy
 - **Real screens R1–R15 (21 Dec):** below.
 - **Bold fills / warning orange (Work ⏳ 020, parked).** Font (Work ⏳ 023). Visual direction, shape loaders (Work ⏳ 026).
 - Vertical tabs with Side Navigation.
-- **Skeleton shimmer:** later, one effect.
 - **Side Navigation items: end padding vs radius** (with Layouts).
 - **Tone and Surface in code:** nested `data-theme` resets them.
 - Menu Item Start as a part with a Type? Banner in a pane corner (Layouts).

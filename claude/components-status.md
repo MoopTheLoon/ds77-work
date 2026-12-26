@@ -26,7 +26,7 @@
 | 4b | Pagination and Table, from the new Sanofi files | ✅ 083 |
 | 5 | AI components: conversation ✅ 084 · reasoning and sources · cards | 🟡 group 1 of 3 done |
 | 6 | Power Search | ✅ 091 |
-| 7 | Skeleton shimmer | ⬜ |
+| 7 | Skeleton shimmer (loading light) | ✅ 092 |
 | 7b | Shape loader, with the visual direction (Work 026) | ⬜ |
 | 8 | Layouts: Stack, Grid, Container, App Shell, Overlay 🟡, Scrollable Area, Navigation tabs, site header and footer | ⬜ second last |
 | 9 | Code | ⬜ last |
