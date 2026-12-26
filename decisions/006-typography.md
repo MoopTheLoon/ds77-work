@@ -5,6 +5,7 @@
 **Decided:** 6 Dec 2026, Augustin. From draft 007. Page: "DS:77 typography".
 **Changes 003:** headings no longer change with the screen; only display (and numeral) do.
 **Amended:** 13 Dec 2026 (Augustin, "do all") — letter spacing is now tokens (`type/*/letter-spacing`, px, per breakpoint for display / numeral), linked to the text styles; font stacks with fallbacks in code (decision 026 work).
+**Amended:** 26 Dec 2026 (095) — letter spacing of headings is 0; only display and numeral follow the formula.
 
 ## Families and weights (Brand layer)
 Each brand sets its families and weights. Default brand:

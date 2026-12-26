@@ -1,6 +1,6 @@
 # DS:77 — status (26 Dec 2026)
 
-**Rules and decisions: `decisions/README.md` (001–094). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
+**Rules and decisions: `decisions/README.md` (001–095). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
 ## ▶ Now
 - **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, one heading scale everywhere (32 to 14, corrected 23 Dec), `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
@@ -47,6 +47,7 @@
 - **Loading light (092) built (26 Dec):** Skeleton, "Thinking…" (AI Message, Running) and the first line of Reasoning (new Show Icon), no Spinner. Figma example `679:1734`, test page (Skeleton, AI messages), contracts, `spec/foundations/motion.md`. `ds77` PR #116 merged, PR #117 (Reasoning) merged, then he publishes Components (091 and 092). To validate is empty. 
 - **Last AI pieces (093) built (26 Dec):** AI Message `Show Versions`, Reasoning example "Tool Detail", Conversation example "Giving advice"; test page (AI messages, Reasoning). `ds77` PR #118 merged, Components published (091 to 093).
 - **Points decided (094) built (26 Dec)** in Figma, test page, contracts, spec (new `visual-direction.md`). `ds77` PR #119 waits for Augustin. Then he publishes Foundations v0.9, then Components. **After v0.9: link the fills of Shape, Illustration and Spinner Shapes to `background/illustration/*`.** Open: icon size (switch on the test page), the second round of 12 points (points page), then Layouts.
+- **Fewer raw values (095) built (26 Dec)** in Foundations v0.9 (to publish), spec, tokens: `ds77` PR #120, on top of #119. Publish Foundations v0.9 once, after both are merged. Test page: `ds77.css` to refresh (heading letter spacing 0).
 - **moop.studio page:** pictures and logos come from his site, typed title, sections that rise, light / dark menu.
 - He still has to accept the Foundations update inside the Components file.
 

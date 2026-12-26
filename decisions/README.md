@@ -104,6 +104,7 @@
 | 092 | **Loading light:** one light crosses a group of Skeletons in 2 seconds, the same light on "Thinking…" and the first line of Reasoning, without Spinner; still when motion is off | 26 Dec 2026 | `092-loading-light.md` |
 | 093 | **Last AI pieces:** a tool step opens on Sent and Received (Code Blocks); previous / next answer in the actions of AI Message; advice from AI as a line, or a Discovery Banner | 26 Dec 2026 | `093-ai-last-pieces.md` |
 | 094 | **Points decided on 26 Dec:** visual direction (Shape, Illustration), page band, small bounce, Chip, Calendar Months, Table Large and editing, Menu Blocks, Carousel Indicator, Feedback Form, saved filters; Floating Button Large removed | 26 Dec 2026 | `094-points-decided.md` |
+| 095 | **Fewer raw values:** scrim and shadows linked (neutral 96 + opacity); link what comes from a scale, one-of-a-kind values stay raw; heading letter spacing 0; illustration colours kept (40, amber 30, violet 50) | 26 Dec 2026 | `095-fewer-raw-values.md` |
 | — | Tooltip + Rich Tooltip (Work ✅ 050): inverse / raised, no arrow, one Link at most; **Tooltip padding 8 all round (18 Dec, 32 tall). 19 Dec: 4 from the trigger, above → below → shifted 8 from the screen edge, never cut (top layer); touch: long press in native apps, none on the web (Rich Tooltip opens on tap)**. Rules in the repo contracts `components/tooltip/`, `components/rich-tooltip/` | 15 Dec 2026 | Work 050 + contracts |
 | — | Palette rules R1–R12, data viz D1–D6 (v5) | 5 Dec 2026 | `../specs/colour-palette.md` |
 
@@ -192,7 +193,8 @@ Test frames (options drawn before deciding): Figma "DS:77 Work", one page per de
 - One ratio 1.2. Only display and numeral change with the screen (one step up on tablet and wider). Headings fixed on every screen.
 - **Text by place (064):** apps 14, websites with little text 16, blog articles 18. **Headings, one scale everywhere:** H1 32 · H2 28 · H3 24 · H4 20 · H5 16 · H6 14; stop at H4 in blog articles. A component picks its style by space: app page title 24, dialog 20, card 16. Display = hero titles, and section titles on websites (074), never in apps.
 - **Around a title (064):** small label above = `label/sm`, `text/subtle`, sentence case; one coloured word or short phrase at most, `text/brand/default`, display and heading styles only.
-- Letter spacing: display font −1.33 × log₂(size ÷ 24) % above 24 px; text 0.
+- Letter spacing: display and numeral −1.33 × log₂(size ÷ 24) %; everything else 0, headings included (095).
+- **Link or raw (095):** a value from a scale is linked, colours with an opacity included; one-of-a-kind values stay raw (breakpoints, columns, max width, dialog widths, calculated letter spacing).
 - Tabular figures off by default; on for numeral, tables, amounts in lists, numbered lists, changing numbers, chart axes. (Not on badge counts: 17 Dec, Augustin.)
 - **Link styles (022):** `link/sm/default · md · lg` and `/strong` = the body styles, underlined (native underline survives the Label property link in Figma).
 - Smallest size 12 (`body/xs` 12/16, added 7 Dec for help text, messages, counters, tooltips); paragraph line height 1.5; rem units; no all caps (exceptions, mono font only: Tag Mono, 065; small titles on a website, sometimes, not a rule, 090), no justified text.
