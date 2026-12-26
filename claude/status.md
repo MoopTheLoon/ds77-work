@@ -39,7 +39,7 @@
 - **Floating Button Extra Small 40 (086) built**: Figma, test page, contracts, PR #111. Used by Carousel On Pictures and Back to latest.
 - **Header padding (087, version D) built**: Panel Header, Page Header, Dialog, Side Panel, Popover, Bottom Sheet, in Figma, test page (measured), contracts. **PR #111 is complete (084 to 087), waits for his merge.** To validate is empty.
 - **Keyboard fix (26 Dec):** in Dialog, Side Panel, Bottom Sheet, content that scrolls is a Tab stop. Test page and contracts, PR #111. Nothing in Figma.
-- **AI group 2, round 3 on the test page (26 Dec, To validate), nothing in Figma yet.** Decided by Augustin: Reasoning = Line, one line while it works · Sources = List or Side Panel, a choice, no rule · almost full = ring on the right of the Prompt Input, no number, from 80 %; full = Send becomes "Start a new one" · how sure = Status Tag without a help button (info on hover, focus, tap) or in the Sources button, a choice, only when there is something to check · "What went wrong" dropped for now (backlog). Still to pick: space between the actions under messages 0 / 2 / 4 (0 shown) · Accordion space between title and text, today 0 / 4 / 8. **Accordion hover: he already declined the pill and the hover that bleeds (042). Read "Rejected" before proposing.** Then build all in Figma.
+- **AI group 2, round 3 on the test page (26 Dec, To validate), nothing in Figma yet.** Decided by Augustin: Reasoning = Line, one line while it works · Sources = List or Side Panel, a choice, no rule · almost full = ring on the right of the Prompt Input, no number, from 80 %; full = Send becomes "Start a new one" · how sure = Status Tag without a help button (info on hover, focus, tap) or in the Sources button, a choice, only when there is something to check · "What went wrong" dropped for now (backlog). Source row (26 Dec, 09:51): the same in the list and in the side panel, 12 above and below, 4 between title and site, sentence used = an option (off by default) with 8 above; its arrow sits on the same line as the close button or the chevron above. Still to pick: space between the actions under messages 0 / 2 / 4 (0 shown) · Accordion space between title and text, today 0 / 4 / 8. **Accordion hover: he already declined the pill and the hover that bleeds (042). Read "Rejected" before proposing.** Then build all in Figma.
 - **Then:** AI group 3, cards. He still has to accept the Foundations update inside the Components file.
 
 ## How we work
@@ -78,6 +78,7 @@
 ## Learned
 - **A general `:focus-visible {position: relative}` moves anything placed with `fixed` or `absolute` (25 Dec):** give it its position back on focus.
 - **Test page:** `.chat .log ol` styles every list inside a conversation, and `.cxm` is the context menu: check names before adding (26 Dec).
+- **Test page:** in a comparison, measure each version before showing it (the Boxed accordion stayed at 0 in all three columns, 26 Dec).
 - **Test page:** no container query on a preview box with a grid inside (the page took 23 s to load, 24 Dec). Check speed with `/tmp/perf2.py`-style runs; the first second is always slow.
 - **`findOne` by layer name can catch a layer inside a nested instance** (Link has a "Label"): skip instance children (24 Dec).
 - **Test page: never use `a`, `b`, `c` as variant class names** (`.b` is our Button): use a prefix (24 Dec, twice).
