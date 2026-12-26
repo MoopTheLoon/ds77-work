@@ -20,7 +20,7 @@
 
 **AI (section 2) ✅ done 26 Dec. ← next:**
 
-11. Power Search
+11. ~~Power Search~~ ✅ built 26 Dec (091)
 12. Shape change on selection · Skeleton shimmer (the shape loader moved to 6d, with the visual direction, Augustin, 26 Dec)
 13. Rich Text View in code: with the AI components or with code, whichever comes first
 
