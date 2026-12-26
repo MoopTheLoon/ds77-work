@@ -4,6 +4,7 @@
 **Page:** https://claude.ai/artifact/1BDrbF722eqy5UwsfiurQv · Research log: `docs/drafts/006-elevation.md`
 **Amended:** 6 Dec 2026 by 009 — 94/96 confirmed after the layout test. New `frame` surface: grey 5 (light) / 90 (dark), for the app frame around content (tonal, like Google Calendar). Flat option: one surface, regions split by lines.
 **Revised:** 5 Dec 2026, Augustin — dark page 94, recessed 96, raised 90, overlay 85 (was 95 / 90 / 85 / 80). Layered shadows tested (B: 3 layers; C: 1px ring instead of the halo): no visible gain, shadows stay as agreed (A).
+**Amended:** 26 Dec 2026 (095) — scrim and shadow colours are links: neutral 96 + an opacity token. Same values.
 
 ## What
 A level = four things that always go together: **surface** (grade per mode) + **shadow** + **border rule** + **layer** (stacking order, code only).
