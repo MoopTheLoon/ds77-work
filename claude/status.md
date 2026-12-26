@@ -1,6 +1,6 @@
 # DS:77 — status (26 Dec 2026)
 
-**Rules and decisions: `decisions/README.md` (001–095). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
+**Rules and decisions: `decisions/README.md` (001–096). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
 ## ▶ Now
 - **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, one heading scale everywhere (32 to 14, corrected 23 Dec), `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
@@ -46,7 +46,8 @@
 - **Power Search (091) built (26 Dec)** in Figma (page `674:3547`; sets Power Search `674:4129`, Power Search Filter `674:3744`, Power Search Condition `674:4178`; examples light and dark), test page (after Combobox), 3 contracts. `ds77` PR #114 merged. **Chip hover (11:17):** the original Chip rule stays, Power Search follows it; Input Chip hover on the × only. PR #115 merged.
 - **Loading light (092) built (26 Dec):** Skeleton, "Thinking…" (AI Message, Running) and the first line of Reasoning (new Show Icon), no Spinner. Figma example `679:1734`, test page (Skeleton, AI messages), contracts, `spec/foundations/motion.md`. `ds77` PR #116 merged, PR #117 (Reasoning) merged, then he publishes Components (091 and 092). To validate is empty. 
 - **Last AI pieces (093) built (26 Dec):** AI Message `Show Versions`, Reasoning example "Tool Detail", Conversation example "Giving advice"; test page (AI messages, Reasoning). `ds77` PR #118 merged, Components published (091 to 093).
-- **Points decided (094) built (26 Dec)** in Figma, test page, contracts, spec (new `visual-direction.md`). `ds77` PR #119 merged, Foundations v0.9 published, drawings linked to `background/illustration/*` in Figma (26 Dec, 18:05). **Augustin publishes Components.** `ds77` PR #121 (notes only) waits for Augustin. Open: icon size (switch on the test page), the second round of 12 points (points page), then Layouts.
+- **Points decided (094) built (26 Dec)** in Figma, test page, contracts, spec (new `visual-direction.md`). `ds77` PR #119 merged, Foundations v0.9 published, drawings linked to `background/illustration/*` in Figma (26 Dec, 18:05). `ds77` PR #121 merged.
+- **Second round (096) built (26 Dec)** in Figma, test page, contracts, spec. **`ds77` PR #122 waits for Augustin, then Augustin publishes Components once** (094, the linked drawings and 096 together). Open: icon size and the font of the text (two switches on the test page), then Layouts.
 - **Fewer raw values (095) built (26 Dec)** in Foundations, spec, tokens. `ds77` #119 and #120 merged, **Foundations v0.9 published** (26 Dec, 17:56). Test page refreshed.
 - **moop.studio page:** pictures and logos come from his site, typed title, sections that rise, light / dark menu.
 - He still has to accept the Foundations update inside the Components file.

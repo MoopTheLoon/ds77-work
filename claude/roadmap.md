@@ -21,7 +21,7 @@
 **AI (section 2) ✅ done 26 Dec. ← next:**
 
 11. ~~Power Search~~ ✅ built 26 Dec (091)
-12. ~~Skeleton shimmer~~ ✅ built 26 Dec (092). Parked by Augustin, 26 Dec: shape change on selection, AI Label (the shape loader moved to 6d, with the visual direction, Augustin, 26 Dec)
+12. ~~Skeleton shimmer~~ ✅ built 26 Dec (092). Parked by Augustin, 26 Dec: shape change on selection (AI Label built since, 096) (the shape loader moved to 6d, with the visual direction, Augustin, 26 Dec)
 13. Rich Text View in code: with the AI components or with code, whichever comes first
 
 ## 2. AI components
@@ -32,7 +32,8 @@
 **Order (Augustin, 26 Dec, 11:37): first the components left, the open decisions and the parked points, then Layouts.** Cards on the grey frame in dark go with Layouts.
 - ~~Components left before Layouts: AI answer versions and model choice, Tool Call detail, Chat, AI insight line~~ ✅ 093. **Components to design before Layouts: none left. Open decisions now, first the icon size in Icon Buttons.**
 - ~~Tinted band, Button Group vs Segmented Control, Tables 16, month jump, italic, visual direction~~ ✅ 094.
-- **Open:** icon size in Icon Buttons (100, switch on the test page) · second round of 12 points on the points page, with the font (023), the warning orange (020) and the month view. The one list: the roadmap document.
+- ~~Second round of points: month view, AI Label, vertical tabs, dark Toast, warning orange (stays)~~ ✅ 096.
+- **Open:** icon size in Icon Buttons (100) and the font of the text (023), two switches on the test page. The one list: the roadmap document.
 
 ## 4. Layouts (second last)
 - Dark: things on the frame (Work 096), with **cards on the grey frame: same grey in dark; Augustin sees an elevation problem, shadow or border (25 Dec)**, edge of overlays (097). Moved here by Augustin, 26 Dec.
