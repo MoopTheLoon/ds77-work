@@ -18,14 +18,14 @@
 9. ~~Floating button~~ ✅ built 25 Dec (081)
 10. ~~Pagination and Table~~ ✅ built 25 Dec (083)
 
-**← next: AI (section 2), moved up by Augustin on 25 Dec. After AI:**
+**AI (section 2) ✅ done 26 Dec. ← next:**
 
 11. Power Search
 12. Shape loader · shape change on selection · Skeleton shimmer
 13. Rich Text View in code: with the AI components or with code, whichever comes first
 
 ## 2. AI components
-- **Simple, and following what Augustin did for Sanofi** (structure and behaviour), drawn with DS:77. **Files updated 25 Dec, read:** `research/sanofi-update-25dec.md`. **Three groups: ~~1 conversation~~ ✅ 084 · ~~2 reasoning and sources~~ ✅ 088 · ~~3 cards~~ ✅ 089, not needed: our Card and our parts.** Left: how a question looks (To validate).
+- **Simple, and following what Augustin did for Sanofi** (structure and behaviour), drawn with DS:77. **Files updated 25 Dec, read:** `research/sanofi-update-25dec.md`. **Three groups: ~~1 conversation~~ ✅ 084 · ~~2 reasoning and sources~~ ✅ 088 · ~~3 cards~~ ✅ 089, not needed: our Card and our parts.** Question: ✅ 090.
 - Rows "AI · …" in the sheet, then Chat, built from them. Prompt Input = CB2 (063). Also: AI insight line (Flick), AI loading signature.
 
 ## 3. Decisions waiting
