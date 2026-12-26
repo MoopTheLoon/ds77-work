@@ -43,7 +43,7 @@
 - **Before proposing a change to an existing component, read "Rejected" in its decision** (Accordion hover, 26 Dec).
 - **#111 merged by him (26 Dec).** **Card Look (Raised, Flat, Outline), Button / Surface (`668:1584`), approval example in Conversation (089) built** in Figma, test page, contracts, PR #112 merged. No AI cards.
 - **Glow, question, capitals (090) built (26 Dec)** in Figma (`opacity/halo` in Foundations, Status Dot, Conversation: Asking a question `669:7500` light, `669:7807` dark), test page, contracts. `ds77` PR #113 merged. Foundations v0.8 published, Halo layer `441:11` linked to `opacity/halo`. To validate is empty.
-- **Power Search: three options on the test page (26 Dec), waits for his pick.** A in the field, one chip (my pick) · B in the field, chip in parts (field + is / is not, then value) · C under the field with a Filter button. All three: several values in one chip, every filter must match. Not included: "or" between filters, saved filters.
+- **Power Search: A picked (26 Dec, 10:59):** filters in the field, one chip each ("Status: Done"), "is / is not" in the menu. B (chip in parts) and C (under the field) rejected. **Waits for his pick on the chip hover**, which was not the same left and right: 1 two halves, 2 two inner round shapes, 2 px inside (my pick). Then Figma, contract, decision 091. Several values in one chip, every filter must match. Not included: "or" between filters, saved filters.
 - **moop.studio page:** pictures and logos come from his site, typed title, sections that rise, light / dark menu.
 - He still has to accept the Foundations update inside the Components file.
 
