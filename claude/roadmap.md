@@ -26,11 +26,11 @@
 
 ## 2. AI components
 - **Simple, and following what Augustin did for Sanofi** (structure and behaviour), drawn with DS:77. **Files updated 25 Dec, read:** `research/sanofi-update-25dec.md`. **Three groups: ~~1 conversation~~ ✅ 084 · ~~2 reasoning and sources~~ ✅ 088 · ~~3 cards~~ ✅ 089, not needed: our Card and our parts.** Question: ✅ 090.
-- Rows "AI · …" in the sheet, then Chat, built from them. Prompt Input = CB2 (063). Also: AI insight line (Flick), AI loading signature.
+- Rows "AI · …" in the sheet, then Chat, built from them. Prompt Input = CB2 (063). ~~AI insight line (Flick)~~ ✅ 093. Also: AI loading sign, with the visual direction (6d).
 
 ## 3. Decisions waiting
 **Order (Augustin, 26 Dec, 11:37): first the components left, the open decisions and the parked points, then Layouts.** Cards on the grey frame in dark go with Layouts.
-- Components left before Layouts: AI answer versions and model choice, Tool Call detail, Chat row, AI insight line
+- ~~Components left before Layouts: AI answer versions and model choice, Tool Call detail, Chat, AI insight line~~ ✅ 093. **Components to design before Layouts: none left. Open decisions now, first the icon size in Icon Buttons.**
 - Light tinted band for page sections (R3) · ~~buttons on it (R11)~~ ✅ 089
 - Icon size in Icon Buttons (100) · Bold fills, warning orange (020)
 - Font (023), visual direction (026) · Button Group vs Segmented Control · Tables 14 / 16

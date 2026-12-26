@@ -61,7 +61,7 @@ Test: three real products rebuilt on the coded test pages (https://claude.ai/art
 - **List Item** with leading / trailing slots and a two-line clamp.
 - **Labelled Icon Button** (icon + label under it).
 - **Image stack**.
-- **AI marker / insight** line (ties to the AI components work).
+- ~~**AI marker / insight** line~~ ✅ 093.
 - **A second brand in code** (orange) and a **serif** option in the Brand layer (006: families per brand).
 
 ---
