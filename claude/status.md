@@ -1,6 +1,6 @@
 # DS:77 — status (26 Dec 2026)
 
-**Rules and decisions: `decisions/README.md` (001–088). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
+**Rules and decisions: `decisions/README.md` (001–089). Read it before changing anything.** Order of work: `roadmap.md`. Kept for later: `backlog.md`. Status of every component: the roadmap sheet (https://claude.ai/artifact/QK3Guf8eLsa2FZtFHSz6rb). This file: where we are, how we work, what we learned. **Updated after each subject.**
 
 ## ▶ Now
 - **Done 22 Dec:** the whole 21 Dec review (059–063), then **text components (064)**: text 14 / 16 / 18 by place, one heading scale everywhere (32 to 14, corrected 23 Dec), `caption` removed, Rich Text View and Blockquote sizes, Page Header 24, Link / Inline Code / Keyboard Key / Blockquote / Text List / Visually Hidden in code.
@@ -41,7 +41,10 @@
 - **Keyboard fix (26 Dec):** in Dialog, Side Panel, Bottom Sheet, content that scrolls is a Tab stop. Test page and contracts, PR #111. Nothing in Figma.
 - **AI, reasoning and sources (088) built (26 Dec)** in Figma (pages Reasoning `663:1838`, Sources `663:1839`; sets Reasoning `664:227`, Reasoning Activity `664:70`, .Reasoning Status `664:31`, Plan `664:232`, Sources Button `665:536`, Source Row `665:689`, Source List `666:92`), test page (group AI), contracts, PR #111. AI Message: Show Reasoning, Show Status, Show Sources, Show Source List. Prompt Input: Show Length, State Full. Status Tag: Static Hovered and Focused. Accordion: 8, rounded hover in Boxed. **PR #111 holds 084 to 088, waits for his merge.** To validate is empty.
 - **Before proposing a change to an existing component, read "Rejected" in its decision** (Accordion hover, 26 Dec).
-- **Then:** AI group 3, cards. He still has to accept the Foundations update inside the Components file.
+- **#111 merged by him (26 Dec).** **Card Look (Raised, Flat, Outline), Button / Surface (`668:1584`), approval example in Conversation (089) built** in Figma, test page, contracts, new `ds77` PR open, branch `card-looks-button-surface`, waits for his merge. No AI cards.
+- **To validate (26 Dec):** how a question looks (A buttons, B radios, C list) · Status Dot halo see-through (16, 24, 32 %). Then Power Search.
+- **moop.studio page:** pictures and logos come from his site, typed title, sections that rise, light / dark menu.
+- He still has to accept the Foundations update inside the Components file.
 
 ## How we work
 - **One conversation for components** (Augustin, 22 Dec), one subject at a time, simple words.
