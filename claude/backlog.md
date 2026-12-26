@@ -135,6 +135,8 @@ Parked on purpose. Options in Work before any change.
 | **AI components** (Augustin, 21 Dec 04:39) | after the smaller components; Sanofi files updated and read 25 Dec. Simple, following his Sanofi work. Research in Work from the Sanofi page (AI [Sanofi]) + other sources; rows in the roadmap sheet. **Prompt Input** = CB2 (063). Not started. |
 | **Rich Text View in code** | designed, not coded yet: takes Markdown, shows it with our components. Useful for AI messages. |
 | **Avatar Group Small: 20 px to click** (Augustin, 24 Dec: keep as is) | parked. The overlap leaves 20 px of each avatar to click; AA asks 24. Idea: pictures that touch instead of covering each other, at that size only. |
+| **AI Label** (Augustin, 26 Dec) | parked. A mark for AI content that opens an explanation. |
+| **Shape change on selection** (Augustin, 26 Dec) | parked. Corners change when Toggle Button, Segmented Control or Chip is on. Refused for chips on 14 Dec. |
 | **Carousel position line** (Augustin, 24 Dec) | parked. Our track below the row, with "1–3 of 8" and the arrows (069, option C). |
 | **File cards** (Augustin, 23 Dec) | parked. File Upload as cards (picture on top). Open: where the progress sits so every card keeps one height; tried on the picture, and under the text. |
 | **Small file row** | for comments and AI attachments: 48 tall, padding 4. With the AI components. |

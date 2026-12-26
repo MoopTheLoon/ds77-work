@@ -21,7 +21,7 @@
 **AI (section 2) ✅ done 26 Dec. ← next:**
 
 11. ~~Power Search~~ ✅ built 26 Dec (091)
-12. Shape change on selection · Skeleton shimmer (the shape loader moved to 6d, with the visual direction, Augustin, 26 Dec)
+12. Skeleton shimmer. Parked by Augustin, 26 Dec: shape change on selection, AI Label (the shape loader moved to 6d, with the visual direction, Augustin, 26 Dec)
 13. Rich Text View in code: with the AI components or with code, whichever comes first
 
 ## 2. AI components
@@ -64,7 +64,7 @@ Steps: naming options on a Work page (Augustin decides, e.g. `showIcon` vs "icon
 **6c. More expressive components (Augustin, 25 Dec).** Which ones, and how. Few moments, never on everyday controls; expressive motion tokens (010), reduced motion always. First ideas, to test live on the test page:
 - **Done moments:** Checkbox, done button, Switch: the check draws itself, a small bounce. Toast success: the icon pops in.
 - **Loading:** Spinner with changing shapes, Skeleton shimmer (point 12), an AI thinking sign of our own.
-- **Selection:** Toggle Button, Segmented Control, Chip: the corners change shape when on.
+- **Selection:** ⏸ parked (Augustin, 26 Dec). Toggle Button, Segmented Control, Chip: the corners change shape when on.
 - **Big moments:** Empty State with a drawing, Progress Circle that celebrates 100 %, Stepper finish, a Ritual streak.
 - **Marketing:** Carousel, Logo Strip, big titles with GT Flexa, coloured Cards and Sections.
 - Goes with the visual direction and its shapes (6d).

@@ -26,12 +26,13 @@
 | 4b | Pagination and Table, from the new Sanofi files | ✅ 083 |
 | 5 | AI components: conversation ✅ 084 · reasoning and sources · cards | 🟡 group 1 of 3 done |
 | 6 | Power Search | ✅ 091 |
-| 7 | Shape change on selection · Skeleton shimmer | ⬜ |
+| 7 | Skeleton shimmer | ⬜ |
 | 7b | Shape loader, with the visual direction (Work 026) | ⬜ |
 | 8 | Layouts: Stack, Grid, Container, App Shell, Overlay 🟡, Scrollable Area, Navigation tabs, site header and footer | ⬜ second last |
 | 9 | Code | ⬜ last |
 
 ## Parked points on built components
+- Whole items parked (Augustin, 26 Dec): AI Label, shape change on selection.
 - Icon Button: icon size (Work 100). Button Group vs Segmented Control.
 - Files as cards (066). Small file row: with AI.
 - Calendar: quick jump to a month or year, native picker on phones. Tables 16. Italic.
