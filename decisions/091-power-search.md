@@ -1,6 +1,6 @@
 # 091 — Power Search
 
-**26 Dec 2026, decided by Augustin** (10:59 version A, 11:01 hover 2). Uses 017, 028, 061.
+**26 Dec 2026, decided by Augustin** (10:59 version A, 11:17 hover). Uses 017, 028, 061.
 
 A search with its filters inside the field.
 
@@ -12,9 +12,12 @@ A search with its filters inside the field.
 - Chips 24 in Small and Medium, 32 in Large, like Combobox (061). At least 64 to type.
 
 ## Hover of a chip with two buttons
-- Name and × have the **same** hover: a round shape, 2 inside the edge, 8 % (pressed 16 %). Focus ring around that shape.
-- Both take the full height of the chip.
-- **Why:** before, the left side was a pill that stopped before the ×, and the × had its own full circle.
+- **It follows the Chip (028, 061):** the × is our 24 button and its hover is the button. To the edge in the 24 chip, 4 inside in the 32 one.
+- The name does the same as the ×: same height, same round shape, 8 % (pressed 16 %). 8 before and after the text. Focus ring inside each button.
+- **Why:** one rule for every chip. First version: a pill that stopped before the ×, not the same left and right.
+
+## Chip, Input
+- Hover and pressed are on the × only. The whole chip had one in Figma, but its name does nothing on click. Keyboard focus stays on the whole chip.
 
 ## Parts
 - **Power Search**, **Power Search Filter**, **Power Search Condition**. The filter is its own part and not a new Chip option: it has two buttons, only lives here, and Chip stays simple.
@@ -22,8 +25,8 @@ A search with its filters inside the field.
 ## Rejected
 - **B:** chip cut in parts (name, is, value, each clickable): heavier, more Tab stops.
 - **C:** filters under the field, with a Filter button.
-- **Hover 1:** each side fills its half of the chip, to the edge.
+- **Hover 1:** each side fills its half of the chip, with a straight line in the middle.
+- **Hover 2:** round shapes 2 inside the edge, in Power Search and Combobox. Picked at 11:01, then dropped at 11:12: the Chip rule stays.
 
 ## Open
 - "or" between two filters, and saved filters: when a real case needs them.
-- Combobox chips keep the × of 061 (a full 24 circle on hover).
